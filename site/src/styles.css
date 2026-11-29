@@ -88,6 +88,7 @@ a { color: var(--accent); }
   padding: 12px 20px;
   min-width: 110px;
 }
+.v2-link { display: inline-block; margin-top: 20px; text-decoration: none; }
 .stats dt { font-size: 22px; font-weight: 600; margin: 0; }
 .stats dd { margin: 2px 0 0; font-size: 12px; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.04em; }
 

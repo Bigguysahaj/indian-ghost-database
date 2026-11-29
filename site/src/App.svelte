@@ -58,6 +58,7 @@
       <div><dt>{claimCount || '—'}</dt><dd>sourced claims</dd></div>
       <div><dt>0</dt><dd>fully reviewed</dd></div>
     </dl>
+    <a class="filter-chip v2-link" href="v2/">v2 version for better view →</a>
   </div>
 </header>
 
