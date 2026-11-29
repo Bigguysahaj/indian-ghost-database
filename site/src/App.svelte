@@ -12,6 +12,17 @@
   let selected = $state(null);
   let hauntAll = $state(false);
 
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch {}
+  let theme = $state(saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  if (saved) document.documentElement.dataset.theme = saved;
+
+  function toggleTheme() {
+    theme = theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem('theme', theme); } catch {}
+  }
+
   const sources = $derived(Object.fromEntries(sourceList.map((s) => [s.id, s])));
   const claimCount = $derived(
     ghosts.reduce((sum, g) => sum + CLAIM_FIELDS.filter((f) => g.claims[f]?.value).length, 0),
@@ -49,6 +60,9 @@
 <svelte:window {onkeydown} />
 
 <header class="page-header">
+  <button class="filter-chip theme-toggle" type="button" onclick={toggleTheme}>
+    {theme === 'dark' ? '☀ Light mode' : '☾ Dark mode'}
+  </button>
   <div class="header-inner">
     <h1>Indian Ghost Database</h1>
     <p class="tagline">An open, growing research catalogue of Indian ghosts and folklore — sourced, cited and honest about what isn't known yet.</p>

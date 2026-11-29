@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --bg: #F7F4EC;
   --surface: #FFFFFF;
   --surface-sunken: #EFEBE0;
@@ -18,6 +19,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
+    color-scheme: dark;
     --bg: #211F1B;
     --surface: #2A2823;
     --surface-sunken: #34312A;
@@ -31,6 +33,7 @@
   }
 }
 :root[data-theme="dark"] {
+  color-scheme: dark;
   --bg: #211F1B;
   --surface: #2A2823;
   --surface-sunken: #34312A;
@@ -56,7 +59,9 @@ body {
 
 a { color: var(--accent); }
 
+.theme-toggle { position: absolute; top: 12px; right: 16px; }
 .page-header {
+  position: relative;
   padding: 56px 16px 32px;
   text-align: center;
   border-bottom: 1px solid var(--border);
@@ -89,6 +94,9 @@ a { color: var(--accent); }
   min-width: 110px;
 }
 .v2-link { display: inline-block; margin-top: 20px; text-decoration: none; }
+.filter-chip.v2-link { border-width: 2px; border-color: rgba(255, 190, 218, 0.55); box-shadow: 0 0 12px rgba(244, 143, 184, 0.35); text-shadow: 0 0 0 currentColor; transition: box-shadow 0.35s ease, text-shadow 0.35s ease, transform 0.35s ease; }
+.filter-chip.v2-link:hover { text-shadow: 0.5px 0 0 currentColor; transform: translateY(-1px); box-shadow: 0 0 16px 1px rgba(244, 143, 184, 0.5); }
+@media (prefers-reduced-motion: reduce) { .filter-chip.v2-link { transition: none; } }
 .stats dt { font-size: 22px; font-weight: 600; margin: 0; }
 .stats dd { margin: 2px 0 0; font-size: 12px; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.04em; }
 
