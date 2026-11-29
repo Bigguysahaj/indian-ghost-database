@@ -22,7 +22,7 @@ test('13 · edge colour has no bottom glow and no bottom grain', () => {
 });
 
 test('14 · side glow and grain appear only while that edge is hovered or focused', () => {
-  assert.doesNotMatch(html, /id="bleed"/, 'the always-on #bleed layer is gone');
+  assert.doesNotMatch(html, /<div[^>]*id="bleed"/, 'the always-on #bleed layer is gone');
   for (const p of ['::before', '::after']) {
     assert.match(decl(`.edge${p}`), opacity(0), `.edge${p} hidden by default`);
     assert.match(decl(`.edge${p}`), /transition:[^;]*opacity/, `.edge${p} fades`);

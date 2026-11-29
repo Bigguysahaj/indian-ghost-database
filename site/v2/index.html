@@ -6,7 +6,7 @@
 <title>Indian Ghost Database · v2 mockup</title>
 <link rel="icon" href="data:,">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Cormorant+Garamond:wght@500&display=swap');
   /* shortcut: rough layout mockup in one file; rebuild in Svelte once the layout is approved (issue #15). */
   :root { --ink: #1d1d1f; --grey: #6e6e73; --pad: clamp(24px, 4.5vw, 72px); --ease: cubic-bezier(.32, .72, 0, 1); }
   * { box-sizing: border-box; margin: 0; }
@@ -58,11 +58,10 @@
   .open #panel { opacity: 1; visibility: visible; translate: 0 0; transition: opacity .6s .1s, translate .8s var(--ease); }
   .open #stage { right: calc(34vw + var(--pad) * 1.6); }
   #art { width: min(100%, 440px, 56vh); align-self: center; margin-bottom: 28px; }
-  /* Rough ink edge (SVG filter) plus a rose halo that spreads past the letters. */
-  #name { font-size: clamp(34px, 4.2vw, 72px); font-weight: 400; line-height: 1.08; letter-spacing: -.025em; overflow-wrap: anywhere; color: #4a1230; padding: 4px 0;
-          text-shadow: -1.2px 0 rgb(255 60 90 / .5), 1.2px 0 rgb(80 90 255 / .4), 0 0 10px rgb(224 72 134 / .75), 0 0 34px rgb(224 72 134 / .65), 0 0 80px rgb(224 72 134 / .5);
-          filter: url(#ink); }
-  #teaser { margin-top: 12px; max-width: 36ch; font-size: clamp(15px, 1.25vw, 19px); line-height: 1.45; letter-spacing: -.01em; color: var(--grey); text-shadow: 0 0 14px rgb(224 72 134 / .3); }
+  /* Ink bleeding into paper (SVG #bleed filter), with a faint grainy pink halo. */
+  #name { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(38px, 4.6vw, 80px); font-weight: 500; line-height: 1.08; letter-spacing: 0; overflow-wrap: anywhere; color: #262626; padding: 8px 0;
+          filter: url(#bleed); }
+  #teaser { margin-top: 12px; max-width: 36ch; font-size: clamp(15px, 1.25vw, 19px); line-height: 1.45; letter-spacing: -.01em; color: var(--grey); }
   #note { margin-top: 22px; padding: 7px 14px; border-radius: 99px; background: #f5f5f7; font-size: 12px; font-weight: 500; color: var(--grey); }
 
   .round { width: 44px; height: 44px; border-radius: 50% !important; background: rgb(245 245 247 / .8); backdrop-filter: saturate(180%) blur(20px); font-size: 18px; transition: opacity .3s, scale .4s var(--ease), background .2s; }
@@ -98,10 +97,30 @@
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <filter id="ink" x="-10%" y="-20%" width="120%" height="140%">
-    <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="7" result="noise"/>
-    <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.2" xChannelSelector="R" yChannelSelector="G"/>
-    <feGaussianBlur stdDeviation=".25"/>
+  <filter id="bleed" x="-40%" y="-200%" width="180%" height="500%" color-interpolation-filters="sRGB">
+    <!-- Fibre bleed: blur the letter, break it up with fine noise, hard threshold, soften slightly. -->
+    <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="11" result="fibre"/>
+    <feGaussianBlur id="bleed-spread" in="SourceAlpha" stdDeviation="2.2" result="spread"/>
+    <feComposite in="spread" in2="fibre" operator="arithmetic" k1="2.4" k2=".15" result="wick"/>
+    <feComponentTransfer in="wick" result="edge"><feFuncA type="linear" slope="8" intercept="-1.8"/></feComponentTransfer>
+    <feFlood flood-color="#262626" flood-opacity=".7"/><feComposite in2="edge" operator="in" result="bleedHard"/>
+    <feGaussianBlur in="bleedHard" stdDeviation=".6" result="bleed"/>
+    <!-- Dense ink hugging the letter so density steps down gradually (letter 100% > 95% > 70% > paper). -->
+    <feGaussianBlur in="SourceAlpha" stdDeviation=".9" result="near"/>
+    <feComponentTransfer in="near" result="nearA"><feFuncA type="linear" slope="2.2"/></feComponentTransfer>
+    <feFlood flood-color="#262626" flood-opacity=".95"/><feComposite in2="nearA" operator="in" result="nearInk"/>
+    <!-- Faint halo: blood-pink close in, pale pink far out, grained so the faint fade doesn't band into rings. -->
+    <feGaussianBlur in="SourceAlpha" stdDeviation="8" result="hNear"/>
+    <feFlood flood-color="rgb(176 28 78)" flood-opacity=".22"/><feComposite in2="hNear" operator="in" result="haloNear"/>
+    <feGaussianBlur in="SourceAlpha" stdDeviation="28" result="hFar"/>
+    <feFlood flood-color="rgb(232 104 156)" flood-opacity=".2"/><feComposite in2="hFar" operator="in" result="haloFar"/>
+    <feMerge result="haloSmooth"><feMergeNode in="haloFar"/><feMergeNode in="haloNear"/></feMerge>
+    <feTurbulence type="fractalNoise" baseFrequency=".95" numOctaves="2" seed="5" result="grainN"/>
+    <feColorMatrix in="grainN" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  3 0 0 0 -.65" result="grain"/>
+    <feComposite in="haloSmooth" in2="grain" operator="in" result="halo"/>
+    <feMerge result="inked"><feMergeNode in="halo"/><feMergeNode in="bleed"/><feMergeNode in="nearInk"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <!-- Intro blur lives here: CSS cannot interpolate a filter list containing url(). -->
+    <feGaussianBlur id="bleed-blur" in="inked" stdDeviation="0"/>
   </filter>
 </svg>
 <div id="stage"><main id="lineup" class="lineup"></main></div>
@@ -254,7 +273,19 @@ function select(g, button) {
   document.body.classList.add('open');
   if (!calm.matches) for (const id of ['name', 'teaser', 'note']) $(id).animate(
     [{ opacity: 0, translate: '0 10px' }, { opacity: 1, translate: '0 0' }], { duration: 900, easing: 'ease-out' });
-  if (!calm.matches) $('name').animate([{ letterSpacing: '.03em', filter: 'blur(14px)' }, { letterSpacing: '-.025em', filter: 'blur(0px)' }], { duration: 1100, easing: 'ease-out' });
+  if (!calm.matches) {
+    // The blur clears and the ink spreads inside #bleed, so the filter never drops off mid-intro.
+    $('name').animate([{ letterSpacing: '.03em' }, { letterSpacing: '0em' }], { duration: 1100, easing: 'ease-out' });
+    const spread = document.getElementById('bleed-spread'), blur = document.getElementById('bleed-blur'), t0 = performance.now();
+    const out = k => 1 - (1 - k) ** 3;
+    const grow = now => {
+      const k = Math.min(1, (now - t0) / 1600), b = Math.min(1, (now - t0) / 1100);
+      spread.setAttribute('stdDeviation', (0.6 + 1.6 * out(k)).toFixed(2));
+      blur.setAttribute('stdDeviation', b < 1 ? (14 * (1 - out(b))).toFixed(2) : '0');
+      if (k < 1) requestAnimationFrame(grow);
+    };
+    requestAnimationFrame(grow);
+  }
 }
 
 const stage = $('stage');
