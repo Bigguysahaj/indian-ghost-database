@@ -28,9 +28,9 @@
             padding: 0 calc(50vw - var(--pad)) 0 calc(50vw - var(--pad) + .6vw); transition: padding-left .8s var(--ease); }
   .open .lineup { padding-left: 2vw; }
   /* Each figure is 175% of its column so neighbours stand in front of each other. Only the middle column-width takes the pointer. */
-  .fig { position: relative; width: 220%; margin-left: -60%; pointer-events: none; transition: filter .5s;
-         content-visibility: auto; contain-intrinsic-size: auto 96px; }
+  .fig { position: relative; width: 220%; margin-left: -60%; pointer-events: none; transition: filter .5s; }
   .fig::before { content: ""; position: absolute; inset: 0 27.3%; z-index: 1; pointer-events: auto; }
+  .scrolling .fig::before { pointer-events: none; }
   .portrait { position: relative; display: block; width: 100%; aspect-ratio: 1.12 / 1; }
   .portrait img, .portrait canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; image-rendering: pixelated; }
   .fig:hover, .fig:focus-visible, .fig[aria-pressed="true"] { z-index: 1; }
@@ -140,15 +140,19 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
   document.documentElement.style.setProperty('--grain', `url(${c.toDataURL()})`);
 }
 
-// Pause active canvas loops while scrolling/gliding so open portraits never fight scroll frames.
-let scrollPaused = false, resumeTimer = 0;
+// Pause active canvas loops and CSS hover transitions while scrolling/gliding so scroll frames stay smooth.
+let scrollPaused = false, resumeTimer = 0, scrollEndTimer = 0;
 const activePortraits = new Set();
 function pausePortraits() {
   scrollPaused = true;
+  document.body.classList.add('scrolling');
+  clearTimeout(scrollEndTimer);
+  scrollEndTimer = setTimeout(() => { if (!glideFrame) document.body.classList.remove('scrolling'); }, 80);
   clearTimeout(resumeTimer);
   resumeTimer = setTimeout(() => {
     if (glideFrame) return pausePortraits();
     scrollPaused = false;
+    document.body.classList.remove('scrolling');
     for (const resume of activePortraits) resume();
   }, 150);
 }
@@ -325,6 +329,7 @@ let glideFrame = 0, glideTarget = 0;
 function stopGlide() {
   cancelAnimationFrame(glideFrame);
   glideFrame = 0;
+  document.body.classList.remove('scrolling');
 }
 function glideTo(x, ms = GLIDE_MS, ease = easeInOut) {
   stopGlide();
@@ -342,7 +347,7 @@ function glideTo(x, ms = GLIDE_MS, ease = easeInOut) {
   const step = (now) => {
     const elapsed = now - start;
     stage.scrollLeft = glideAt(from, to, elapsed, ms, ease);
-    if (elapsed >= ms) { glideFrame = 0; syncEdges(); return; }
+    if (elapsed >= ms) { glideFrame = 0; document.body.classList.remove('scrolling'); syncEdges(); return; }
     glideFrame = requestAnimationFrame(step);
   };
   glideFrame = requestAnimationFrame(step);
