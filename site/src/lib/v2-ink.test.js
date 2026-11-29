@@ -46,3 +46,9 @@ test('33 · name intro blurs in through #bleed-blur and grows #bleed-spread', ()
   for (const id of ['bleed-blur', 'bleed-spread']) assert.match(calmBlock, new RegExp(`getElementById\\('${id}'\\)`), `#${id} driven inside the calm block`);
   assert.match(calmBlock, /requestAnimationFrame\(/, 'driven per frame');
 });
+
+test('the page title is ink-bled through its own copy of #bleed', () => {
+  assert.match(html, /<h1 id="title">Indian Ghost<br>Database<\/h1>/);
+  assert.match(decl('#title'), /filter:\s*url\(#bleed-title\)/);
+  assert.match(script, /copy\.id = 'bleed-title'/);
+});

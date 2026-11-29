@@ -17,14 +17,14 @@
   [hidden] { display: none !important; }
 
   /* The stage scrolls sideways and narrows when a ghost is picked so the row glides from centre to left. */
-  #stage { position: absolute; inset: 0 var(--pad); display: flex; align-items: center; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; transition: right .8s var(--ease);
+  #stage { position: absolute; inset: 0 var(--pad); padding-top: 14svh; display: flex; align-items: center; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; transition: right .8s var(--ease);
            --fade-l: clamp(32px, 6vw, 96px); --fade-r: clamp(32px, 6vw, 96px);
            -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent);
                    mask-image: linear-gradient(90deg, transparent, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent); }
   body:has(#prev[hidden]) #stage { --fade-l: 0px; }
   #stage::-webkit-scrollbar { display: none; }
   /* One continuous row starting with the first figure at the dead centre of the window. */
-  .lineup { display: grid; grid-auto-flow: column; grid-auto-columns: calc(41vw / 12); align-items: end;
+  .lineup { display: grid; grid-auto-flow: column; grid-auto-columns: calc(45vw / 12); align-items: end;
             padding: 0 calc(50vw - var(--pad)) 0 calc(50vw - var(--pad) + .6vw); transition: padding-left .8s var(--ease); }
   .open .lineup { padding-left: 2vw; }
   /* Each figure is 175% of its column so neighbours stand in front of each other. Only the middle column-width takes the pointer. */
@@ -61,15 +61,13 @@
   /* Ink bleeding into paper (SVG #bleed filter), with a faint grainy pink halo. */
   #name { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(38px, 4.6vw, 80px); font-weight: 500; line-height: 1.08; letter-spacing: 0; overflow-wrap: anywhere; color: #262626; padding: 8px 0;
           filter: url(#bleed); }
+  #title { position: fixed; top: var(--pad); left: var(--pad); pointer-events: none; font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(42px, 5.6vw, 96px); font-weight: 500; line-height: 1.08; color: #262626; filter: url(#bleed-title); }
   #teaser { margin-top: 12px; max-width: 36ch; font-size: clamp(15px, 1.25vw, 19px); line-height: 1.45; letter-spacing: -.01em; color: var(--grey); }
   #note { margin-top: 22px; padding: 7px 14px; border-radius: 99px; background: #f5f5f7; font-size: 12px; font-weight: 500; color: var(--grey); }
 
   .round { width: 44px; height: 44px; border-radius: 50% !important; background: rgb(245 245 247 / .8); backdrop-filter: saturate(180%) blur(20px); font-size: 18px; transition: opacity .3s, scale .4s var(--ease), background .2s; }
   .round:hover { background: #e8e8ed; scale: 1.06; }
   #close { position: absolute; top: calc(var(--pad) + 36px); right: 0; font-size: 22px; }
-  #sound { position: fixed; top: var(--pad); left: var(--pad); z-index: 4; display: grid; place-items: center; }
-  #sound svg { width: 18px; height: 18px; }
-  #sound[aria-pressed="false"] .off, #sound[aria-pressed="true"] .on { display: none; }
   /* Wide invisible hover zones; the round arrow appears only on hover or keyboard focus. */
   .edge { position: fixed; top: 25%; bottom: 25%; width: max(var(--pad), 72px); display: grid; place-items: center; }
   .edge .round { display: grid; place-items: center; opacity: 0; scale: .8; }
@@ -78,7 +76,7 @@
   @media (hover: none) { .edge { top: auto; bottom: var(--pad); height: 48px; } .edge .round { opacity: 1; scale: 1; } }
   /* Phones: narrow screens, plus short touch screens (a phone held sideways). */
   @media (max-width: 800px), (max-height: 500px) and (pointer: coarse) {
-    .lineup { grid-auto-columns: min(16.5vw, 22vh); }
+    .lineup { grid-auto-columns: min(18vw, 24vh); }
     .fig { width: 115%; margin-left: -7.5%; }
     .fig::before { inset: 0 6.5%; }
     /* On phones the details are a full-screen sheet over the row. */
@@ -123,6 +121,7 @@
     <feGaussianBlur id="bleed-blur" in="inked" stdDeviation="0"/>
   </filter>
 </svg>
+<h1 id="title">Indian Ghost<br>Database</h1>
 <div id="stage"><main id="lineup" class="lineup"></main></div>
 <aside id="panel" aria-live="polite">
   <button class="round" id="close" type="button" aria-label="Close details">×</button>
@@ -133,13 +132,6 @@
 </aside>
 <button class="edge" id="prev" type="button" aria-label="Scroll left"><span class="round">←</span></button>
 <button class="edge" id="next" type="button" aria-label="Scroll right"><span class="round">→</span></button>
-<button id="sound" class="round" type="button" aria-pressed="false" aria-label="Mute tick sound">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M11 5 6 9H2v6h4l5 4z"/>
-    <path class="on" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>
-    <path class="off" d="m22 9-6 6M16 9l6 6"/>
-  </svg>
-</button>
 <script type="module">
 import { loadData } from '../src/lib/ghosts.js';
 import { GLIDE_MS, WHEEL_MS, easeInOut, easeOut, glideAt, clickStep, wheelDelta, ticksBetween } from '../src/lib/v2-scroll.js';
@@ -147,6 +139,14 @@ const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+// The title gets its own copy of #bleed, so a ghost name's intro animation never re-blurs it.
+{
+  const copy = $('bleed').cloneNode(true);
+  copy.id = 'bleed-title';
+  for (const n of copy.querySelectorAll('[id]')) n.removeAttribute('id');
+  $('bleed').after(copy);
+}
 
 // Bake a static film-grain tile once so hovered edges never run a live SVG filter or multiply blend over scrolling rows.
 {
@@ -361,7 +361,7 @@ for (const [id, dir] of [['prev', -1], ['next', 1]]) {
   const edge = $(id);
   edge.onclick = () => stepRow(dir);
 }
-let audio = null, muted = false;
+let audio = null;
 // A finger only counts as a user gesture once it lifts, so keep trying until the sound is actually running.
 function unlockAudio() {
   if (!audio && window.AudioContext) audio = new AudioContext();
@@ -377,16 +377,8 @@ function unlockAudio() {
 addEventListener('pointerup', unlockAudio);
 addEventListener('keydown', unlockAudio);
 
-$('sound').onclick = () => {
-  unlockAudio();
-  muted = !muted;
-  const b = $('sound');
-  b.setAttribute('aria-pressed', String(muted));
-  b.setAttribute('aria-label', muted ? 'Unmute tick sound' : 'Mute tick sound');
-};
-
 function playTick() {
-  if (muted || !audio || audio.state !== 'running') return;
+  if (!audio || audio.state !== 'running') return;
   const t = audio.currentTime;
   const osc = audio.createOscillator();
   const gain = audio.createGain();

@@ -63,12 +63,8 @@ test('18 · a synthesised tick plays as each ghost passes the centre', () => {
   assert.match(script, /addEventListener\('(pointerdown|pointerup|keydown|click)',\s*unlockAudio\b/, 'audio starts on a user gesture');
 });
 
-test('19 · a visible mute toggle exists', () => {
-  const button = html.match(/<button\b[^>]*\bid="sound"[^>]*>/)?.[0] ?? '';
-  assert.ok(button, '<button id="sound"> exists');
-  assert.match(button, /aria-pressed="(true|false)"/, 'toggle state is exposed');
-  assert.match(button, /aria-label="[^"]+"/, 'toggle is labelled');
-  assert.match(script, /\$\('sound'\)/, 'toggle is wired up');
+test('19 · no speaker button (removed at the owner\'s request)', () => {
+  assert.doesNotMatch(html, /id="sound"|\$\('sound'\)/);
 });
 
 const block = (re) => script.match(re)?.[1] ?? '';
