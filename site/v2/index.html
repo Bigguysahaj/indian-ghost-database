@@ -28,26 +28,28 @@
             padding: 0 calc(50vw - var(--pad)) 0 calc(50vw - var(--pad) + .6vw); transition: padding-left .8s var(--ease); }
   .open .lineup { padding-left: 2vw; }
   /* Each figure is 175% of its column so neighbours stand in front of each other. Only the middle column-width takes the pointer. */
-  .fig { position: relative; width: 220%; margin-left: -60%; pointer-events: none; transition: filter .5s; }
+  .fig { position: relative; width: 220%; margin-left: -60%; pointer-events: none; transition: filter .5s;
+         content-visibility: auto; contain-intrinsic-size: auto 96px; }
   .fig::before { content: ""; position: absolute; inset: 0 27.3%; z-index: 1; pointer-events: auto; }
-  .fig canvas { display: block; width: 100%; aspect-ratio: 1.12 / 1; }
+  .portrait { position: relative; display: block; width: 100%; aspect-ratio: 1.12 / 1; }
+  .portrait img, .portrait canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; image-rendering: pixelated; }
   .fig:hover, .fig:focus-visible, .fig[aria-pressed="true"] { z-index: 1; }
   .open .fig { filter: saturate(.15) brightness(1.12); }
   .open .fig:hover, .open .fig:focus-visible, .open .fig[aria-pressed="true"] { filter: none; }
 
   /* Soft ink glow and film grain on each side edge, shown only on hover or keyboard focus. */
-  .edge::before, .edge::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .4s; }
-  .edge::before { inset: -80px; filter: blur(38px); }
+  .edge::before, .edge::after { content: ""; position: fixed; top: 0; bottom: 0; width: 24vw; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .4s; will-change: opacity; }
+  #prev::before, #prev::after { left: 0; }
+  #next::before, #next::after { right: 0; }
   #prev::before { background:
-      radial-gradient(ellipse 11% 48% at 0% 62%, rgb(142 40 98 / .55), transparent 100%),
-      radial-gradient(ellipse 9% 34% at 0% 92%, rgb(222 64 128 / .6), transparent 100%); }
+      radial-gradient(ellipse 60% 50% at 0% 62%, rgb(142 40 98 / .36), rgb(142 40 98 / .1) 52%, transparent 100%),
+      radial-gradient(ellipse 48% 36% at 0% 92%, rgb(222 64 128 / .42), rgb(222 64 128 / .12) 52%, transparent 100%); }
   #next::before { background:
-      radial-gradient(ellipse 11% 46% at 100% 52%, rgb(184 34 62 / .5), transparent 100%),
-      radial-gradient(ellipse 9% 32% at 100% 90%, rgb(226 74 136 / .6), transparent 100%); }
-  .edge::after { mix-blend-mode: multiply;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
-  #prev::after { -webkit-mask: linear-gradient(90deg, rgb(0 0 0 / .3), transparent 16%); mask: linear-gradient(90deg, rgb(0 0 0 / .3), transparent 16%); }
-  #next::after { -webkit-mask: linear-gradient(270deg, rgb(0 0 0 / .3), transparent 16%); mask: linear-gradient(270deg, rgb(0 0 0 / .3), transparent 16%); }
+      radial-gradient(ellipse 60% 48% at 100% 52%, rgb(184 34 62 / .34), rgb(184 34 62 / .09) 52%, transparent 100%),
+      radial-gradient(ellipse 48% 34% at 100% 90%, rgb(226 74 136 / .42), rgb(226 74 136 / .12) 52%, transparent 100%); }
+  .edge::after { background: var(--grain) repeat; }
+  #prev::after { -webkit-mask: linear-gradient(90deg, #000, transparent 55%); mask: linear-gradient(90deg, #000, transparent 55%); }
+  #next::after { -webkit-mask: linear-gradient(270deg, #000, transparent 55%); mask: linear-gradient(270deg, #000, transparent 55%); }
   .edge:hover::before, .edge:focus-visible::before, .edge:hover::after, .edge:focus-visible::after { opacity: 1; }
   .edge, #panel { z-index: 3; }
 
@@ -56,7 +58,6 @@
   .open #panel { opacity: 1; visibility: visible; translate: 0 0; transition: opacity .6s .1s, translate .8s var(--ease); }
   .open #stage { right: calc(34vw + var(--pad) * 1.6); }
   #art { width: min(100%, 440px, 56vh); align-self: center; margin-bottom: 28px; }
-  #art canvas { display: block; width: 100%; aspect-ratio: 1.12 / 1; }
   /* Rough ink edge (SVG filter) plus a rose halo that spreads past the letters. */
   #name { font-size: clamp(34px, 4.2vw, 72px); font-weight: 400; line-height: 1.08; letter-spacing: -.025em; overflow-wrap: anywhere; color: #4a1230; padding: 4px 0;
           text-shadow: -1.2px 0 rgb(255 60 90 / .5), 1.2px 0 rgb(80 90 255 / .4), 0 0 10px rgb(224 72 134 / .75), 0 0 34px rgb(224 72 134 / .65), 0 0 80px rgb(224 72 134 / .5);
@@ -128,14 +129,48 @@ const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.crea
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
-// Moves the character itself: the art is redrawn in thin slices that sway and breathe, with the anchored end held still.
+// Bake a static film-grain tile once so hovered edges never run a live SVG filter or multiply blend over scrolling rows.
+{
+  const c = Object.assign(document.createElement('canvas'), { width: 96, height: 96 });
+  const g = c.getContext('2d'), d = g.createImageData(96, 96);
+  for (let i = 0; i < d.data.length; i += 4) {
+    d.data[i] = 40; d.data[i + 1] = 10; d.data[i + 2] = 28; d.data[i + 3] = Math.random() * 24;
+  }
+  g.putImageData(d, 0, 0);
+  document.documentElement.style.setProperty('--grain', `url(${c.toDataURL()})`);
+}
+
+// Idle figures stay as static <img> so scrolling never syncs 84 2D canvas surfaces; a <canvas> mounts only while swaying.
 // shortcut: this is a warp, so limbs do not move on their own; that needs layered art or generated sprite frames.
 function portrait(g) {
-  const canvas = el('canvas', { ariaHidden: 'true' });
+  const isAacheri = g.id === 'aacheri';
   const hangs = g.id === 'vetala'; // anchored at the branch above, not the ground
-  const img = new Image();
-  let ctx, w, h, pad, frame = 0, strength = 0, target = 0;
-  const layers = g.id === 'aacheri' ? ['hair', 'body', 'head'].map((n) => Object.assign(new Image(), { src: `layers/aacheri-${n}.webp` })) : null;
+  const img = el('img', { alt: '', ariaHidden: 'true', decoding: 'async' });
+  const box = el('span', { className: 'portrait', ariaHidden: 'true' }, img);
+  let canvas = null, ctx = null, layers = null, w = 0, h = 0, pad = 0, frame = 0, strength = 0, target = 0;
+  function placeImg() {
+    w = img.naturalWidth; h = img.naturalHeight; pad = Math.round(w * .06);
+    const xPct = (pad / (w + pad * 2)) * 100;
+    const topPct = (pad / (h + pad)) * 100;
+    Object.assign(img.style, { left: `${xPct}%`, width: `${100 - xPct * 2}%`, top: `${topPct}%`, height: `${100 - topPct}%` });
+  }
+  function mountCanvas() {
+    if (canvas || !w) return;
+    if (isAacheri && !layers) layers = ['hair', 'body', 'head'].map((n) => Object.assign(new Image(), { src: `layers/aacheri-${n}.webp` }));
+    canvas = el('canvas', { width: w + pad * 2, height: h + pad, ariaHidden: 'true' });
+    ctx = canvas.getContext('2d');
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage(img, pad, pad);
+    box.append(canvas);
+    img.hidden = true;
+  }
+  function unmountCanvas() {
+    if (!canvas) return;
+    img.hidden = false;
+    canvas.width = canvas.height = 0;
+    canvas.remove();
+    canvas = ctx = null;
+  }
   // Turns a layer about a pivot given in the artwork's own pixels.
   function turned(image, x, y, angle, lift = 0) {
     ctx.save();
@@ -173,23 +208,22 @@ function portrait(g) {
   }
   function tick(time) {
     strength += (target - strength) * .08;
-    if (!target && strength < .01) strength = 0;
-    draw(time);
-    frame = target || strength ? requestAnimationFrame(tick) : 0;
+    if (!target && strength < .01) { strength = 0; frame = 0; unmountCanvas(); return; }
+    mountCanvas();
+    if (ctx) draw(time);
+    frame = requestAnimationFrame(tick);
   }
-  canvas.move = (on) => {
+  box.move = (on) => {
     target = on && !calm.matches ? 1 : 0;
-    if (!frame && w) frame = requestAnimationFrame(tick);
+    if (target && !frame && w) { mountCanvas(); frame = requestAnimationFrame(tick); }
   };
   img.onload = () => {
-    w = img.naturalWidth; h = img.naturalHeight; pad = Math.round(w * .06); // room to sway without clipping
-    Object.assign(canvas, { width: w + pad * 2, height: h + pad });
-    ctx = canvas.getContext('2d');
-    ctx.imageSmoothingEnabled = false;
-    frame = requestAnimationFrame(tick);
+    placeImg();
+    if (target && !frame) { mountCanvas(); frame = requestAnimationFrame(tick); }
   };
-  img.src = layers ? 'layers/aacheri-still.webp' : `cutouts/${g.id}.webp`;
-  return canvas;
+  img.src = isAacheri ? 'layers/aacheri-still.webp' : `cutouts/${g.id}.webp`;
+  if (img.complete && img.naturalWidth) placeImg();
+  return box;
 }
 
 const { ghosts } = await loadData('../');
@@ -224,11 +258,22 @@ function select(g, button) {
 }
 
 const stage = $('stage');
+let hoverBlockedUntil = 0;
 $('lineup').append(...ghosts.map((g) => {
   const b = el('button', { className: 'fig', type: 'button', ariaLabel: g.name, ariaPressed: 'false' }, portrait(g));
   const move = (on) => b.firstChild.move(on || b === selected);
-  b.onpointerenter = b.onfocus = () => move(true);
-  b.onpointerleave = b.onblur = () => move(false);
+  let hoverTimer = 0;
+  b.onpointerenter = () => {
+    if (glideFrame || performance.now() < hoverBlockedUntil) return;
+    clearTimeout(hoverTimer);
+    hoverTimer = setTimeout(() => {
+      hoverTimer = 0;
+      if (!glideFrame && performance.now() >= hoverBlockedUntil) move(true);
+    }, 80);
+  };
+  b.onpointerleave = () => { clearTimeout(hoverTimer); hoverTimer = 0; move(false); };
+  b.onfocus = () => move(true);
+  b.onblur = () => move(false);
   b.onclick = () => select(g, b);
   return b;
 }));
@@ -326,6 +371,7 @@ function playTick() {
 
 let lastScroll = stage.scrollLeft;
 stage.addEventListener('scroll', () => {
+  hoverBlockedUntil = performance.now() + 120;
   const x = stage.scrollLeft;
   if (ticksBetween(lastScroll, x, pitch || figPitch(), halfW) > 0) playTick();
   lastScroll = x;
