@@ -140,6 +140,19 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
   document.documentElement.style.setProperty('--grain', `url(${c.toDataURL()})`);
 }
 
+// Pause active canvas loops while scrolling/gliding so open portraits never fight scroll frames.
+let scrollPaused = false, resumeTimer = 0;
+const activePortraits = new Set();
+function pausePortraits() {
+  scrollPaused = true;
+  clearTimeout(resumeTimer);
+  resumeTimer = setTimeout(() => {
+    if (glideFrame) return pausePortraits();
+    scrollPaused = false;
+    for (const resume of activePortraits) resume();
+  }, 150);
+}
+
 // Idle figures stay as static <img> so scrolling never syncs 84 2D canvas surfaces; a <canvas> mounts only while swaying.
 // shortcut: this is a warp, so limbs do not move on their own; that needs layered art or generated sprite frames.
 function portrait(g) {
@@ -206,20 +219,33 @@ function portrait(g) {
       ctx.drawImage(img, 0, y, w, rows, pad + dx, place(y), w, place(y + rows) - place(y) + .6);
     }
   }
+  function resume() {
+    if (!frame && w && (target || strength)) {
+      mountCanvas();
+      frame = requestAnimationFrame(tick);
+    }
+  }
   function tick(time) {
+    if (!box.isConnected) { strength = 0; frame = 0; activePortraits.delete(resume); unmountCanvas(); return; }
+    if (scrollPaused) { frame = 0; return; }
     strength += (target - strength) * .08;
-    if (!target && strength < .01) { strength = 0; frame = 0; unmountCanvas(); return; }
+    if (!target && strength < .01) { strength = 0; frame = 0; activePortraits.delete(resume); unmountCanvas(); return; }
     mountCanvas();
     if (ctx) draw(time);
     frame = requestAnimationFrame(tick);
   }
   box.move = (on) => {
     target = on && !calm.matches ? 1 : 0;
-    if (target && !frame && w) { mountCanvas(); frame = requestAnimationFrame(tick); }
+    if (target) {
+      activePortraits.add(resume);
+      if (!scrollPaused) resume();
+    } else if (!strength) {
+      activePortraits.delete(resume);
+    }
   };
   img.onload = () => {
     placeImg();
-    if (target && !frame) { mountCanvas(); frame = requestAnimationFrame(tick); }
+    if (target && !scrollPaused) resume();
   };
   img.src = isAacheri ? 'layers/aacheri-still.webp' : `cutouts/${g.id}.webp`;
   if (img.complete && img.naturalWidth) placeImg();
@@ -242,7 +268,7 @@ function select(g, button) {
   if (button === selected) return close();
   if (selected) { selected.ariaPressed = 'false'; selected.firstChild.move(false); $('art').firstChild.move(false); }
   selected = button;
-  button.firstChild.move(true);
+  button.firstChild.move(false);
   button.ariaPressed = 'true';
   const teaser = ['classification', 'description', 'habitat', 'appearance'].map((f) => g.claims[f]?.value).find(Boolean);
   const large = portrait(g);
@@ -261,7 +287,7 @@ const stage = $('stage');
 let hoverBlockedUntil = 0;
 $('lineup').append(...ghosts.map((g) => {
   const b = el('button', { className: 'fig', type: 'button', ariaLabel: g.name, ariaPressed: 'false' }, portrait(g));
-  const move = (on) => b.firstChild.move(on || b === selected);
+  const move = (on) => b.firstChild.move(on);
   let hoverTimer = 0;
   b.onpointerenter = () => {
     if (glideFrame || performance.now() < hoverBlockedUntil) return;
@@ -311,6 +337,7 @@ function glideTo(x, ms = GLIDE_MS, ease = easeInOut) {
     syncEdges();
     return;
   }
+  pausePortraits();
   const start = performance.now();
   const step = (now) => {
     const elapsed = now - start;
@@ -372,6 +399,7 @@ function playTick() {
 let lastScroll = stage.scrollLeft;
 stage.addEventListener('scroll', () => {
   hoverBlockedUntil = performance.now() + 120;
+  pausePortraits();
   const x = stage.scrollLeft;
   if (ticksBetween(lastScroll, x, pitch || figPitch(), halfW) > 0) playTick();
   lastScroll = x;
