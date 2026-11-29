@@ -7,6 +7,7 @@ Keep issues tiny: one behaviour change, one PR, ideally under ~50 changed lines.
 2. **Tests first.** Each issue ships with a test (or a runnable check) that fails before the work and passes after. Use `node --test` for `site/src/lib`, and the validators in `scripts/` for data/schema.
 3. **Resolve it yourself.** Implement the issue in the main session; no further subagents needed.
 4. **Review against the test.** Run the issue's test, then re-read your diff against the issue's acceptance criteria. Say plainly if anything fails or was skipped.
+5. **Show visuals on PRs.** Include screenshots or images in the PR body (or a PR comment) for any UI/layout/visual change — and whenever a visual would make the review easier.
 
 ## Issue format
 Title · Why (1 line) · Acceptance (checklist) · Test (file + command) · Out of scope.
