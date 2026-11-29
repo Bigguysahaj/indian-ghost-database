@@ -17,23 +17,42 @@
   [hidden] { display: none !important; }
 
   /* The stage scrolls sideways and narrows when a ghost is picked so the row glides from centre to left. */
-  #stage { position: absolute; inset: 0 var(--pad); display: flex; align-items: center; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; transition: right .8s var(--ease);
+  #stage { position: absolute; inset: 0 var(--pad); padding-top: 14svh; display: flex; align-items: center; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; transition: right .8s var(--ease);
            --fade-l: clamp(32px, 6vw, 96px); --fade-r: clamp(32px, 6vw, 96px);
            -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent);
                    mask-image: linear-gradient(90deg, transparent, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent); }
   body:has(#prev[hidden]) #stage { --fade-l: 0px; }
   #stage::-webkit-scrollbar { display: none; }
   /* One continuous row starting with the first figure at the dead centre of the window. */
-  .lineup { display: grid; grid-auto-flow: column; grid-auto-columns: calc(41vw / 12); align-items: end;
-            padding: 0 calc(50vw - var(--pad)) 0 calc(50vw - var(--pad) + .6vw); transition: padding-left .8s var(--ease); }
-  .open .lineup { padding-left: 2vw; }
+  .lineup { display: grid; grid-auto-flow: column; grid-auto-columns: calc(49vw / 12); align-items: end;
+            padding: 0 calc(50vw - var(--pad)) 0 calc(50vw - var(--pad) + .6vw); }
   /* Each figure is 175% of its column so neighbours stand in front of each other. Only the middle column-width takes the pointer. */
   .fig { position: relative; width: 220%; margin-left: -60%; pointer-events: none; transition: filter .5s; }
   .fig::before { content: ""; position: absolute; inset: 0 27.3%; z-index: 1; pointer-events: auto; }
   .scrolling .fig::before { pointer-events: none; }
+  /* The name rises over a hovered or focused ghost. */
+  .fig { padding-top: 24px; }
+  .fig::after { content: attr(aria-label); position: absolute; top: 4px; left: 50%; translate: -50% 8px; opacity: 0; pointer-events: none; white-space: nowrap; font: 13px/16px Manrope, system-ui, sans-serif; letter-spacing: .02em; color: var(--grey); transition: opacity .25s, translate .35s var(--ease); }
+  .fig:focus-visible::after { opacity: 1; translate: -50% 0; }
+  @media (hover: hover) { .fig:hover::after { opacity: 1; translate: -50% 0; } }
+  /* After 1s of hover a branch grows from the name, with one fact hanging at its tip. The delay is only on the way in. */
+  .branch { position: absolute; bottom: calc(100% - 6px); left: 50%; width: 56px; height: 48px; pointer-events: none; }
+  .branch svg { display: block; width: 100%; height: 100%; overflow: visible; fill: none; stroke: #a6a6ac; stroke-width: 1.4; stroke-linecap: round; }
+  .branch path { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; transition: stroke-dashoffset .5s ease, opacity .2s; }
+  .branch span { position: absolute; left: calc(100% + 6px); bottom: calc(100% - 10px); width: 200px; text-align: left; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font: 12px/17px Manrope, system-ui, sans-serif; color: var(--grey); opacity: 0; translate: 0 6px; transition: opacity .25s, translate .35s var(--ease); }
+  .flip .branch { left: auto; right: 50%; }
+  .flip .branch svg { scale: -1 1; }
+  .flip .branch span { left: auto; right: calc(100% + 6px); text-align: right; }
+  .fig:focus-visible path { opacity: 1; stroke-dashoffset: 0; transition-delay: 1s; }
+  .fig:focus-visible .branch span { opacity: 1; translate: 0 0; transition-delay: 1.4s; }
+  @media (hover: hover) {
+    .fig:hover path { opacity: 1; stroke-dashoffset: 0; transition-delay: 1s; }
+    .fig:hover .branch span { opacity: 1; translate: 0 0; transition-delay: 1.4s; }
+  }
   .portrait { position: relative; display: block; width: 100%; aspect-ratio: 1.12 / 1; }
   .portrait img, .portrait canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; image-rendering: pixelated; }
   .fig:hover, .fig:focus-visible, .fig[aria-pressed="true"] { z-index: 1; }
+
   .open .fig { filter: saturate(.15) brightness(1.12); }
   .open .fig:hover, .open .fig:focus-visible, .open .fig[aria-pressed="true"] { filter: none; }
 
@@ -61,6 +80,10 @@
   /* Ink bleeding into paper (SVG #bleed filter), with a faint grainy pink halo. */
   #name { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(38px, 4.6vw, 80px); font-weight: 500; line-height: 1.08; letter-spacing: 0; overflow-wrap: anywhere; color: #262626; padding: 8px 0;
           filter: url(#bleed); }
+  #title { position: fixed; top: var(--pad); left: var(--pad); pointer-events: none; font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(42px, 5.6vw, 96px); font-weight: 500; line-height: 1.08; color: #262626; filter: url(#bleed-title); }
+  /* Sits under the first ghost: the row's centre is 57svh and half a figure is about 4vw. */
+  #hint { position: fixed; left: calc(50vw + 1vw); top: calc(57svh + 4vw + 20px); pointer-events: none; font-size: 13px; letter-spacing: .02em; color: var(--grey); transition: opacity .4s; }
+  .open #hint, #hint.gone { opacity: 0; visibility: hidden; }
   #tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
   #tags:empty { display: none; }
   .tag { padding: 4px 10px; border-radius: 99px; font-size: 11px; font-weight: 500; letter-spacing: .02em;
@@ -76,9 +99,6 @@
   .round { width: 44px; height: 44px; border-radius: 50% !important; background: rgb(245 245 247 / .8); backdrop-filter: saturate(180%) blur(20px); font-size: 18px; transition: opacity .3s, scale .4s var(--ease), background .2s; }
   .round:hover { background: #e8e8ed; scale: 1.06; }
   #close { position: absolute; top: calc(var(--pad) + 36px); right: 0; font-size: 22px; }
-  #sound { position: fixed; top: var(--pad); left: var(--pad); z-index: 4; display: grid; place-items: center; }
-  #sound svg { width: 18px; height: 18px; }
-  #sound[aria-pressed="false"] .off, #sound[aria-pressed="true"] .on { display: none; }
   /* Wide invisible hover zones; the round arrow appears only on hover or keyboard focus. */
   .edge { position: fixed; top: 25%; bottom: 25%; width: max(var(--pad), 72px); display: grid; place-items: center; }
   .edge .round { display: grid; place-items: center; opacity: 0; scale: .8; }
@@ -87,12 +107,12 @@
   @media (hover: none) { .edge { top: auto; bottom: var(--pad); height: 48px; } .edge .round { opacity: 1; scale: 1; } }
   /* Phones: narrow screens, plus short touch screens (a phone held sideways). */
   @media (max-width: 800px), (max-height: 500px) and (pointer: coarse) {
-    .lineup { grid-auto-columns: min(16.5vw, 22vh); }
+    .lineup { grid-auto-columns: min(19.5vw, 26vh); }
+    #hint { top: calc(57svh + min(10.3vw, 13.7vh) + 26px); }
     .fig { width: 115%; margin-left: -7.5%; }
     .fig::before { inset: 0 6.5%; }
     /* On phones the details are a full-screen sheet over the row. */
     .open #stage { right: var(--pad); }
-    .open .lineup { padding-left: calc(50vw - var(--pad) + .6vw); }
     .open .edge { display: none; }
     #panel { inset: 0; width: auto; padding: calc(var(--pad) + 52px) var(--pad) var(--pad); background: #fff;
              overflow-y: auto; justify-content: safe center; }
@@ -132,7 +152,9 @@
     <feGaussianBlur id="bleed-blur" in="inked" stdDeviation="0"/>
   </filter>
 </svg>
+<h1 id="title">Indian Ghost<br>Database</h1>
 <div id="stage"><main id="lineup" class="lineup"></main></div>
+<p id="hint">Pick a ghost</p>
 <aside id="panel" aria-live="polite">
   <button class="round" id="close" type="button" aria-label="Close details">×</button>
   <div id="art"></div>
@@ -144,13 +166,6 @@
 </aside>
 <button class="edge" id="prev" type="button" aria-label="Scroll left"><span class="round">←</span></button>
 <button class="edge" id="next" type="button" aria-label="Scroll right"><span class="round">→</span></button>
-<button id="sound" class="round" type="button" aria-pressed="false" aria-label="Mute tick sound">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M11 5 6 9H2v6h4l5 4z"/>
-    <path class="on" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>
-    <path class="off" d="m22 9-6 6M16 9l6 6"/>
-  </svg>
-</button>
 <script type="module">
 import { loadData } from '../src/lib/ghosts.js';
 import { GLIDE_MS, WHEEL_MS, easeInOut, easeOut, glideAt, clickStep, wheelDelta, ticksBetween } from '../src/lib/v2-scroll.js';
@@ -158,6 +173,14 @@ const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+// The title gets its own copy of #bleed, so a ghost name's intro animation never re-blurs it.
+{
+  const copy = $('bleed').cloneNode(true);
+  copy.id = 'bleed-title';
+  for (const n of copy.querySelectorAll('[id]')) n.removeAttribute('id');
+  $('bleed').after(copy);
+}
 
 // Bake a static film-grain tile once so hovered edges never run a live SVG filter or multiply blend over scrolling rows.
 {
@@ -323,6 +346,7 @@ function select(g, button) {
   $('facts').replaceChildren(...facts);
   $('note').textContent = `AI concept art · ${g.research_status.replace('_', ' ')}`;
   document.body.classList.add('open');
+  centre(button);
   if (!calm.matches) for (const id of ['name', 'tags', 'teaser', 'facts', 'note']) $(id).animate(
     [{ opacity: 0, translate: '0 10px' }, { opacity: 1, translate: '0 0' }], { duration: 900, easing: 'ease-out' });
   if (!calm.matches) {
@@ -345,8 +369,21 @@ let hoverBlockedUntil = 0;
 $('lineup').append(...ghosts.map((g) => {
   const b = el('button', { className: 'fig', type: 'button', ariaLabel: g.name, ariaPressed: 'false' }, portrait(g));
   const move = (on) => b.firstChild.move(on);
+  const hanging = ['cool_fact', 'behavior', 'habitat', 'appearance', 'description', 'location'].map((f) => g.claims[f]?.value).find(Boolean); // the place is the last resort
+  if (hanging) {
+    const NS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(NS, 'svg'), path = document.createElementNS(NS, 'path');
+    svg.setAttribute('viewBox', '0 0 56 48');
+    path.setAttribute('pathLength', '1');
+    path.setAttribute('d', 'M0 48L56 2');
+    svg.append(path);
+    b.append(el('span', { className: 'branch', ariaHidden: 'true' }, svg, el('span', { textContent: hanging })));
+  }
+  // The branch reaches right, and flips only if its 262px would run past the row's edge.
+  const aim = () => { const r = b.getBoundingClientRect(); b.classList.toggle('flip', r.x + r.width / 2 + 262 > stage.getBoundingClientRect().right); };
   let hoverTimer = 0;
   b.onpointerenter = () => {
+    aim();
     if (glideFrame || performance.now() < hoverBlockedUntil) return;
     clearTimeout(hoverTimer);
     hoverTimer = setTimeout(() => {
@@ -355,7 +392,7 @@ $('lineup').append(...ghosts.map((g) => {
     }, 80);
   };
   b.onpointerleave = () => { clearTimeout(hoverTimer); hoverTimer = 0; move(false); };
-  b.onfocus = () => move(true);
+  b.onfocus = () => { aim(); move(true); };
   b.onblur = () => move(false);
   b.onclick = () => select(g, b);
   return b;
@@ -405,6 +442,18 @@ function glideTo(x, ms = GLIDE_MS, ease = easeInOut) {
   };
   glideFrame = requestAnimationFrame(step);
 }
+// Retargets every frame because the stage is still narrowing while the panel slides in.
+function centre(button) {
+  stopGlide();
+  const from = stage.scrollLeft, start = performance.now(), ms = calm.matches ? 0 : GLIDE_MS;
+  const step = (now) => {
+    glideTarget = button.offsetLeft + (button.offsetWidth - stage.clientWidth) / 2;
+    stage.scrollLeft = glideAt(from, glideTarget, now - start, ms, easeOut);
+    if (now - start >= ms) { glideFrame = 0; document.body.classList.remove('scrolling'); syncEdges(); return; }
+    glideFrame = requestAnimationFrame(step);
+  };
+  glideFrame = requestAnimationFrame(step);
+}
 function stepRow(dir) {
   const step = clickStep(stage.clientWidth, figPitch());
   if (!step) return;
@@ -415,7 +464,7 @@ for (const [id, dir] of [['prev', -1], ['next', 1]]) {
   const edge = $(id);
   edge.onclick = () => stepRow(dir);
 }
-let audio = null, muted = false;
+let audio = null;
 // A finger only counts as a user gesture once it lifts, so keep trying until the sound is actually running.
 function unlockAudio() {
   if (!audio && window.AudioContext) audio = new AudioContext();
@@ -431,16 +480,8 @@ function unlockAudio() {
 addEventListener('pointerup', unlockAudio);
 addEventListener('keydown', unlockAudio);
 
-$('sound').onclick = () => {
-  unlockAudio();
-  muted = !muted;
-  const b = $('sound');
-  b.setAttribute('aria-pressed', String(muted));
-  b.setAttribute('aria-label', muted ? 'Unmute tick sound' : 'Mute tick sound');
-};
-
 function playTick() {
-  if (muted || !audio || audio.state !== 'running') return;
+  if (!audio || audio.state !== 'running') return;
   const t = audio.currentTime;
   const osc = audio.createOscillator();
   const gain = audio.createGain();
@@ -464,6 +505,7 @@ stage.addEventListener('scroll', () => {
   syncEdges();
 }, { passive: true });
 stage.addEventListener('transitionend', measure);
+stage.addEventListener('scroll', () => $('hint').classList.add('gone'), { once: true, passive: true });
 stage.addEventListener('pointerdown', stopGlide); // a finger on the row takes over from a running glide
 addEventListener('resize', measure);
 $('close').onclick = close;

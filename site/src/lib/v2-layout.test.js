@@ -63,12 +63,8 @@ test('18 · a synthesised tick plays as each ghost passes the centre', () => {
   assert.match(script, /addEventListener\('(pointerdown|pointerup|keydown|click)',\s*unlockAudio\b/, 'audio starts on a user gesture');
 });
 
-test('19 · a visible mute toggle exists', () => {
-  const button = html.match(/<button\b[^>]*\bid="sound"[^>]*>/)?.[0] ?? '';
-  assert.ok(button, '<button id="sound"> exists');
-  assert.match(button, /aria-pressed="(true|false)"/, 'toggle state is exposed');
-  assert.match(button, /aria-label="[^"]+"/, 'toggle is labelled');
-  assert.match(script, /\$\('sound'\)/, 'toggle is wired up');
+test('19 · no speaker button (removed at the owner\'s request)', () => {
+  assert.doesNotMatch(html, /id="sound"|\$\('sound'\)/);
 });
 
 const block = (re) => script.match(re)?.[1] ?? '';
@@ -145,12 +141,9 @@ test('26 · the edge arrows are hidden while the phone sheet is open', () => {
   assert.match(off, /(display:\s*none|visibility:\s*hidden)/, '#prev/#next cannot be seen or tapped over the sheet');
 });
 
-test('27 · opening the phone sheet does not move the row underneath', () => {
-  const base = decl('.lineup').match(/padding:[^;]*\s(calc\([^;]*\))\s*(;|$)/)?.[1].trim(); // last value of the shorthand
-  assert.ok(base, 'base .lineup padding-left found');
-  const open = inPhone('.open .lineup');
-  assert.ok(open, 'the phone block overrides .open .lineup');
-  assert.equal(open.match(/padding-left:\s*([^;]+)/)?.[1].trim(), base, 'same padding-left as the closed row');
+test('27 · opening a ghost centres it in the row instead of shifting the row', () => {
+  assert.doesNotMatch(html, /\.open \.lineup/);
+  assert.match(html, /classList\.add\('open'\);\s*centre\(button\);/);
 });
 
 test('28 · audio unlocks on an activating gesture and retries until running', () => {
@@ -163,4 +156,17 @@ test('28 · audio unlocks on an activating gesture and retries until running', (
 
 test('29 · touching the stage stops a running glide', () => {
   assert.match(script, /stage\.(onpointerdown\s*=|addEventListener\('pointerdown',)[^\n]*\bstopGlide\b/, 'pointerdown on #stage calls stopGlide');
+});
+
+test('a hovered ghost grows a branch to one fact or place, only after 1s, without quote marks', () => {
+  assert.match(html, /\.fig:hover \.branch span \{[^}]*transition-delay: 1\.4s/);
+  assert.match(html, /\.fig:hover path \{[^}]*transition-delay: 1s/);
+  assert.match(script, /'description', 'location'\]/, 'falls back to the place');
+  assert.match(script, /el\('span', \{ textContent: hanging \}\)/, 'set as text, never as HTML');
+  assert.doesNotMatch(script, /[“”]/);
+});
+
+test('the row is not greyed at rest (it lagged), only while details are open', () => {
+  assert.doesNotMatch(html, /^\s*\.fig[^{}]*\{[^}]*(?<![-:] )filter: saturate/m);
+  assert.match(html, /\.open \.fig \{ filter: saturate/);
 });
