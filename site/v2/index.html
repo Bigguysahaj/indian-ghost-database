@@ -28,9 +28,9 @@
             padding: 0 calc(50vw - var(--pad)) 0 calc(50vw - var(--pad) + .6vw); transition: padding-left .8s var(--ease); }
   .open .lineup { padding-left: 2vw; }
   /* Each figure is 175% of its column so neighbours stand in front of each other. Only the middle column-width takes the pointer. */
-  .fig { position: relative; width: 220%; margin-left: -60%; pointer-events: none; transition: filter .5s;
-         content-visibility: auto; contain-intrinsic-size: auto 96px; }
+  .fig { position: relative; width: 220%; margin-left: -60%; pointer-events: none; transition: filter .5s; }
   .fig::before { content: ""; position: absolute; inset: 0 27.3%; z-index: 1; pointer-events: auto; }
+  .scrolling .fig::before { pointer-events: none; }
   .portrait { position: relative; display: block; width: 100%; aspect-ratio: 1.12 / 1; }
   .portrait img, .portrait canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; image-rendering: pixelated; }
   .fig:hover, .fig:focus-visible, .fig[aria-pressed="true"] { z-index: 1; }
@@ -61,8 +61,17 @@
   /* Ink bleeding into paper (SVG #bleed filter), with a faint grainy pink halo. */
   #name { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(38px, 4.6vw, 80px); font-weight: 500; line-height: 1.08; letter-spacing: 0; overflow-wrap: anywhere; color: #262626; padding: 8px 0;
           filter: url(#bleed); }
+  #tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  #tags:empty { display: none; }
+  .tag { padding: 4px 10px; border-radius: 99px; font-size: 11px; font-weight: 500; letter-spacing: .02em;
+         color: #5c2740; background: rgb(224 72 134 / .06); border: 1px solid rgb(142 40 98 / .14); }
+  .tag.region { color: var(--grey); background: #f5f5f7; border-color: transparent; }
   #teaser { margin-top: 12px; max-width: 36ch; font-size: clamp(15px, 1.25vw, 19px); line-height: 1.45; letter-spacing: -.01em; color: var(--grey); }
-  #note { margin-top: 22px; padding: 7px 14px; border-radius: 99px; background: #f5f5f7; font-size: 12px; font-weight: 500; color: var(--grey); }
+  #facts { margin-top: 16px; max-width: 38ch; display: grid; gap: 8px; }
+  #facts:empty { display: none; }
+  .fact { font-size: 13px; line-height: 1.45; color: var(--ink); }
+  .fact b { display: inline-block; margin-right: 8px; font-size: 10px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--grey); }
+  #note { margin-top: 20px; padding: 7px 14px; border-radius: 99px; background: #f5f5f7; font-size: 12px; font-weight: 500; color: var(--grey); }
 
   .round { width: 44px; height: 44px; border-radius: 50% !important; background: rgb(245 245 247 / .8); backdrop-filter: saturate(180%) blur(20px); font-size: 18px; transition: opacity .3s, scale .4s var(--ease), background .2s; }
   .round:hover { background: #e8e8ed; scale: 1.06; }
@@ -128,7 +137,9 @@
   <button class="round" id="close" type="button" aria-label="Close details">×</button>
   <div id="art"></div>
   <h2 id="name"></h2>
+  <div id="tags"></div>
   <p id="teaser"></p>
+  <div id="facts"></div>
   <p id="note"></p>
 </aside>
 <button class="edge" id="prev" type="button" aria-label="Scroll left"><span class="round">←</span></button>
@@ -157,6 +168,14 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
   }
   g.putImageData(d, 0, 0);
   document.documentElement.style.setProperty('--grain', `url(${c.toDataURL()})`);
+}
+
+// Suppress CSS hover transitions on passing row figures while scrolling/gliding.
+let scrollEndTimer = 0;
+function markScrolling() {
+  document.body.classList.add('scrolling');
+  clearTimeout(scrollEndTimer);
+  scrollEndTimer = setTimeout(() => { if (!glideFrame) document.body.classList.remove('scrolling'); }, 80);
 }
 
 // Idle figures stay as static <img> so scrolling never syncs 84 2D canvas surfaces; a <canvas> mounts only while swaying.
@@ -226,6 +245,7 @@ function portrait(g) {
     }
   }
   function tick(time) {
+    if (!box.isConnected) { strength = 0; frame = 0; unmountCanvas(); return; }
     strength += (target - strength) * .08;
     if (!target && strength < .01) { strength = 0; frame = 0; unmountCanvas(); return; }
     mountCanvas();
@@ -257,21 +277,53 @@ function close() {
   selected = null;
   document.body.classList.remove('open');
 }
+const REGION_RULES = [
+  [/kumaon/i, 'Kumaon', 'Himalayas'], [/himalaya/i, null, 'Himalayas'],
+  [/sundarbans/i, 'Sundarbans', 'East'], [/purulia/i, 'Purulia', 'East'],
+  [/bengal|bangladesh/i, 'Bengal', 'East'], [/bihar/i, 'Bihar', 'East'],
+  [/jharkhand/i, 'Jharkhand', 'East'], [/assam/i, 'Assam', 'Northeast'],
+  [/eastern india/i, null, 'East'], [/northeastern/i, null, 'Northeast'],
+  [/konkan/i, 'Konkan', 'West'], [/maharashtra|marathi/i, 'Maharashtra', 'West'],
+  [/gujarat|kutch|banni/i, 'Gujarat', 'West'], [/punjab/i, 'Punjab', 'North'],
+  [/madhya pradesh/i, 'Madhya Pradesh', 'Central'],
+  [/kerala|malabar/i, 'Kerala', 'South'], [/karnataka|bengaluru/i, 'Karnataka', 'South'],
+  [/tamil/i, 'Tamil Nadu', 'South'], [/godavari/i, 'Godavari', 'South'],
+  [/south india/i, null, 'South'], [/south asia|indian/i, 'Pan-India', null],
+];
+function regionTags(loc) {
+  if (!loc) return [];
+  const places = new Set(), regions = new Set();
+  for (const [re, place, region] of REGION_RULES) {
+    if (!re.test(loc)) continue;
+    if (place) places.add(place);
+    if (region) regions.add(region);
+  }
+  return [...[...places].slice(0, 2).map((t) => [t, 'tag']), ...[...regions].slice(0, 1).map((t) => [t, 'tag region'])];
+}
+
 function select(g, button) {
   if (button === selected) return close();
   if (selected) { selected.ariaPressed = 'false'; selected.firstChild.move(false); $('art').firstChild.move(false); }
   selected = button;
-  button.firstChild.move(true);
+  button.firstChild.move(false);
   button.ariaPressed = 'true';
-  const teaser = ['classification', 'description', 'habitat', 'appearance'].map((f) => g.claims[f]?.value).find(Boolean);
+  const teaserField = ['classification', 'description', 'habitat', 'appearance'].find((f) => g.claims[f]?.value);
+  const teaser = teaserField ? g.claims[teaserField].value : null;
   const large = portrait(g);
   $('art').replaceChildren(large);
   large.move(true);
   $('name').textContent = g.name;
+  $('tags').replaceChildren(...regionTags(g.claims.location?.value).map(([text, className]) => el('span', { className, textContent: text })));
   $('teaser').textContent = teaser ?? 'Name only. No sourced description yet.';
+  const factDefs = [['behavior', 'Habit'], ['habitat', 'Haunt'], ['cool_fact', 'Note'], ['protections', 'Ward'], ['origin_story', 'Origin'], ['appearance', 'Form']];
+  const facts = factDefs
+    .filter(([f]) => f !== teaserField && g.claims[f]?.value)
+    .slice(0, 3)
+    .map(([f, label]) => el('p', { className: 'fact' }, el('b', { textContent: label }), g.claims[f].value));
+  $('facts').replaceChildren(...facts);
   $('note').textContent = `AI concept art · ${g.research_status.replace('_', ' ')}`;
   document.body.classList.add('open');
-  if (!calm.matches) for (const id of ['name', 'teaser', 'note']) $(id).animate(
+  if (!calm.matches) for (const id of ['name', 'tags', 'teaser', 'facts', 'note']) $(id).animate(
     [{ opacity: 0, translate: '0 10px' }, { opacity: 1, translate: '0 0' }], { duration: 900, easing: 'ease-out' });
   if (!calm.matches) {
     // The blur clears and the ink spreads inside #bleed, so the filter never drops off mid-intro.
@@ -292,7 +344,7 @@ const stage = $('stage');
 let hoverBlockedUntil = 0;
 $('lineup').append(...ghosts.map((g) => {
   const b = el('button', { className: 'fig', type: 'button', ariaLabel: g.name, ariaPressed: 'false' }, portrait(g));
-  const move = (on) => b.firstChild.move(on || b === selected);
+  const move = (on) => b.firstChild.move(on);
   let hoverTimer = 0;
   b.onpointerenter = () => {
     if (glideFrame || performance.now() < hoverBlockedUntil) return;
@@ -330,6 +382,7 @@ let glideFrame = 0, glideTarget = 0;
 function stopGlide() {
   cancelAnimationFrame(glideFrame);
   glideFrame = 0;
+  document.body.classList.remove('scrolling');
 }
 function glideTo(x, ms = GLIDE_MS, ease = easeInOut) {
   stopGlide();
@@ -342,11 +395,12 @@ function glideTo(x, ms = GLIDE_MS, ease = easeInOut) {
     syncEdges();
     return;
   }
+  markScrolling();
   const start = performance.now();
   const step = (now) => {
     const elapsed = now - start;
     stage.scrollLeft = glideAt(from, to, elapsed, ms, ease);
-    if (elapsed >= ms) { glideFrame = 0; syncEdges(); return; }
+    if (elapsed >= ms) { glideFrame = 0; document.body.classList.remove('scrolling'); syncEdges(); return; }
     glideFrame = requestAnimationFrame(step);
   };
   glideFrame = requestAnimationFrame(step);
@@ -403,6 +457,7 @@ function playTick() {
 let lastScroll = stage.scrollLeft;
 stage.addEventListener('scroll', () => {
   hoverBlockedUntil = performance.now() + 120;
+  markScrolling();
   const x = stage.scrollLeft;
   if (ticksBetween(lastScroll, x, pitch || figPitch(), halfW) > 0) playTick();
   lastScroll = x;
