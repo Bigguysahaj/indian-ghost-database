@@ -76,14 +76,21 @@
   .edge:hover .round, .edge:focus-visible .round { opacity: 1; scale: 1; }
   #next { right: 0; } #prev { left: 0; }
   @media (hover: none) { .edge { top: auto; bottom: var(--pad); height: 48px; } .edge .round { opacity: 1; scale: 1; } }
-  @media (max-width: 800px) {
-    .lineup { grid-auto-columns: 16.5vw; }
+  /* Phones: narrow screens, plus short touch screens (a phone held sideways). */
+  @media (max-width: 800px), (max-height: 500px) and (pointer: coarse) {
+    .lineup { grid-auto-columns: min(16.5vw, 22vh); }
     .fig { width: 115%; margin-left: -7.5%; }
     .fig::before { inset: 0 6.5%; }
     /* On phones the details are a full-screen sheet over the row. */
     .open #stage { right: var(--pad); }
-    #panel { inset: 0; width: auto; padding: var(--pad); background: #fff; }
-    #close { top: var(--pad); right: var(--pad); }
+    .open .lineup { padding-left: calc(50vw - var(--pad) + .6vw); }
+    .open .edge { display: none; }
+    #panel { inset: 0; width: auto; padding: calc(var(--pad) + 52px) var(--pad) var(--pad); background: #fff;
+             overflow-y: auto; justify-content: safe center; }
+    /* No slide here: any translate on the sheet would make the fixed close button scroll away with it. */
+    #panel, .open #panel { translate: none; }
+    #art { width: min(100%, 440px, 40svh); flex-shrink: 0; }
+    #close { position: fixed; top: var(--pad); right: var(--pad); }
   }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 </style>
@@ -279,12 +286,20 @@ for (const [id, dir] of [['prev', -1], ['next', 1]]) {
   edge.onclick = () => stepRow(dir);
 }
 let audio = null, muted = false;
+// A finger only counts as a user gesture once it lifts, so keep trying until the sound is actually running.
 function unlockAudio() {
   if (!audio && window.AudioContext) audio = new AudioContext();
-  if (audio?.state === 'suspended') audio.resume().catch(() => {});
+  if (!audio) return;
+  const stopWhenRunning = () => {
+    if (audio.state !== 'running') return;
+    removeEventListener('pointerup', unlockAudio);
+    removeEventListener('keydown', unlockAudio);
+  };
+  if (audio.state === 'suspended') audio.resume().then(stopWhenRunning).catch(() => {});
+  else stopWhenRunning();
 }
-addEventListener('pointerdown', unlockAudio, { once: true });
-addEventListener('keydown', unlockAudio, { once: true });
+addEventListener('pointerup', unlockAudio);
+addEventListener('keydown', unlockAudio);
 
 $('sound').onclick = () => {
   unlockAudio();
@@ -317,6 +332,7 @@ stage.addEventListener('scroll', () => {
   syncEdges();
 }, { passive: true });
 stage.addEventListener('transitionend', measure);
+stage.addEventListener('pointerdown', stopGlide); // a finger on the row takes over from a running glide
 addEventListener('resize', measure);
 $('close').onclick = close;
 stage.onclick = (e) => { if (!e.target.closest('.fig')) close(); };

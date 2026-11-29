@@ -1,4 +1,4 @@
-// Issues 13-23: structural checks on the single-file /v2/ mockup (site/v2/index.html).
+// Issues 13-29: structural checks on the single-file /v2/ mockup (site/v2/index.html).
 // Run all: node --test site/src/lib/v2-layout.test.js
 // Run one issue: node --test --test-name-pattern="^14 " site/src/lib/v2-layout.test.js
 import { test } from 'node:test';
@@ -59,7 +59,8 @@ test('18 · a synthesised tick plays as each ghost passes the centre', () => {
   assert.match(script, /create(Oscillator|Buffer)\(/, 'sound is generated, not loaded');
   assert.doesNotMatch(html, /<audio\b|\.(mp3|wav|ogg|m4a)\b/, 'no audio files');
   assert.match(script, /'scroll'|onscroll/, 'ticks follow the scroll position');
-  assert.match(script, /'(pointerdown|keydown|click)'[^;]*once:\s*true/, 'audio starts on the first user gesture');
+  // The `{ once: true }` assertion was removed: issue 28 keeps retrying the unlock until the context runs.
+  assert.match(script, /addEventListener\('(pointerdown|pointerup|keydown|click)',\s*unlockAudio\b/, 'audio starts on a user gesture');
 });
 
 test('19 · a visible mute toggle exists', () => {
@@ -113,4 +114,53 @@ test('23 · the wheel glides smoothly instead of jumping', () => {
   assert.match(wheel, /\bglideTo\(/, 'wheel retargets the glide');
   assert.match(wheel, /wheelDelta\(e\)/);
   assert.match(wheel, /\bWHEEL_MS\b[\s\S]*\beaseOut\b/, 'short ease-out glide');
+});
+
+// Issues 24-29: /v2/ on phones. `phone` is the body of the @media block that holds the phone layout (max-width: 800px).
+const medias = [...css.matchAll(/@media([^{]+)\{((?:[^{}]*\{[^{}]*\})*)[^{}]*\}/g)].map((m) => ({ query: m[1].trim(), body: m[2] }));
+const phoneMedia = medias.find((m) => /max-width:\s*800px/.test(m.query)) ?? { query: '', body: '' };
+const inPhone = (sel) => [...phoneMedia.body.matchAll(/([^{}]+)\{([^{}]*)\}/g)]
+  .filter((m) => m[1].split(',').map((s) => s.trim()).includes(sel)).map((m) => m[2]).join(';');
+
+test('24 · short touch screens (landscape phones) get the phone layout', () => {
+  assert.match(inPhone('.lineup'), /grid-auto-columns:/, 'the phone block still sets the bigger columns');
+  const alts = phoneMedia.query.split(',').map((q) => q.trim());
+  assert.ok(alts.some((q) => /max-width:\s*800px/.test(q)), 'narrow screens still match');
+  assert.ok(alts.some((q) => /max-height:\s*\d+px/.test(q) && /(pointer:\s*coarse|hover:\s*none)/.test(q)),
+    'a short screen with a touch pointer also matches (e.g. "(max-height: 500px) and (pointer: coarse)")');
+  assert.ok(!alts.some((q) => /max-height/.test(q) && !/(pointer:\s*coarse|hover:\s*none)/.test(q)),
+    'a short desktop window with a mouse keeps the desktop layout');
+});
+
+test('25 · the phone detail sheet scrolls vertically and stays closable', () => {
+  const panel = inPhone('#panel');
+  assert.match(panel, /overflow-y:\s*auto/, 'sheet scrolls when its content is taller than the screen');
+  assert.match(panel, /justify-content:\s*(safe\s+center|flex-start|start)\b/, 'top of the content is never clipped above the scroll area');
+  assert.match(inPhone('#art'), /width:[^;]*\d+s?vh/, 'art is capped by the screen height on phones');
+  assert.match(inPhone('#close'), /position:\s*(fixed|sticky)/, 'close button stays on screen while the sheet scrolls');
+});
+
+test('26 · the edge arrows are hidden while the phone sheet is open', () => {
+  const off = ['.open .edge', 'body.open .edge'].map(inPhone).join(';');
+  assert.match(off, /(display:\s*none|visibility:\s*hidden)/, '#prev/#next cannot be seen or tapped over the sheet');
+});
+
+test('27 · opening the phone sheet does not move the row underneath', () => {
+  const base = decl('.lineup').match(/padding:[^;]*\s(calc\([^;]*\))\s*(;|$)/)?.[1].trim(); // last value of the shorthand
+  assert.ok(base, 'base .lineup padding-left found');
+  const open = inPhone('.open .lineup');
+  assert.ok(open, 'the phone block overrides .open .lineup');
+  assert.equal(open.match(/padding-left:\s*([^;]+)/)?.[1].trim(), base, 'same padding-left as the closed row');
+});
+
+test('28 · audio unlocks on an activating gesture and retries until running', () => {
+  assert.doesNotMatch(script, /addEventListener\('pointerdown',\s*unlockAudio/, 'pointerdown does not grant user activation on touch');
+  assert.match(script, /addEventListener\('(pointerup|click)',\s*unlockAudio\b/, 'unlock on pointerup or click');
+  assert.match(script, /addEventListener\('keydown',\s*unlockAudio\b/, 'keyboard still unlocks');
+  assert.doesNotMatch(script, /addEventListener\('\w+',\s*unlockAudio\s*,\s*\{[^}]*once:\s*true/, 'no one-shot listener, so a failed resume is retried');
+  assert.match(script, /removeEventListener\('(pointerup|click)',\s*unlockAudio\b/, 'listeners are removed once the context is running');
+});
+
+test('29 · touching the stage stops a running glide', () => {
+  assert.match(script, /stage\.(onpointerdown\s*=|addEventListener\('pointerdown',)[^\n]*\bstopGlide\b/, 'pointerdown on #stage calls stopGlide');
 });
