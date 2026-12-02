@@ -9,7 +9,2700 @@
       "year": 2021,
       "url": "https://www.alephbookcompany.com/book/the-book-of-indian-ghosts/",
       "consulted_material": "User-supplied contents photographs; publisher synopsis; authorised introduction excerpt. Full book chapters not consulted.",
-      "rights": "Copyrighted source. Book text and illustrations are not included or relicensed."
+      "rights": "Copyrighted source. Book text and illustrations are not included or relicensed.",
+      "regions": [
+        "All India"
+      ],
+      "covers": [],
+      "bibliography_status": "seed_list"
+    },
+    {
+      "id": "crooke-prfl-1896",
+      "type": "book",
+      "title": "The Popular Religion and Folk-Lore of Northern India (new ed., 2 vols)",
+      "author": "William Crooke",
+      "year": 1896,
+      "url": "https://archive.org/details/popularreligionf01croouoft",
+      "urls": [
+        "https://archive.org/details/popularreligionf01croouoft",
+        "https://archive.org/details/popularreligionf02croo"
+      ],
+      "regions": [
+        "North India",
+        "Himalaya",
+        "Bihar",
+        "Punjab",
+        "Bundelkhand",
+        "Bombay Presidency"
+      ],
+      "covers": [
+        {
+          "ghost_id": "aacheri",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V \"Worship of the Malevolent Dead\", section \"Hill Demons\", pp. 263-264 (cites Atkinson, Himalayan Gazetteer ii.825 ff.)"
+        },
+        {
+          "ghost_id": "runia",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V \"Hill Demons\", p. 264 (\"Runiya\", demon of avalanche and landslip)"
+        },
+        {
+          "ghost_id": "jilaiya",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V \"Birth Fiends\", p. 264 (cites Grierson, Bihar Peasant Life 408)"
+        },
+        {
+          "ghost_id": "chordewa",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V \"Birth Fiends\", p. 264 (\"Chordevan\" of the Oraons; cites Dalton 251)"
+        },
+        {
+          "ghost_id": "gayal",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V \"Bhuts in general\" (Gayal, the sonless ghost)"
+        },
+        {
+          "ghost_id": "masan",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V, section \"Masan\""
+        },
+        {
+          "ghost_id": "dund",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V (the Dund, \"truncated\" headless ghost)"
+        },
+        {
+          "ghost_id": "skondhokata",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V (Dund described as a close relation of the Skandhakata)"
+        },
+        {
+          "ghost_id": "khabish",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V (Khabish compared with Masan)"
+        },
+        {
+          "ghost_id": "preta",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V, section \"The Pret\""
+        },
+        {
+          "ghost_id": "pishachas",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V, section \"The Pisacha\""
+        },
+        {
+          "ghost_id": "chudail",
+          "confidence": "text_confirmed",
+          "locator": "Vol I (multiple \"Churel\" passages)"
+        },
+        {
+          "ghost_id": "pari",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V, section \"The Pari and Jinn\", p. 265 ff."
+        },
+        {
+          "ghost_id": "jinn",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V, section \"The Pari and Jinn\", p. 265 ff."
+        },
+        {
+          "ghost_id": "ifrit",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. V (Ifrit named among jinn classes)"
+        },
+        {
+          "ghost_id": "dakini",
+          "confidence": "text_confirmed",
+          "locator": "Vol I (Dakini listed among demon classes; \"harpy or Dakini\")"
+        },
+        {
+          "ghost_id": "sakini",
+          "confidence": "text_confirmed",
+          "locator": "Vol I (Sakini listed with Bhutas, Pretas, Pisachas)"
+        },
+        {
+          "ghost_id": "brahmadaitya",
+          "confidence": "text_confirmed",
+          "locator": "Vol I ch. IV (Brahm, the malignant Brahman ghost; Harshu Panre) - identity with Brahmadaitya needs review"
+        },
+        {
+          "ghost_id": "mamdo",
+          "confidence": "likely",
+          "locator": "Vol I mentions the euphemistic title \"Mamduh\" - check identity"
+        },
+        {
+          "ghost_id": "aayeri",
+          "confidence": "likely",
+          "locator": "Existing evidence record crooke-1896-v1 cites \"Airi\"; identity unconfirmed"
+        },
+        {
+          "ghost_id": "viran",
+          "confidence": "likely",
+          "locator": "Vol I (Bir, \"malignant ghost of some one who died a violent death\") - identity unconfirmed"
+        },
+        {
+          "ghost_id": "succubus",
+          "confidence": "likely",
+          "locator": "Vol I p. 264 compares Runiya with incubus/succubus"
+        },
+        {
+          "ghost_id": "adam-bhediya",
+          "confidence": "likely",
+          "locator": "Vol II, section \"The Tiger\" (were-wolf and were-tiger beliefs); the name Adam Bhediya is not checked"
+        },
+        {
+          "ghost_id": "vetala",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "gandharva",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "rakshasa",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "putana",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "yugini",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "shayeed",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "dakan-sakan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "nishidaak",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "notes": "The existing evidence record crooke-1896-v1 points at the same work. Page numbers are from the archive.org scan of the 1896 edition.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "jackson-enthoven-konkan-1915",
+      "type": "book",
+      "title": "Folklore Notes, Vol. II: Konkan",
+      "author": "A. M. T. Jackson; R. E. Enthoven (compiler)",
+      "year": 1915,
+      "url": "https://archive.org/details/india.history.resource.93555",
+      "regions": [
+        "Konkan",
+        "Maharashtra",
+        "Kolhapur"
+      ],
+      "covers": [
+        {
+          "ghost_id": "munjya",
+          "confidence": "text_confirmed",
+          "locator": "pp. 54-55, list of the principal malignant spirits of the Konkan, no. 5 \"Munja\""
+        },
+        {
+          "ghost_id": "zoting",
+          "confidence": "text_confirmed",
+          "locator": "p. 55, no. 9 \"Zoting\""
+        },
+        {
+          "ghost_id": "chetkin",
+          "confidence": "text_confirmed",
+          "locator": "p. 55, no. 8 \"Chetak\" (also \"Chetaks and Chetakins\") - check that Chetak = Chetkin"
+        },
+        {
+          "ghost_id": "samandha",
+          "confidence": "text_confirmed",
+          "locator": "p. 55, no. 3 \"Sambandha\" - spirit of one who dies without an heir"
+        },
+        {
+          "ghost_id": "vetala",
+          "confidence": "text_confirmed",
+          "locator": "p. 54, no. 1 \"Vetal\", king of spirits"
+        },
+        {
+          "ghost_id": "brahmarakshasa",
+          "confidence": "text_confirmed",
+          "locator": "p. 54, Brahma Rakshasa in the Pipal tree (Kolhapur)"
+        },
+        {
+          "ghost_id": "sakini",
+          "confidence": "text_confirmed",
+          "locator": "p. 56, \"Shakini is the ghost of an unmarried girl\""
+        },
+        {
+          "ghost_id": "viran",
+          "confidence": "likely",
+          "locator": "p. 55, no. 10 \"Vir\", ghost of an unmarried Kshatriya - identity unconfirmed"
+        },
+        {
+          "ghost_id": "dakan-sakan",
+          "confidence": "likely",
+          "locator": "p. 56, Hadal \"also known as Dakan in the Kolhapur district\""
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "notes": "Compiled from Bombay Gazetteer folklore materials sent in by local schoolmasters. Each spirit entry names an informant.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "thurston-omens-1912",
+      "type": "book",
+      "title": "Omens and Superstitions of Southern India",
+      "author": "Edgar Thurston",
+      "year": 1912,
+      "url": "https://archive.org/details/omensandsupersti35690gut",
+      "regions": [
+        "Tamil Nadu",
+        "Andhra (Godavari)",
+        "Kerala",
+        "Karnataka"
+      ],
+      "covers": [
+        {
+          "ghost_id": "chedipe",
+          "confidence": "text_confirmed",
+          "locator": "Chedipe passage: sorceresses of the Godavari district who ride a tiger at night"
+        },
+        {
+          "ghost_id": "kutti-chaathan",
+          "confidence": "text_confirmed",
+          "locator": "Kuttichattan, \"Boy Satan\", the mischievous servant spirit"
+        },
+        {
+          "ghost_id": "mohini",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "muni-pei",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "malandu",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "kollivai-pisaasu",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "bedi-punjab-1971",
+      "type": "book",
+      "title": "Folklore of the Punjab",
+      "author": "Sohinder Singh Bedi",
+      "year": 1971,
+      "publisher": "National Book Trust",
+      "url": "https://archive.org/details/in.ernet.dli.2015.172437",
+      "regions": [
+        "Punjab"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dakan-sakan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "shayeed",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "gayal",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "masan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "jinn",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pari",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Popular survey for the NBT \"Folklore of India\" series; light on citations.",
+      "notes": "Has Ichhadhari/Chhaleda (see candidate chhaleda).",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "oakley-gairola-1935",
+      "type": "book",
+      "title": "Himalayan Folklore: Kumaon and West Nepal",
+      "author": "E. S. Oakley; Tara Dutt Gairola",
+      "year": 1935,
+      "url": "https://archive.org/details/in.ernet.dli.2015.108282",
+      "regions": [
+        "Kumaon",
+        "West Nepal",
+        "Himalaya"
+      ],
+      "covers": [
+        {
+          "ghost_id": "aacheri",
+          "confidence": "text_confirmed",
+          "locator": "Fairies \"called the Acharis, Kechries, Pari or Chancharis in the Himalayas\""
+        },
+        {
+          "ghost_id": "masan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "khabish",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "aayeri",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "runia",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pari",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Missionary-era collection; translations are free.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "atkinson-himalayan-gazetteer",
+      "type": "gazetteer",
+      "title": "The Himalayan Districts of the North-Western Provinces of India (Himalayan Gazetteer), vol. II",
+      "author": "Edwin T. Atkinson",
+      "year": 1884,
+      "url": "https://archive.org/details/dli.bengal.10689.15134",
+      "urls": [
+        "https://archive.org/details/dli.bengal.10689.15134",
+        "https://archive.org/details/dli.csl.3037"
+      ],
+      "regions": [
+        "Kumaon",
+        "Garhwal",
+        "Himalaya"
+      ],
+      "covers": [
+        {
+          "ghost_id": "aacheri",
+          "confidence": "cited_by_other",
+          "locator": "vol. ii p. 825 ff., cited by Crooke for hill demons"
+        },
+        {
+          "ghost_id": "runia",
+          "confidence": "cited_by_other",
+          "locator": "vol. ii p. 831, cited by Crooke"
+        },
+        {
+          "ghost_id": "masan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "khabish",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "aayeri",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "grierson-bihar-1885",
+      "type": "book",
+      "title": "Bihar Peasant Life",
+      "author": "George A. Grierson",
+      "year": 1885,
+      "url": "https://archive.org/details/in.ernet.dli.2015.49020",
+      "regions": [
+        "Bihar"
+      ],
+      "covers": [
+        {
+          "ghost_id": "jilaiya",
+          "confidence": "cited_by_other",
+          "locator": "p. 408, cited by Crooke"
+        },
+        {
+          "ghost_id": "gutiya-deo",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pandabba",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pyachapechi",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "nishidaak",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "dalton-1872",
+      "type": "book",
+      "title": "Descriptive Ethnology of Bengal",
+      "author": "Edward Tuite Dalton",
+      "year": 1872,
+      "url": "https://archive.org/details/bub_gb_dX9t4rfPYUwC",
+      "regions": [
+        "Bengal Presidency",
+        "Chota Nagpur",
+        "Assam"
+      ],
+      "covers": [
+        {
+          "ghost_id": "chordewa",
+          "confidence": "cited_by_other",
+          "locator": "p. 251, cited by Crooke for the Oraon \"Chordevan\""
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "crooke-tribes-nwp-1896",
+      "type": "book",
+      "title": "The Tribes and Castes of the North-Western Provinces and Oudh (4 vols)",
+      "author": "William Crooke",
+      "year": 1896,
+      "url": "https://archive.org/details/tribescastesofno02wcro",
+      "urls": [
+        "https://archive.org/details/tribescastesofno02wcro",
+        "https://archive.org/details/tribescastesofno03croo"
+      ],
+      "regions": [
+        "Uttar Pradesh",
+        "Uttarakhand"
+      ],
+      "covers": [
+        {
+          "ghost_id": "masan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "chudail",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "brahmadaitya",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "risley-1891",
+      "type": "book",
+      "title": "The Tribes and Castes of Bengal",
+      "author": "H. H. Risley",
+      "year": 1891,
+      "url": "https://archive.org/details/tribesandcastes00rislgoog",
+      "regions": [
+        "Bengal",
+        "Bihar",
+        "Odisha"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "damori",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "russell-hiralal-1916",
+      "type": "book",
+      "title": "The Tribes and Castes of the Central Provinces of India (4 vols)",
+      "author": "R. V. Russell; Hira Lal",
+      "year": 1916,
+      "url": "https://archive.org/details/tribescastesofce01russ_0",
+      "regions": [
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Vidarbha"
+      ],
+      "covers": [
+        {
+          "ghost_id": "reech",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "chordewa",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "rose-glossary-1911",
+      "type": "book",
+      "title": "A Glossary of the Tribes and Castes of the Punjab and North-West Frontier Province",
+      "author": "H. A. Rose (from Ibbetson and Maclagan)",
+      "year": 1911,
+      "url": "https://archive.org/details/glossaryoftribes03rose",
+      "regions": [
+        "Punjab",
+        "Khyber Pakhtunkhwa"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dakan-sakan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "shayeed",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "gayal",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "masan",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "thurston-castes-1909",
+      "type": "book",
+      "title": "Castes and Tribes of Southern India (7 vols)",
+      "author": "Edgar Thurston; K. Rangachari",
+      "year": 1909,
+      "url": "https://archive.org/details/dli.csl.7195",
+      "regions": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "covers": [
+        {
+          "ghost_id": "muni-pei",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "mohini",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "kollivai-pisaasu",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "chedipe",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "iyer-mysore-1928",
+      "type": "book",
+      "title": "The Mysore Tribes and Castes",
+      "author": "L. K. Ananthakrishna Iyer",
+      "year": 1928,
+      "url": "https://archive.org/details/in.ernet.dli.2015.22883",
+      "regions": [
+        "Karnataka"
+      ],
+      "covers": [
+        {
+          "ghost_id": "nali-ba",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "malandu",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "iyer-cochin-1909",
+      "type": "book",
+      "title": "The Cochin Tribes and Castes",
+      "author": "L. K. Ananthakrishna Iyer",
+      "year": 1909,
+      "url": "https://archive.org/details/pli.kerala.rare.9235",
+      "regions": [
+        "Kerala"
+      ],
+      "covers": [
+        {
+          "ghost_id": "kutti-chaathan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "mohini",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "logan-malabar-1887",
+      "type": "book",
+      "title": "Malabar Manual",
+      "author": "William Logan",
+      "year": 1887,
+      "url": "https://archive.org/details/malabarmanual0000loga",
+      "regions": [
+        "Kerala (Malabar)"
+      ],
+      "covers": [
+        {
+          "ghost_id": "kutti-chaathan",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "whitehead-1921",
+      "type": "book",
+      "title": "The Village Gods of South India",
+      "author": "Henry Whitehead",
+      "year": 1921,
+      "url": "https://archive.org/details/villagegodssout01whitgoog",
+      "regions": [
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "covers": [
+        {
+          "ghost_id": "muni-pei",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "mohini",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "malandu",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact. Written by an Anglican bishop.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "oman-1908",
+      "type": "book",
+      "title": "Cults, Customs and Superstitions of India",
+      "author": "John Campbell Oman",
+      "year": 1908,
+      "url": "https://archive.org/details/cultscustomssupe00omanuoft",
+      "regions": [
+        "North India",
+        "Punjab"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pari",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "jinn",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "shayeed",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "abbott-1932",
+      "type": "book",
+      "title": "The Keys of Power: A Study of Indian Ritual and Belief",
+      "author": "J. Abbott",
+      "year": 1932,
+      "url": "https://archive.org/details/in.ernet.dli.2015.219400",
+      "regions": [
+        "Maharashtra",
+        "Deccan"
+      ],
+      "covers": [
+        {
+          "ghost_id": "munjya",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "samandha",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "zoting",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "chetkin",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "enthoven-folklore-bombay-1924",
+      "type": "book",
+      "title": "The Folklore of Bombay",
+      "author": "R. E. Enthoven",
+      "year": 1924,
+      "url": "https://archive.org/details/in.ernet.dli.2015.22214",
+      "regions": [
+        "Gujarat",
+        "Maharashtra",
+        "Konkan"
+      ],
+      "covers": [
+        {
+          "ghost_id": "chirbatti",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "munjya",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "zoting",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact. A keyword search of this scan found no ghost names; read the chapters directly.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "pnq-1883",
+      "type": "journal",
+      "title": "Panjab Notes and Queries (vols 1-3), continued as Indian / North Indian Notes and Queries",
+      "author": "R. C. Temple (ed.)",
+      "year": 1883,
+      "url": "https://archive.org/details/pnq_v1",
+      "regions": [
+        "Punjab",
+        "North India"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dakan-sakan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "shayeed",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "gayal",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "masan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "chudail",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "notes": "Crooke cites these short notes constantly; the 1908 index (archive.org cu31924073780425) is the fastest way in.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "temple-legends-panjab",
+      "type": "book",
+      "title": "The Legends of the Panjab (3 vols)",
+      "author": "R. C. Temple",
+      "year": 1884,
+      "url": "https://archive.org/details/india.history.resource.89085",
+      "urls": [
+        "https://archive.org/details/india.history.resource.89085",
+        "https://archive.org/details/india.history.resource.89086"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "covers": [
+        {
+          "ghost_id": "shayeed",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "jinn",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pari",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "indian-antiquary",
+      "type": "journal",
+      "title": "The Indian Antiquary (1872-1933)",
+      "author": "various (ed. R. C. Temple and others)",
+      "year": 1872,
+      "url": "https://archive.org/details/in.ernet.dli.2015.207411",
+      "regions": [
+        "All India"
+      ],
+      "covers": [
+        {
+          "ghost_id": "vetala",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "brahmarakshasa",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "notes": "Many volumes on archive.org. The linked volume is vol. 23 (1894).",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "gurdon-khasis-1907",
+      "type": "book",
+      "title": "The Khasis",
+      "author": "P. R. T. Gurdon",
+      "year": 1907,
+      "url": "https://archive.org/details/cu31924024052874",
+      "regions": [
+        "Meghalaya"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "notes": "Has a section \"The Thlen Superstition\" (see candidate thlen).",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "rajkhowa-1905",
+      "type": "book",
+      "title": "Assamese Demonology",
+      "author": "Benudhar Rajkhowa",
+      "year": 1905,
+      "url": "https://archive.org/details/AssameseDemonology",
+      "regions": [
+        "Assam"
+      ],
+      "covers": [
+        {
+          "ghost_id": "puwali",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "damori",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "skondhokata",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Short pamphlet (about 58 KB of OCR text). Names were matched by keyword only; read it in full.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "goswami-assam",
+      "type": "book",
+      "title": "Ballads and Tales of Assam: A Study of the Folklore of Assam",
+      "author": "Praphulladatta Goswami",
+      "year": 1960,
+      "publisher": "Gauhati University",
+      "url": "https://books.google.com/books?id=nV4tAAAAMAAJ",
+      "regions": [
+        "Assam"
+      ],
+      "covers": [
+        {
+          "ghost_id": "puwali",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "damori",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "library_or_preview",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "hutton-angami-1921",
+      "type": "book",
+      "title": "The Angami Nagas",
+      "author": "J. H. Hutton",
+      "year": 1921,
+      "url": "https://archive.org/details/angaminagaswiths00hutt",
+      "regions": [
+        "Nagaland"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "notes": "Has \"tiger-man\" material (see candidate tekhumiavi).",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "hutton-sema-1921",
+      "type": "book",
+      "title": "The Sema Nagas",
+      "author": "J. H. Hutton",
+      "year": 1921,
+      "url": "https://archive.org/details/semanagas00hutt",
+      "regions": [
+        "Nagaland"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "mills-lhota-1922",
+      "type": "book",
+      "title": "The Lhota Nagas",
+      "author": "J. P. Mills",
+      "year": 1922,
+      "url": "https://archive.org/details/TheLhotaNagas",
+      "regions": [
+        "Nagaland"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "mills-ao-1926",
+      "type": "book",
+      "title": "The Ao Nagas",
+      "author": "J. P. Mills",
+      "year": 1926,
+      "url": "https://archive.org/details/in.ernet.dli.2015.143112",
+      "regions": [
+        "Nagaland"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "hodson-meitheis-1908",
+      "type": "book",
+      "title": "The Meitheis",
+      "author": "T. C. Hodson",
+      "year": 1908,
+      "url": "https://archive.org/details/meitheis01hods",
+      "regions": [
+        "Manipur"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "shakespear-lushei-1912",
+      "type": "book",
+      "title": "The Lushei Kuki Clans",
+      "author": "J. Shakespear",
+      "year": 1912,
+      "url": "https://archive.org/details/TheLusheiKukiClans",
+      "regions": [
+        "Mizoram"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "day-1883",
+      "type": "book",
+      "title": "Folk-Tales of Bengal",
+      "author": "Lal Behari Day",
+      "year": 1883,
+      "url": "https://archive.org/details/folktalesofbenga00dayl",
+      "regions": [
+        "Bengal"
+      ],
+      "covers": [
+        {
+          "ghost_id": "brahmadaitya",
+          "confidence": "text_confirmed",
+          "locator": "many Brahmadaitya passages (e.g. \"The Story of the Brahmadaitya\")"
+        },
+        {
+          "ghost_id": "skondhokata",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "shankhchunni",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "mechho-bhoot",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "besho-bhoot",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Literary retellings by a Christian convert-pastor; tales, not ethnography.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "sen-folk-literature-1920",
+      "type": "book",
+      "title": "The Folk-Literature of Bengal",
+      "author": "Dinesh Chandra Sen",
+      "year": 1920,
+      "url": "https://archive.org/details/folkliteratureof00send",
+      "regions": [
+        "Bengal"
+      ],
+      "covers": [
+        {
+          "ghost_id": "shankhchunni",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "mamdo",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "nishidaak",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "besho-bhoot",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "mechho-bhoot",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "jhapri",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "galasi",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "barul",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "kanipishachi",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "potachunni",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "sheekol-buri",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "ekthengo",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "ateswar",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "chanda",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "munish",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "kalpurush",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "sen-eastern-bengal-ballads",
+      "type": "book",
+      "title": "Eastern Bengal Ballads: Mymensing (4 vols)",
+      "author": "Dinesh Chandra Sen (ed.)",
+      "year": 1923,
+      "url": "https://archive.org/details/easternbengaibal11dine",
+      "regions": [
+        "Bengal",
+        "Bangladesh"
+      ],
+      "covers": [
+        {
+          "ghost_id": "mamdo",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "jinn",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "jalais-2010",
+      "type": "book",
+      "title": "Forest of Tigers: People, Politics and Environment in the Sundarbans",
+      "author": "Annu Jalais",
+      "year": 2010,
+      "publisher": "Routledge",
+      "url": "https://archive.org/details/forestoftigerspe0000jala",
+      "urls": [
+        "https://archive.org/details/forestoftigerspe0000jala",
+        "https://www.routledge.com/Forest-of-Tigers-People-Politics-and-Environment-in-the-Sundarbans/Jalais/p/book/9780415690461"
+      ],
+      "regions": [
+        "Sundarbans",
+        "Bengal"
+      ],
+      "covers": [
+        {
+          "ghost_id": "bagowa-bhoot",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "controlled_lending",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Modern anthropology (borrow-only on archive.org). Covers Bonbibi and Dokkhin Rai.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "bompas-santal-1909",
+      "type": "book",
+      "title": "Folklore of the Santal Parganas",
+      "author": "Cecil Henry Bompas (trans., from P. O. Bodding's collection)",
+      "year": 1909,
+      "url": "https://archive.org/details/FolkloreOfTheSantalParganas",
+      "regions": [
+        "Jharkhand",
+        "Santal Parganas"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "nishidaak",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "kanavulo",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "bodding-santal-folk-tales",
+      "type": "book",
+      "title": "Santal Folk Tales (3 vols)",
+      "author": "P. O. Bodding (ed.)",
+      "year": 1925,
+      "url": "https://archive.org/details/in.ernet.dli.2015.23162",
+      "regions": [
+        "Jharkhand",
+        "Santal Parganas"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "notes": "Vol. 3 distinguishes bhut and cupin spirits.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "roy-oraons-1915",
+      "type": "book",
+      "title": "The Oraons of Chota Nagpur",
+      "author": "Sarat Chandra Roy",
+      "year": 1915,
+      "url": "https://archive.org/details/TheOraonsOfChotaNagpur",
+      "regions": [
+        "Jharkhand"
+      ],
+      "covers": [
+        {
+          "ghost_id": "chordewa",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "roy-mundas-1912",
+      "type": "book",
+      "title": "The Mundas and Their Country",
+      "author": "Sarat Chandra Roy",
+      "year": 1912,
+      "url": "https://archive.org/details/in.ernet.dli.2015.22882",
+      "regions": [
+        "Jharkhand"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "elwin-myths-middle-india-1949",
+      "type": "book",
+      "title": "Myths of Middle India",
+      "author": "Verrier Elwin",
+      "year": 1949,
+      "url": "https://archive.org/details/mythsofmiddleind0000verr",
+      "regions": [
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Odisha"
+      ],
+      "covers": [
+        {
+          "ghost_id": "reech",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "daag",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "drakshi",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "elwin-tribal-myths-orissa-1954",
+      "type": "book",
+      "title": "Tribal Myths of Orissa",
+      "author": "Verrier Elwin",
+      "year": 1954,
+      "url": "https://archive.org/details/in.gov.ignca.2054",
+      "regions": [
+        "Odisha"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "das-mahapatra-orissa-1979",
+      "type": "book",
+      "title": "Folklore of Orissa",
+      "author": "Kunjabihari Das; L. K. Mahapatra",
+      "year": 1979,
+      "publisher": "National Book Trust",
+      "url": "https://books.google.com/books?id=Il8tAAAAMAAJ",
+      "regions": [
+        "Odisha"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dayani",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "library_or_preview",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not read. Search results credited authorship inconsistently; confirm the title page.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "dracott-1906",
+      "type": "book",
+      "title": "Simla Village Tales, or Folk Tales from the Himalayas",
+      "author": "Alice Elizabeth Dracott",
+      "year": 1906,
+      "url": "https://archive.org/details/cu31924023641156",
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "covers": [
+        {
+          "ghost_id": "pari",
+          "confidence": "text_confirmed",
+          "locator": "\"The Anar Pari, or Pomegranate Fairy\""
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "knowles-kashmir-1888",
+      "type": "book",
+      "title": "Folk-Tales of Kashmir",
+      "author": "J. Hinton Knowles",
+      "year": 1888,
+      "url": "https://archive.org/details/folktalesofkashm00knowuoft",
+      "regions": [
+        "Kashmir"
+      ],
+      "covers": [
+        {
+          "ghost_id": "pari",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "rakshasa",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pishachas",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "stein-rajatarangini-1900",
+      "type": "primary_text_translation",
+      "title": "Kalhana's Rajatarangini: A Chronicle of the Kings of Kashmir",
+      "author": "M. A. Stein (trans.)",
+      "year": 1900,
+      "url": "https://archive.org/details/india.history.resource.107232",
+      "regions": [
+        "Kashmir"
+      ],
+      "covers": [
+        {
+          "ghost_id": "pishachas",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "yaksha",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "sax-god-of-justice-2009",
+      "type": "book",
+      "title": "God of Justice: Ritual Healing and Social Justice in the Central Himalayas",
+      "author": "William S. Sax",
+      "year": 2009,
+      "publisher": "Oxford University Press",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195335866.001.0001",
+      "regions": [
+        "Garhwal",
+        "Uttarakhand"
+      ],
+      "covers": [
+        {
+          "ghost_id": "masan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "aacheri",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "paywalled",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "notes": "Chapter 6 \"Families and Their Ghosts\". The DOI answered 403 to an automated check but is listed by OUP and in search indexes.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "kingscote-sastri-1890",
+      "type": "book",
+      "title": "Tales of the Sun, or Folklore of Southern India",
+      "author": "Mrs Howard Kingscote; Pandit Natesa Sastri",
+      "year": 1890,
+      "url": "https://archive.org/details/talesofsunorfolk00kinguoft",
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "covers": [
+        {
+          "ghost_id": "brahmarakshasa",
+          "confidence": "text_confirmed",
+          "locator": "tale \"The Brahmarakshas and the Hair\""
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "burnell-tuluvas-1894",
+      "type": "journal_article",
+      "title": "The Devil Worship of the Tuluvas (from the papers of A. C. Burnell)",
+      "author": "A. C. Burnell; R. C. Temple (ed.)",
+      "year": 1894,
+      "url": "https://archive.org/details/in.ernet.dli.2015.207411",
+      "regions": [
+        "Tulu Nadu",
+        "coastal Karnataka"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact. \"Devil worship\" is the missionary-era label for bhuta/daiva worship.",
+      "notes": "Serialised in Indian Antiquary vols 23-26 (1894-1897). Burnell watched a bhuta festival at Mangalore in March 1872; the papers were published after his death.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "census-1971-bhuta-cult",
+      "type": "report",
+      "title": "Special Study Report on Bhuta Cult in South Kanara District (Census of India 1971, Series 14, Mysore)",
+      "author": "Census of India",
+      "year": 1971,
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/31948",
+      "regions": [
+        "Tulu Nadu",
+        "coastal Karnataka"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "notes": "The catalogue page resolves. The PDF was not opened in this pass.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "upadhyaya-bhuta-1984",
+      "type": "book",
+      "title": "Bhuta Worship: Aspects of a Ritualistic Theatre",
+      "author": "U. Padmanabha Upadhyaya; Susheela P. Upadhyaya",
+      "year": 1984,
+      "publisher": "Regional Resources Centre for Folk Performing Arts, Udupi",
+      "url": "https://books.google.com/books?id=0dUXAAAAIAAJ",
+      "regions": [
+        "Tulu Nadu"
+      ],
+      "covers": [],
+      "access": "library_or_preview",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "suzuki-bhuta-daiva-2008",
+      "type": "journal_article",
+      "title": "Bhuta and Daiva: Changing Cosmology of Rituals and Narratives in Karnataka (Senri Ethnological Studies 71)",
+      "author": "Masataka Suzuki",
+      "year": 2008,
+      "url": "https://minpaku.repo.nii.ac.jp/record/2621/files/SES71_004.pdf",
+      "regions": [
+        "Tulu Nadu"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "rai-paddana-1996",
+      "type": "journal_article",
+      "title": "Epics in the Oral Genre System of Tulunadu (Oral Tradition 11/1)",
+      "author": "B. A. Viveka Rai",
+      "year": 1996,
+      "url": "https://journal.oraltradition.org/wp-content/uploads/files/articles/11i/15_rai.pdf",
+      "regions": [
+        "Tulu Nadu"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "sontheimer-pastoral-1989",
+      "type": "book",
+      "title": "Pastoral Deities in Western India",
+      "author": "Gunther-Dietz Sontheimer",
+      "year": 1989,
+      "publisher": "Oxford University Press",
+      "url": "https://archive.org/details/pastoraldeitiesi0000sont",
+      "regions": [
+        "Maharashtra",
+        "Karnataka"
+      ],
+      "covers": [
+        {
+          "ghost_id": "vetala",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "viran",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "controlled_lending",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "sheorey-maharashtra-1960",
+      "type": "book",
+      "title": "Folk Tales of Maharashtra",
+      "author": "I. Sheorey",
+      "year": 1960,
+      "url": "https://archive.org/details/in.ernet.dli.2015.135980",
+      "regions": [
+        "Maharashtra"
+      ],
+      "covers": [
+        {
+          "ghost_id": "munjya",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "chetkin",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "memane-bhutaval-2026",
+      "type": "book",
+      "title": "Itihasatil Bhutaval (इतिहासातील भुतावळ)",
+      "author": "Raj Memane",
+      "year": 2026,
+      "publisher": "Sahyadri Books",
+      "url": "https://sahyadribooks.com/itihasatil-bhutaval/",
+      "regions": [
+        "Maharashtra"
+      ],
+      "covers": [
+        {
+          "ghost_id": "munjya",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "vetala",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "chetkin",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "purchase",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Coverage taken from a bookseller listing that says it uses Modi-script records. Unread; treat as a lead.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "aithihyamala-sankunni",
+      "type": "book",
+      "title": "Aithihyamala (Malayalam, 8 parts)",
+      "author": "Kottarathil Sankunni",
+      "year": 1909,
+      "url": "https://archive.org/details/Aitihyamala_Malayalam_Parts_1_to_8",
+      "regions": [
+        "Kerala"
+      ],
+      "covers": [
+        {
+          "ghost_id": "kutti-chaathan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "mohini",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Link resolves; not read. Published in parts 1909-1934; the year is approximate.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "eraly-tales-once-told-2006",
+      "type": "book",
+      "title": "Tales Once Told: Legends of Kerala (adapted from Kottarathil Sankunni's Aithihyamala)",
+      "author": "Abraham Eraly",
+      "year": 2006,
+      "publisher": "Penguin",
+      "url": "https://archive.org/details/talesoncetoldleg0000eral",
+      "regions": [
+        "Kerala"
+      ],
+      "covers": [
+        {
+          "ghost_id": "kutti-chaathan",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "controlled_lending",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Selected retellings; whether the Kalliyankattu Neeli tale is included is unconfirmed.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "kothari-epics-rajasthan",
+      "type": "article",
+      "title": "Epics of Rajasthan",
+      "author": "Komal Kothari",
+      "year": null,
+      "url": "https://www.sahapedia.org/sites/default/files/Epics%20of%20Rajasthan%20-%20Komal%20Kothari.pdf",
+      "regions": [
+        "Rajasthan"
+      ],
+      "covers": [
+        {
+          "ghost_id": "viran",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "shayeed",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "The PDF resolves but was not read; search results say it covers Bhomiya and Jujhar hero-spirits.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "tamil-lexicon",
+      "type": "dictionary",
+      "title": "Tamil Lexicon (University of Madras), Digital Dictionaries of South Asia",
+      "author": "University of Madras",
+      "year": 1924,
+      "url": "https://dsal.uchicago.edu/dictionaries/tamil-lex/",
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "covers": [
+        {
+          "ghost_id": "kollivai-pisaasu",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "muni-pei",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "notes": "Word-level evidence (pey, kolli, muni). Look entries up by hand; automated matching gave a false hit.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "garuda-purana-sbh",
+      "type": "primary_text_translation",
+      "title": "The Garuda Purana (Saroddhara), Sacred Books of the Hindus vol. 9",
+      "author": "Ernest Wood; S. V. Subrahmanyam (trans.)",
+      "year": 1911,
+      "url": "https://archive.org/details/sacredbooksofthehindusvol09thegarudapuranasaroddhara1974_202002",
+      "urls": [
+        "https://archive.org/details/sacredbooksofthehindusvol09thegarudapuranasaroddhara1974_202002",
+        "https://archive.org/details/cu31924023202819"
+      ],
+      "regions": [
+        "Pan-Indian"
+      ],
+      "covers": [
+        {
+          "ghost_id": "preta",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pishachas",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "notes": "The archive.org scan is a 1974 reprint. The second URL is M. N. Dutt's 1908 Garuda Puranam translation.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "bloomfield-atharva-1897",
+      "type": "primary_text_translation",
+      "title": "Hymns of the Atharva-Veda (Sacred Books of the East 42)",
+      "author": "Maurice Bloomfield (trans.)",
+      "year": 1897,
+      "url": "https://archive.org/details/hymnsofatharvave00bloo",
+      "regions": [
+        "Pan-Indian (Vedic)"
+      ],
+      "covers": [
+        {
+          "ghost_id": "pishachas",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "rakshasa",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "gandharva",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "ganguli-mahabharata",
+      "type": "primary_text_translation",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa (English prose)",
+      "author": "Kisari Mohan Ganguli (trans.)",
+      "year": 1884,
+      "url": "https://archive.org/details/mahabharatakris00ganggoog",
+      "regions": [
+        "Pan-Indian (epic)"
+      ],
+      "covers": [
+        {
+          "ghost_id": "rakshasa",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pishachas",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "yaksha",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "gandharva",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "brahmarakshasa",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Link resolves; this volume not read. Multi-volume work.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "tawney-kathasaritsagara-1880",
+      "type": "primary_text_translation",
+      "title": "The Katha Sarit Sagara, or Ocean of the Streams of Story",
+      "author": "Somadeva; C. H. Tawney (trans.)",
+      "year": 1880,
+      "url": "https://archive.org/details/kathsaritsga01somauoft",
+      "urls": [
+        "https://archive.org/details/kathsaritsga01somauoft",
+        "https://archive.org/details/oceanofstorybein01somauoft"
+      ],
+      "regions": [
+        "Pan-Indian (Kashmiri Sanskrit)"
+      ],
+      "covers": [
+        {
+          "ghost_id": "vetala",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pishachas",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "rakshasa",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "yaksha",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "gandharva",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "dakini",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "notes": "Second URL: Penzer's annotated The Ocean of Story (1924), with extensive motif notes.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "burton-vikram-1870",
+      "type": "book",
+      "title": "Vikram and the Vampire, or Tales of Hindu Devilry",
+      "author": "Richard F. Burton",
+      "year": 1870,
+      "url": "https://archive.org/details/vikramvampireort00burt",
+      "regions": [
+        "Pan-Indian"
+      ],
+      "covers": [
+        {
+          "ghost_id": "vetala",
+          "confidence": "likely",
+          "locator": "whole book - free adaptation of the Vetalapancavimsati"
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Loose Victorian adaptation; use Tawney for the text.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "coomaraswamy-yaksas-1928",
+      "type": "book",
+      "title": "Yaksas (2 vols)",
+      "author": "Ananda K. Coomaraswamy",
+      "year": 1928,
+      "publisher": "Smithsonian Institution / Freer Gallery",
+      "url": "https://archive.org/details/yaksas",
+      "regions": [
+        "Pan-Indian"
+      ],
+      "covers": [
+        {
+          "ghost_id": "yaksha",
+          "confidence": "likely",
+          "locator": "whole work"
+        },
+        {
+          "ghost_id": "gandharva",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "petavatthu-minayeff-1888",
+      "type": "primary_text",
+      "title": "Petavatthu (Pali text, ed. Minayeff)",
+      "author": "I. P. Minayeff (ed.)",
+      "year": 1888,
+      "url": "https://archive.org/details/petavatthuedit00petauoft",
+      "regions": [
+        "Pan-Indian (Buddhist)"
+      ],
+      "covers": [
+        {
+          "ghost_id": "preta",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Pali text only; no English translation in this record.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "white-kiss-yogini-2003",
+      "type": "book",
+      "title": "Kiss of the Yogini: \"Tantric Sex\" in its South Asian Contexts",
+      "author": "David Gordon White",
+      "year": 2003,
+      "publisher": "University of Chicago Press",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/K/bo3617827.html",
+      "regions": [
+        "Pan-Indian (tantric)"
+      ],
+      "covers": [
+        {
+          "ghost_id": "dakini",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "sakini",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "yugini",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "purchase",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "herklots-qanun-1921",
+      "type": "book",
+      "title": "Islam in India, or the Qanun-i-Islam",
+      "author": "Ja'far Sharif; G. A. Herklots (trans.); W. Crooke (ed.)",
+      "year": 1921,
+      "url": "https://archive.org/details/islaminindiaorqn00jafa",
+      "regions": [
+        "Deccan",
+        "South Asia (Muslim practice)"
+      ],
+      "covers": [
+        {
+          "ghost_id": "jinn",
+          "confidence": "text_confirmed",
+          "locator": "many jinn passages"
+        },
+        {
+          "ghost_id": "pari",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "shayeed",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "ifrit",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "marid",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "ghoul",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": true,
+      "limitations": "Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "hughes-dictionary-islam-1885",
+      "type": "book",
+      "title": "A Dictionary of Islam",
+      "author": "Thomas Patrick Hughes",
+      "year": 1885,
+      "url": "https://archive.org/details/dictionaryofisla00hugh",
+      "regions": [
+        "Islamic world (North-West India focus)"
+      ],
+      "covers": [
+        {
+          "ghost_id": "jinn",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "ifrit",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "marid",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "ghoul",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "sila",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "pari",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Missionary reference work.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "parry-death-banaras-1994",
+      "type": "book",
+      "title": "Death in Banaras",
+      "author": "Jonathan P. Parry",
+      "year": 1994,
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/gb/universitypress/subjects/anthropology/social-and-cultural-anthropology/death-banaras",
+      "regions": [
+        "Varanasi",
+        "North India"
+      ],
+      "covers": [
+        {
+          "ghost_id": "preta",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "gayal",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "masan",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "brahmadaitya",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "purchase",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "notes": "Chapter 6 \"Ghosts into ancestors\"; chapter 7 on spirit possession. The publisher page answered 403 to an automated check.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "smith-self-possessed-2006",
+      "type": "book",
+      "title": "The Self Possessed: Deity and Spirit Possession in South Asian Literature and Civilization",
+      "author": "Frederick M. Smith",
+      "year": 2006,
+      "publisher": "Columbia University Press",
+      "url": "https://cup.columbia.edu/book/the-self-possessed/9780231137485/",
+      "regions": [
+        "Pan-Indian"
+      ],
+      "covers": [
+        {
+          "ghost_id": "pishachas",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "preta",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "brahmarakshasa",
+          "confidence": "likely",
+          "locator": null
+        },
+        {
+          "ghost_id": "vetala",
+          "confidence": "likely",
+          "locator": null
+        }
+      ],
+      "access": "purchase",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "claus-south-asian-folklore-2003",
+      "type": "encyclopedia",
+      "title": "South Asian Folklore: An Encyclopedia",
+      "author": "Peter J. Claus; Sarah Diamond; Margaret A. Mills (eds.)",
+      "year": 2003,
+      "publisher": "Routledge",
+      "url": "https://www.routledge.com/South-Asian-Folklore-An-Encyclopedia/Claus-Diamond-Mills/p/book/9780415866927",
+      "regions": [
+        "South Asia"
+      ],
+      "covers": [],
+      "access": "purchase",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "notes": "About 600 signed articles. A good first check for any entry that has no regional source yet.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "beck-folktales-india-1987",
+      "type": "book",
+      "title": "Folktales of India",
+      "author": "Brenda E. F. Beck; Peter J. Claus; Praphulladatta Goswami; Jawaharlal Handoo (eds.)",
+      "year": 1987,
+      "publisher": "University of Chicago Press",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/F/bo5375414.html",
+      "regions": [
+        "India (14 languages)"
+      ],
+      "covers": [],
+      "access": "purchase",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "nfsc-journals",
+      "type": "archive",
+      "title": "Indian Folklife and Indian Folklore Research Journal (National Folklore Support Centre)",
+      "author": "National Folklore Support Centre, Chennai",
+      "year": null,
+      "url": "https://indianfolklore.org/index.php/ifrj/issue/archive",
+      "urls": [
+        "https://indianfolklore.org/index.php/ifrj/issue/archive",
+        "https://indianfolklore.org/index.php/if/issue/archive"
+      ],
+      "regions": [
+        "India"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "dsal-dictionaries",
+      "type": "archive",
+      "title": "Digital Dictionaries of South Asia",
+      "author": "University of Chicago",
+      "year": null,
+      "url": "https://dsal.uchicago.edu/dictionaries/",
+      "regions": [
+        "South Asia"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "notes": "Molesworth (Marathi), Platts (Urdu/Hindi), Kittel (Kannada), Gundert (Malayalam), Turner (Indo-Aryan) and others. Use for name etymology and native spellings.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "pari-archive",
+      "type": "archive",
+      "title": "People's Archive of Rural India",
+      "author": "PARI",
+      "year": null,
+      "url": "https://ruralindiaonline.org/",
+      "regions": [
+        "India"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "notes": "Modern rural reporting; occasional first-person ghost and ritual accounts.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "sahapedia",
+      "type": "archive",
+      "title": "Sahapedia",
+      "author": "Sahapedia",
+      "year": null,
+      "url": "https://www.sahapedia.org/",
+      "regions": [
+        "India"
+      ],
+      "covers": [],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-02",
+      "text_searched": false,
+      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
     }
   ]
 }
