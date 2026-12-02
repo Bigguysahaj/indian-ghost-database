@@ -332,6 +332,24 @@
       "kind": "reproduced historical dictionary entry",
       "accessed": "2026-09-20",
       "limitations": "Reproduces Molesworth via DDSA. A brief lexical definition, not a full ethnographic account; historical caste terminology is contextualized."
+    },
+    {
+      "id": "arcadia-bonbibi-2020",
+      "title": "Bonbibi: A Religion of the Forest in the Sundarbans",
+      "url": "https://www.environmentandsociety.org/arcadia/bonbibi-religion-forest-sundarbans",
+      "kind": "peer-reviewed short article (Arcadia)",
+      "accessed": "2026-12-02",
+      "author": "Amrita Sen; Jenia Mukherjee",
+      "publication_year": 2020,
+      "limitations": "Short environmental-history piece summarising the Bonbibi Johuranama; cite Jalais 2010 for depth."
+    },
+    {
+      "id": "antrocom-sudalai",
+      "title": "An Ethnographic Account of Sudalai Cult, Tamil Nadu, India",
+      "url": "https://antrocom.net/wp/wp-content/uploads/2024/05/john-ethnographic-account-sudalai-cult-tamil-nadu-india.pdf",
+      "kind": "online anthropology journal article",
+      "accessed": "2026-12-02",
+      "limitations": "Open-access journal of uncertain review standards; the server answered 202 to an automated check. Find a stronger source before upgrading claims."
     }
   ]
 }

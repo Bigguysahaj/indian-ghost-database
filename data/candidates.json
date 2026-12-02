@@ -1,0 +1,391 @@
+{
+  "schema_version": "0.1.0",
+  "updated": "2026-12-02",
+  "note": "Ghosts proposed for the catalogue but not yet in data/ghosts.json. The site does not load this file. To promote one, follow docs/research/DOSSIER-GUIDE.md: copy data/entry-template.json into data/ghosts.json with seed_reference null, then remove it here.",
+  "candidates": [
+    {
+      "id": "panjurli",
+      "name": "Panjurli",
+      "aliases": [],
+      "status": "candidate",
+      "kind": "bhuta / daiva (worshipped spirit)",
+      "region": "Tulu Nadu (coastal Karnataka)",
+      "hook": "A boar spirit born of cursed boars, which takes over its dancer in all-night kola rituals.",
+      "source_ids": [
+        "burnell-tuluvas-1894",
+        "upadhyaya-bhuta-1984",
+        "suzuki-bhuta-daiva-2008",
+        "rai-paddana-1996",
+        "census-1971-bhuta-cult"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Rai 1996 (Panjurli paddana cycle); Suzuki 2008 list of representative bhutas",
+      "overlaps": [],
+      "cautions": "A living, worshipped tradition. Present it as a guardian spirit, not a monster."
+    },
+    {
+      "id": "guliga",
+      "name": "Guliga",
+      "aliases": [
+        "Gulikan"
+      ],
+      "status": "candidate",
+      "kind": "bhuta / daiva (worshipped spirit)",
+      "region": "Tulu Nadu and North Kerala",
+      "hook": "A fierce dark bhuta from the same paddana cycles; his ritual is performed by fire- and torch-lit dancers.",
+      "source_ids": [
+        "upadhyaya-bhuta-1984",
+        "rai-paddana-1996",
+        "census-1971-bhuta-cult"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Rai 1996 names the Guliga cycle; Upadhyaya 1984 index",
+      "overlaps": [],
+      "cautions": "Living worship tradition; the same caution as Panjurli applies."
+    },
+    {
+      "id": "dakshin-rai",
+      "name": "Dakshin Rai",
+      "aliases": [
+        "Dokkhin Rai",
+        "Dakshin Ray"
+      ],
+      "status": "candidate",
+      "kind": "demon-king / tiger lord",
+      "region": "Sundarbans (West Bengal and Bangladesh)",
+      "hook": "A Brahmin-born demon lord who takes tiger form and fights the forest goddess Bonbibi for the mangroves.",
+      "source_ids": [
+        "jalais-2010",
+        "arcadia-bonbibi-2020"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Jalais 2010 illustrations list; Arcadia 2020",
+      "overlaps": [
+        "bagowa-bhoot"
+      ],
+      "cautions": null
+    },
+    {
+      "id": "thlen",
+      "name": "U Thlen",
+      "aliases": [],
+      "status": "candidate",
+      "kind": "serpent demon",
+      "region": "Khasi Hills, Meghalaya",
+      "hook": "A giant serpent that swallowed travellers in pairs and was killed with a red-hot iron. Its offspring are said to still demand blood.",
+      "source_ids": [
+        "gurdon-khasis-1907"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Gurdon, section \"The Thlen Superstition\"",
+      "overlaps": [],
+      "cautions": "Accusations of keeping a thlen still cause real social harm. Tell the origin legend and handle the modern belief carefully."
+    },
+    {
+      "id": "dulha-deo",
+      "name": "Dulha Deo",
+      "aliases": [],
+      "status": "candidate",
+      "kind": "deified dead (household god)",
+      "region": "Gond and central-Indian communities",
+      "hook": "A bridegroom killed by a tiger on his way to his wedding, now invited to every wedding.",
+      "source_ids": [
+        "russell-hiralal-1916",
+        "crooke-prfl-1896",
+        "elwin-myths-middle-india-1949"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Crooke vol. II index: \"Dulha Deo, worship of, I. 75, 119\"",
+      "overlaps": [],
+      "cautions": null
+    },
+    {
+      "id": "hardaul",
+      "name": "Hardaul Lala",
+      "aliases": [
+        "Hardaur",
+        "Hardiya Lala"
+      ],
+      "status": "candidate",
+      "kind": "deified dead",
+      "region": "Bundelkhand and the Gangetic plain",
+      "hook": "A poisoned Bundela prince whose ghost became the cholera godling, still invited to weddings.",
+      "source_ids": [
+        "crooke-prfl-1896"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Crooke vol. I ch. III, \"Hardaul Lala, the Cholera Godling\" (dates his death to 1627)",
+      "overlaps": [],
+      "cautions": null
+    },
+    {
+      "id": "raja-of-bundi",
+      "name": "The spectral Raja of Bundi",
+      "aliases": [],
+      "status": "candidate",
+      "kind": "phantom / rakshasa",
+      "region": "Saharanpur, western Uttar Pradesh",
+      "hook": "A phantom king camps outside town at night and summons an astrologer, whose reading says he will live forever.",
+      "source_ids": [
+        "crooke-prfl-1896"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Crooke vol. I ch. V, pp. 257-258 (cites North Indian Notes & Queries iii.199)",
+      "overlaps": [
+        "dund"
+      ],
+      "cautions": null
+    },
+    {
+      "id": "girha",
+      "name": "Girha",
+      "aliases": [],
+      "status": "candidate",
+      "kind": "ghost",
+      "region": "Konkan",
+      "hook": "A drowned or murdered man's ghost that calls you by name at night and leads you into deep water. Steal its hair and it becomes your slave.",
+      "source_ids": [
+        "jackson-enthoven-konkan-1915"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Folklore Notes II, p. 55, no. 7",
+      "overlaps": [
+        "kanavulo",
+        "nishidaak"
+      ],
+      "cautions": null
+    },
+    {
+      "id": "hadal",
+      "name": "Hadal",
+      "aliases": [
+        "Hedali",
+        "Dakan"
+      ],
+      "status": "candidate",
+      "kind": "ghost",
+      "region": "Konkan; called Dakan around Kolhapur",
+      "hook": "Ghost of a woman who died within ten days of childbirth. It flees as soon as it is beaten with a cane.",
+      "source_ids": [
+        "jackson-enthoven-konkan-1915"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Folklore Notes II, p. 56, no. 15",
+      "overlaps": [
+        "chudail",
+        "dakan-sakan"
+      ],
+      "cautions": null
+    },
+    {
+      "id": "lavsat",
+      "name": "Lavsat",
+      "aliases": [],
+      "status": "candidate",
+      "kind": "ghost",
+      "region": "Konkan",
+      "hook": "A widow's ghost of the burning grounds that attacks calves, tears clothes and eats corpses.",
+      "source_ids": [
+        "jackson-enthoven-konkan-1915"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Folklore Notes II, p. 56, no. 14 (OCR \"Laysant/Lavsat\"; check spelling)",
+      "overlaps": [],
+      "cautions": null
+    },
+    {
+      "id": "jakhin",
+      "name": "Jakhin",
+      "aliases": [
+        "Alwant",
+        "Jakhai"
+      ],
+      "status": "candidate",
+      "kind": "ghost",
+      "region": "Konkan",
+      "hook": "Ghost of a woman who died while her husband lived (Alwant: one who died in childbirth). Victims are taken to exorcism shrines such as Narsoba's Wadi.",
+      "source_ids": [
+        "jackson-enthoven-konkan-1915"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Folklore Notes II, pp. 55-56, no. 13",
+      "overlaps": [
+        "chudail"
+      ],
+      "cautions": null
+    },
+    {
+      "id": "mhasoba",
+      "name": "Mhasoba",
+      "aliases": [],
+      "status": "candidate",
+      "kind": "ghost-lord / village deity",
+      "region": "Maharashtra and Konkan",
+      "hook": "Lord of the ghosts, said to be equal in might to Vetal; also a herders' boundary god.",
+      "source_ids": [
+        "jackson-enthoven-konkan-1915",
+        "sontheimer-pastoral-1989"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Folklore Notes II, p. 55, no. 12",
+      "overlaps": [
+        "vetala"
+      ],
+      "cautions": "Worshipped deity; present it as a ghost-lord in the belief, not as a monster."
+    },
+    {
+      "id": "satvai",
+      "name": "Satvai",
+      "aliases": [
+        "Sathi",
+        "Satavi",
+        "Chhathi"
+      ],
+      "status": "candidate",
+      "kind": "birth spirit / goddess",
+      "region": "Maharashtra and Gujarat; Chhathi in North India",
+      "hook": "A birth spirit that comes as a cat or hen on the fifth and sixth nights to take the newborn, so families keep an all-night vigil.",
+      "source_ids": [
+        "crooke-prfl-1896",
+        "jackson-enthoven-konkan-1915"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Crooke vol. I ch. V \"Birth Fiends\", pp. 264-265; Folklore Notes II p. 56",
+      "overlaps": [],
+      "cautions": "Crooke links the fear to neonatal tetanus. Keep folklore and medicine separate."
+    },
+    {
+      "id": "chhaleda",
+      "name": "Chhaleda",
+      "aliases": [
+        "Chhalava",
+        "Chhalawa"
+      ],
+      "status": "candidate",
+      "kind": "shapeshifter",
+      "region": "Punjab",
+      "hook": "A cobra so old it gains the power to take any form: a phantom shapeshifter.",
+      "source_ids": [
+        "bedi-punjab-1971"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Bedi, Folklore of the Punjab (Ichhadhari / Chhaleda passage)",
+      "overlaps": [],
+      "cautions": "Spellings vary; confirm the usual Punjabi form."
+    },
+    {
+      "id": "kalliyankattu-neeli",
+      "name": "Kalliyankattu Neeli",
+      "aliases": [
+        "Neeli"
+      ],
+      "status": "candidate",
+      "kind": "yakshi",
+      "region": "Southern Kerala",
+      "hook": "The most famous Kerala yakshi: a beautiful woman who asks travellers for lime (chunnambu) and kills them.",
+      "source_ids": [
+        "aithihyamala-sankunni"
+      ],
+      "evidence_level": "needs_source_check",
+      "locator": "Aithihyamala (well known; the exact part and page are not yet located)",
+      "overlaps": [
+        "yaksha",
+        "mohini"
+      ],
+      "cautions": "The hook is a well-known paraphrase, not yet checked against the text."
+    },
+    {
+      "id": "odiyan",
+      "name": "Odiyan",
+      "aliases": [],
+      "status": "candidate",
+      "kind": "shapeshifting sorcerer (human)",
+      "region": "Palakkad, Kerala",
+      "hook": "Night sorcerers said to turn into bulls, dogs or buffaloes through odi vidya.",
+      "source_ids": [],
+      "evidence_level": "secondary_only",
+      "locator": "Only magazine and student-journal articles found so far",
+      "overlaps": [],
+      "cautions": "Tied to caste and landlord conflict involving Paraya and Pulaya communities. Do not frame a living community as monstrous. Needs an ethnographic source."
+    },
+    {
+      "id": "sudalai-madan",
+      "name": "Sudalai Madan",
+      "aliases": [],
+      "status": "candidate",
+      "kind": "cremation-ground deity",
+      "region": "Southern Tamil Nadu",
+      "hook": "A cremation-ground god, called chief of the spirits, honoured with blood offerings and Kaniyan koothu.",
+      "source_ids": [
+        "antrocom-sudalai"
+      ],
+      "evidence_level": "secondary_only",
+      "locator": null,
+      "overlaps": [
+        "masan",
+        "muni-pei"
+      ],
+      "cautions": "Worshipped deity; secondary source only. Check Whitehead and Thurston."
+    },
+    {
+      "id": "tekhumiavi",
+      "name": "Angami tiger-men",
+      "aliases": [
+        "Tekhumiavi"
+      ],
+      "status": "candidate",
+      "kind": "were-tiger (human spirit-double)",
+      "region": "Nagaland",
+      "hook": "People believed to send their spirit into a tiger in dreams and hunt through it.",
+      "source_ids": [
+        "hutton-angami-1921"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Hutton mentions \"tiger-man\"; the term tekhumiavi came from a modern thesis and needs checking",
+      "overlaps": [
+        "adam-bhediya"
+      ],
+      "cautions": null
+    },
+    {
+      "id": "aleya",
+      "name": "Aleya",
+      "aliases": [],
+      "status": "candidate",
+      "kind": "ghost-light",
+      "region": "Bengal and Bangladesh wetlands",
+      "hook": "Marsh lights said to be drowned fishermen, luring boats into deep water or warning them.",
+      "source_ids": [],
+      "evidence_level": "secondary_only",
+      "locator": "Only encyclopedic and newspaper sources found so far",
+      "overlaps": [
+        "chirbatti"
+      ],
+      "cautions": null
+    },
+    {
+      "id": "brahm",
+      "name": "Brahm",
+      "aliases": [
+        "Brahm Baba",
+        "Barham"
+      ],
+      "status": "candidate",
+      "kind": "deified dead",
+      "region": "Bihar, eastern Uttar Pradesh, Mithila",
+      "hook": "The ghost of a Brahmin who died unmarried or wronged, enshrined as a powerful village spirit (Brahm Baba).",
+      "source_ids": [
+        "crooke-prfl-1896",
+        "grierson-bihar-1885"
+      ],
+      "evidence_level": "confirmed_in_source",
+      "locator": "Crooke vol. I ch. IV (\"he had become a Brahm, or malignant Brahman ghost\"; Harshu Panre)",
+      "overlaps": [
+        "brahmadaitya",
+        "brahmarakshasa",
+        "munjya"
+      ],
+      "cautions": null
+    }
+  ]
+}
