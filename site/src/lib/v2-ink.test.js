@@ -48,7 +48,8 @@ test('33 · name intro blurs in through #bleed-blur and grows #bleed-spread', ()
 });
 
 test('the page title is ink-bled through its own copy of #bleed', () => {
-  assert.match(html, /<h1 id="title">Indian Ghost<br>Database<\/h1>/);
+  // The title's text is pinned by issue 40 (v2-title.test.js).
+  assert.match(html, /<h1 id="title">/);
   assert.match(decl('#title'), /filter:\s*url\(#bleed-title\)/);
   assert.match(script, /copy\.id = 'bleed-title'/);
 });
