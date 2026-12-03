@@ -17,18 +17,21 @@ const pitch = async (page) => (await box(page, '.fig', 1))[0] - (await box(page,
 // Gap from the bottom of the first figure's art to the top of the "Pick a ghost" hint.
 const hintGap = async (page) => (await box(page, '#hint'))[1] - (await box(page, '.fig .portrait', 0))[3];
 
-test('36 · portrait phones show about 2-2.5 figures per screen width', async () => {
+test('36 · portrait phones show slightly smaller figures (~32vw column)', async () => {
+  // Supersedes the earlier 36 (~40vw). Owner: "characters can be a tad bit smaller".
   const p = await pitch(phone);
-  assert.ok(p >= 390 * 0.38 && p <= 390 * 0.5, `column at 390x844 is ${p}px, want 148-195px (~40vw)`);
+  assert.ok(p >= 390 * 0.3 && p <= 390 * 0.35, `column at 390x844 is ${p}px, want 117-137px (30-35vw, ~32vw)`);
   const l = await pitch(land);
   assert.ok(l >= 94 && l <= 110, `landscape 844x390 column is ${l}px, want it unchanged (~102px)`);
   const g = await hintGap(phone);
   assert.ok(g >= 0 && g <= 48, `hint sits ${g}px below the first figure at 390x844, want 0-48px`);
 });
 
-test('37 · on portrait phones the row starts at the left gutter, not the screen centre', async () => {
+test('37 · on portrait phones the first figure is centred horizontally', async () => {
+  // Supersedes the earlier 37 (row starts at the left gutter). Owner: "keep the ghost centered".
   const art = await box(phone, '.fig .portrait', 0);
-  assert.ok(art[0] >= 0 && art[0] <= 48, `first figure's art starts at x=${art[0]} at 390x844, want 0-48 (the --pad gutter)`);
+  const cx = (art[0] + art[2]) / 2;
+  assert.ok(Math.abs(cx - 195) <= 12, `first figure's art centre is x=${cx} at 390x844, want 183-207 (screen centre 195)`);
   const hint = await box(phone, '#hint');
   assert.ok(hint[0] >= art[0] && hint[0] < art[2], `hint x=${hint[0]} should sit under the first figure (${art[0]}-${art[2]})`);
   const landArt = await box(land, '.fig .portrait', 0);
@@ -65,13 +68,15 @@ test('38 · on touch screens every figure shows its name as a caption below it',
   assert.equal(rest, '0', 'desktop (hover: hover) still hides names until hover/focus');
 });
 
-test('39 · on portrait phones the row sits close under the title', async () => {
-  const top = async (page) => Math.max(...(await page.evaluate(() =>
-    ['title', 'subtitle'].map((id) => document.getElementById(id)?.getBoundingClientRect().bottom ?? 0))));
-  const head = await top(phone);
+test('39 · on portrait phones the row is centred vertically', async () => {
+  // Supersedes the earlier 39 (row close under the title). Owner: "keep the ghost centered".
+  // Desktop rule: stage padding-top 14svh + align-items: center puts the row centre near 57svh.
   const art = await box(phone, '.fig .portrait', 0);
-  const gap = art[1] - head;
-  assert.ok(gap >= 16 && gap <= 0.12 * 844, `gap title->row at 390x844 is ${gap}px, want 16-101px (<= 12svh)`);
+  const cy = (art[1] + art[3]) / 2;
+  assert.ok(cy >= 0.45 * 844 && cy <= 0.65 * 844, `first figure's art centre is y=${cy} at 390x844, want 380-549px (0.45-0.65 x 844, ~57svh)`);
+  const head = Math.max(...(await phone.evaluate(() =>
+    ['title', 'subtitle'].map((id) => document.getElementById(id)?.getBoundingClientRect().bottom ?? 0))));
+  assert.ok(art[1] > head + 16, `art top ${art[1]}px overlaps or crowds the title/subtitle (bottom ${head}px), want > ${head + 16}px`);
   const g = await hintGap(phone);
   assert.ok(g >= 0 && g <= 48, `hint sits ${g}px below the first figure at 390x844, want 0-48px`);
   const landTop = (await box(land, '.fig .portrait', 0))[1];

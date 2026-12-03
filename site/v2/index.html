@@ -130,12 +130,10 @@
     .fig::after, .fig:focus-visible::after { top: 100%; left: var(--col-inset); right: var(--col-inset); translate: none; opacity: 1;
                   overflow: hidden; text-overflow: ellipsis; text-align: center; font-size: 12px; }
   }
-  /* Portrait phones: big figures from the left gutter, just under the masthead, with the hint under the first one. */
+  /* Portrait phones: slightly larger figures, the first one centred both ways, with the hint under it. */
   @media (max-width: 600px) and (orientation: portrait) {
-    :root { --row-top: calc(var(--pad) + 112px); }
-    #stage { align-items: flex-start; padding-top: var(--row-top); }
-    .lineup { grid-auto-columns: 40vw; padding: 0 var(--pad) 0 0; }
-    #hint { left: calc(var(--pad) + 2vw); top: calc(var(--row-top) + 24px + 40vw * 1.15 / 1.12 + 30px); }
+    .lineup { grid-auto-columns: 32vw; padding: 0 calc(34vw - var(--pad)); }
+    #hint { left: calc(50vw - 14vw); top: calc(57svh + 12px + 32vw * 1.15 / 1.12 / 2 + 28px); }
   }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 </style>
