@@ -49,20 +49,47 @@ test('37 · on portrait phones the first figure is centred horizontally', async 
   assert.ok(last[0] >= 0 && last[1] <= last[2] + 1, `last figure (${last[0]}-${last[1]}) can still be scrolled fully into view`);
 });
 
-test('38 · on touch screens every figure shows its name as a caption below it', async () => {
-  const cap = (page) => page.evaluate(() => [...document.querySelectorAll('.fig')].slice(0, 4).map((f) => {
-    const a = getComputedStyle(f, '::after');
-    const art = f.querySelector('.portrait');
-    return { name: f.getAttribute('aria-label'), opacity: a.opacity, content: a.content, top: parseFloat(a.top), width: parseFloat(a.width),
-             artBottom: art.offsetTop + art.offsetHeight, col: f.parentElement.children[1].getBoundingClientRect().left - f.parentElement.children[0].getBoundingClientRect().left };
-  }));
+test('38 · on touch screens only the centre-most figure shows its name', async () => {
+  // Supersedes the earlier 38 (every figure captioned). Owner: "Only the centre-most character on phone should have its name visible."
+  // Per figure: caption style, plus distance from its art centre to the #stage's horizontal centre.
+  const caps = (page) => page.evaluate(() => {
+    const s = document.getElementById('stage').getBoundingClientRect();
+    const mid = (s.left + s.right) / 2;
+    return [...document.querySelectorAll('.fig')].map((f, i) => {
+      const a = getComputedStyle(f, '::after');
+      const art = f.querySelector('.portrait');
+      const r = art.getBoundingClientRect();
+      return { i, name: f.getAttribute('aria-label'), opacity: a.opacity, content: a.content, top: parseFloat(a.top), width: parseFloat(a.width),
+               artBottom: art.offsetTop + art.offsetHeight, dist: Math.abs((r.left + r.right) / 2 - mid),
+               col: f.parentElement.children[1].getBoundingClientRect().left - f.parentElement.children[0].getBoundingClientRect().left };
+    });
+  });
+  const check = (label, list, want) => {
+    const near = list.reduce((a, b) => (b.dist < a.dist ? b : a));
+    assert.equal(near.i, want, `${label}: figure ${want + 1} should be nearest the stage centre (got ${near.i + 1})`);
+    const shown = list.filter((c) => c.opacity !== '0').map((c) => `${c.name}=${c.opacity}`);
+    const ok = shown.length === 1 && shown[0] === `${near.name}=1`;
+    assert.ok(ok, `${label}: only the centre-most "${near.name}" should show its name; ${shown.length} visible: ${shown.slice(0, 4).join(', ')}${shown.length > 4 ? ', ...' : ''}`);
+    assert.equal(near.content, JSON.stringify(near.name), `${label}: caption is the ghost's name`);
+    assert.ok(near.top >= near.artBottom - 2, `${label}: "${near.name}" caption top ${near.top}px should be below the art (bottom ${near.artBottom}px)`);
+    assert.ok(near.width <= near.col + 1, `${label}: "${near.name}" caption is ${near.width}px, wider than its ${near.col}px column`);
+  };
   for (const [label, page] of [['390x844', phone], ['844x390', land]]) {
-    for (const c of await cap(page)) {
-      assert.equal(c.opacity, '1', `${label}: "${c.name}" caption visible without hover`);
-      assert.equal(c.content, JSON.stringify(c.name), `${label}: caption is the ghost's name`);
-      assert.ok(c.top >= c.artBottom - 2, `${label}: "${c.name}" caption top ${c.top}px should be below the art (bottom ${c.artBottom}px)`);
-      assert.ok(c.width <= c.col + 1, `${label}: "${c.name}" caption is ${c.width}px, wider than its ${c.col}px column`);
-    }
+    const start = await page.evaluate(() => document.getElementById('stage').scrollLeft);
+    check(`${label} at load`, await caps(page), 0);
+    // Scroll so the 5th figure is nearest the centre; the caption should follow.
+    await page.evaluate(() => {
+      const s = document.getElementById('stage');
+      const sr = s.getBoundingClientRect();
+      const r = document.querySelectorAll('.fig .portrait')[4].getBoundingClientRect();
+      s.scrollLeft += (r.left + r.right) / 2 - (sr.left + sr.right) / 2;
+      s.dispatchEvent(new Event('scroll'));
+      return new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+    });
+    await page.waitForTimeout(400); // past the .25s opacity transition
+    check(`${label} after scroll`, await caps(page), 4);
+    await page.evaluate((x) => { const s = document.getElementById('stage'); s.scrollLeft = x; s.dispatchEvent(new Event('scroll')); }, start);
+    await page.waitForTimeout(400);
   }
   const rest = await desk.evaluate(() => getComputedStyle(document.querySelector('.fig'), '::after').opacity);
   assert.equal(rest, '0', 'desktop (hover: hover) still hides names until hover/focus');

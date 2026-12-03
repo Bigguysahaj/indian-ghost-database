@@ -125,10 +125,11 @@
     #art { width: min(100%, 440px, 40svh); flex-shrink: 0; }
     #close { position: fixed; top: var(--pad); right: var(--pad); }
   }
-  /* Touch has no hover, so every name stays visible as a caption under its figure, one column wide. */
+  /* Touch has no hover, so the centre-most figure (.centred, set in JS) shows its name as a caption, one column wide. */
   @media (hover: none) {
-    .fig::after, .fig:focus-visible::after { top: 100%; left: var(--col-inset); right: var(--col-inset); translate: none; opacity: 1;
+    .fig::after, .fig:focus-visible::after { top: 100%; left: var(--col-inset); right: var(--col-inset); translate: none; opacity: 0;
                   overflow: hidden; text-overflow: ellipsis; text-align: center; font-size: 12px; }
+    .fig.centred::after { opacity: 1; }
   }
   /* Portrait phones: slightly larger figures, the first one centred both ways, with the hint under it. */
   @media (max-width: 600px) and (orientation: portrait) {
@@ -512,6 +513,25 @@ function playTick() {
   osc.stop(t + 0.02);
 }
 
+// Marks the figure nearest the stage's centre; on touch it is the only one that shows its name.
+let centred = null, centreFrame = 0;
+function markCentre() {
+  centreFrame = 0;
+  const s = stage.getBoundingClientRect(), mid = s.left + s.width / 2;
+  let best = null, bestD = Infinity;
+  for (const f of $('lineup').children) {
+    const r = f.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mid);
+    if (d < bestD) { bestD = d; best = f; }
+  }
+  if (best === centred) return;
+  centred?.classList.remove('centred');
+  best?.classList.add('centred');
+  centred = best;
+}
+const queueCentre = () => { if (!centreFrame) centreFrame = requestAnimationFrame(markCentre); };
+stage.addEventListener('scroll', queueCentre, { passive: true });
+addEventListener('resize', queueCentre);
+
 let lastScroll = stage.scrollLeft;
 stage.addEventListener('scroll', () => {
   hoverBlockedUntil = performance.now() + 120;
@@ -541,6 +561,7 @@ addEventListener('keydown', (e) => {
   if (e.key === 'Escape') close();
 });
 measure();
+markCentre();
 </script>
 </body>
 </html>
