@@ -163,6 +163,8 @@ def main():
     evidence = read('research/evidence.json')['sources']
     references = read('data/references.json')['references']
     validate(data, evidence, references)
+    import proposals  # review gate: staged proposals and decisions must be valid too
+    proposals.check_all()
     ghost_ids = {g['id'] for g in data['ghosts']}
     for dossier in sorted((ROOT/'research/ghosts').glob('*.md')):
         validate_dossier(dossier, ghost_ids, {s['id'] for s in references+evidence})
