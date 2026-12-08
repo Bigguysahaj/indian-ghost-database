@@ -19,3 +19,11 @@ Title · Why (1 line) · Acceptance (checklist) · Test (file + command) · Out 
 - Abilities, weaknesses, triggers and `game_design_notes` are `creative_interpretation`, never sourced lore.
 - After any edit run `python3 scripts/catalogue.py --check`.
 - Never hand-edit `GHOSTS.md`, `ghosts/*.md` or `data/index.json`; edit `data/ghosts.json` and run `python3 scripts/catalogue.py`.
+
+## Research sources and roadmap
+- Plan: `docs/ROADMAP.md`. Phase 1 (dossiers) comes first.
+- How to fill a dossier and cite it: `docs/research/DOSSIER-GUIDE.md`.
+- Per-ghost reading list: `docs/research/SOURCE-MAP.md`. Full bibliography: `docs/research/SOURCES.md`. Both are generated from `data/references.json` by `python3 scripts/research_docs.py`.
+- Proposed new ghosts live in `data/candidates.json` (not loaded by the site) until promoted.
+- After editing `data/references.json`, `data/candidates.json` or `research/evidence.json`, run `python3 scripts/research_docs.py --check` as well as `catalogue.py --check`.
+
