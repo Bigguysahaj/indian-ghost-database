@@ -2,7 +2,15 @@
 
 Agents and contributors never edit `data/ghosts.json` directly. They add a proposal here: one JSON file per change, named `<id>.json`. A proposal reaches the official roster only after the owner approves it (see issue 80, the review gate).
 
-Check every proposal with `python3 scripts/proposals.py --check`.
+## Making a proposal
+
+1. Write a draft JSON with `kind`, `target`, `field`, `proposed`, `source_ids` and `proposed_by` (and optionally `note`).
+2. Run `python3 scripts/proposals.py new DRAFT.json`. It fills in `id`, `base`, `status` and `proposed_on`, checks the proposal, and writes it here. It never overwrites an existing file.
+3. Check everything with `python3 scripts/proposals.py --check` (`catalogue.py --check` runs it too). Stale proposals, whose target changed since they were made, are listed but do not fail the check.
+
+The checker rejects a proposal that targets an unknown ghost or claim, adds a ghost id that is already official, cites no source or an unknown one, would make `data/ghosts.json` invalid, or has abilities, weaknesses or triggers not marked `basis: "creative_interpretation"`.
+
+The owner's decisions live in `data/decisions.json` (`{"decisions": [...]}`, append-only). Each entry has `proposal_id`, `decision` (`approve` or `reject`), `note`, `decided_on` and `review_issue`.
 
 ## Keys
 
