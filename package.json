@@ -1,0 +1,7 @@
+{
+  "name": "indian-ghost-database",
+  "private": true,
+  "scripts": {
+    "build": "npm ci --prefix site && npm run build --prefix site"
+  }
+}
