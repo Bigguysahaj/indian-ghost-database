@@ -47,3 +47,14 @@ Any other key is rejected.
   "note": null
 }
 ```
+
+## Applying decisions
+
+Only `python3 scripts/apply_decisions.py` writes `data/ghosts.json`. It applies approved open proposals (their `status` becomes `applied`), archives rejected ones (`rejected`), then regenerates the catalogue, the site copy and the research docs. Running it twice changes nothing. If any approved proposal is stale, or the result would be invalid, nothing is written.
+
+To import the owner's decisions from a review issue, save the issue body to a file and run:
+
+```sh
+gh api repos/Bigguysahaj/indian-ghost-database/issues/N --jq .body > body.md
+python3 scripts/apply_decisions.py --from-issue-body body.md --issue N
+```

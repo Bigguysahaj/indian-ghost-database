@@ -50,7 +50,8 @@ class Context:
         self.ghosts = {g['id']: g for g in self.data['ghosts']}
 
 
-# --- kinds: each has a validator, a function giving its current official value, and an applier ---
+# --- kinds: each has a validator, a function giving the target's current value in a roster
+# ({id: ghost}), and an applier ---
 
 def claim_rules(p, ctx):
     ghost = ctx.ghosts.get(p['target'])
@@ -60,8 +61,8 @@ def claim_rules(p, ctx):
         raise ProposalError(f'{p["id"]}: field must be one of the claims: {", ".join(ghost["claims"])}')
 
 
-def claim_current(p, ctx):
-    return ctx.ghosts[p['target']]['claims'][p['field']]
+def claim_current(p, ghosts):
+    return ghosts[p['target']]['claims'][p['field']]
 
 
 def claim_apply(p, data):
@@ -79,7 +80,7 @@ def new_ghost_rules(p, ctx):
         raise ProposalError(f'{p["id"]}: "{p["target"]}" is already in the official roster')
 
 
-def new_ghost_current(p, ctx):
+def new_ghost_current(p, ghosts):
     return None
 
 
@@ -103,7 +104,7 @@ def apply_one(p, data):
 
 def is_stale(p, ctx):
     """An open proposal is stale when its target's official value no longer matches its base hash."""
-    return p['status'] == 'open' and base_hash(KINDS[p['kind']][1](p, ctx)) != p['base']
+    return p['status'] == 'open' and base_hash(KINDS[p['kind']][1](p, ctx.ghosts)) != p['base']
 
 
 # --- checks ---
@@ -249,7 +250,7 @@ def stamp(draft_path):
     p = {'id': pid, **{k: draft[k] for k in DRAFT_KEYS}, 'proposed_on': today, 'base': base_hash(None), 'status': 'open',
          'note': draft.get('note')}
     if p['kind'] == 'claim_change' and p['target'] in ctx.ghosts and p['field'] in ctx.ghosts[p['target']]['claims']:
-        p['base'] = base_hash(claim_current(p, ctx))
+        p['base'] = base_hash(claim_current(p, ctx.ghosts))
     check_shape(p, pid)
     check_proposal(p, ctx)
     check_open_new_ghosts({**load(), pid: p})
