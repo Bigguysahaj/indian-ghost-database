@@ -28,7 +28,7 @@ test('40.3 · arrow keys move the text cursor, not the row', async () => {
   await input.fill('');
 });
 
-test('40.3 · the box is a faint line, centred beside the title, with no placeholder', async () => {
+test('40.3 · the box is a faint line, centred beside the title, hinting "type to summon"', async () => {
   const s = await page.evaluate(() => {
     const i = document.getElementById('search'), cs = getComputedStyle(i);
     const r = i.getBoundingClientRect(), t = document.getElementById('title').getBoundingClientRect();
@@ -38,7 +38,7 @@ test('40.3 · the box is a faint line, centred beside the title, with no placeho
   assert.deepEqual([s.top, s.bottom, s.bg], ['0px', '1px', 'rgba(0, 0, 0, 0)']);
   assert.ok(s.mid > s.tTop && s.mid < s.tBottom, `beside the title (${s.mid})`);
   assert.ok(Math.abs(s.gapL - s.gapR) <= 4, `centred in the free space (${s.gapL} vs ${s.gapR})`);
-  assert.equal(s.hint, '');
+  assert.equal(s.hint, 'type to summon');
 });
 
 test('40.3 · a real mouse click reaches the box and typing filters', async () => {
