@@ -66,3 +66,11 @@ test('40.3 · typed text is set like the subtitle', async () => {
   }));
   assert.deepEqual(a, b);
 });
+
+test('40.3 · typing anywhere on the page lands in the box', async () => {
+  await page.evaluate(() => document.activeElement.blur());
+  await page.mouse.move(5, 700);
+  await page.keyboard.type('night');
+  assert.equal(await page.locator('#search').inputValue(), 'night');
+  await page.locator('#search').fill('');
+});

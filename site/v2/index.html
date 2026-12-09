@@ -580,6 +580,8 @@ $('search').oninput = (e) => {
 };
 addEventListener('keydown', (e) => {
   if (e.target === $('search')) return; // arrows and Escape belong to the text box
+  // A letter typed anywhere goes into the box. Space is left alone so it still presses a focused ghost.
+  if (e.key.length === 1 && e.key !== ' ' && !e.ctrlKey && !e.metaKey && !e.altKey) return $('search').focus();
   const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
   if (dir) {
     e.preventDefault();
