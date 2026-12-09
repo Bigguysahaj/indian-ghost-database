@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && cp dist/index.html dist/v1.html",
+    "build": "vite build && cp dist/index.html dist/cards.html",
     "preview": "vite preview"
   },
   "devDependencies": {
