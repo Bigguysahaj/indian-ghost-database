@@ -100,6 +100,10 @@
   #search { flex: 0 1 300px; min-width: 260px; margin: 0 auto; pointer-events: auto; padding: 4px 2px; border: 0; border-bottom: 1px solid rgb(29 29 31 / .16); border-radius: 0; background: transparent; color: var(--grey); font: 500 11px/1.4 Manrope, system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; outline: 0; transition: border-color .3s; }
   #search:focus { border-bottom-color: var(--ink); }
   @media (hover: none) { #search { font-size: 16px; } } /* under 16px, iOS zooms the page on focus */
+  #search::placeholder { text-transform: none; font-size: 10px; letter-spacing: 0; opacity: .7; }
+  @media (hover: none) { #search::placeholder { font-size: 14px; } }
+  #search-count { position: fixed; z-index: 2; pointer-events: none; font: 500 10px/1.4 Manrope, system-ui, sans-serif; letter-spacing: .04em; color: var(--grey); opacity: 0; visibility: hidden; transition: opacity .3s; }
+  #search-count.on { opacity: 1; visibility: visible; transition-delay: 0s; }
   #search::-webkit-search-cancel-button { filter: grayscale(1); opacity: .4; }
   /* Sits under the first ghost: the row's centre is 57svh and half a figure is about 4vw. */
   #hint { position: fixed; left: calc(50vw + 1vw); top: calc(57svh + 4vw + 20px); pointer-events: none; font-size: 13px; letter-spacing: .02em; color: var(--grey); transition: opacity .4s; }
@@ -189,6 +193,7 @@
   <p id="subtitle">The Indian Ghost &amp; Folklore Database</p>
   </div>
   <input id="search" type="search" aria-label="Search ghosts" placeholder="type to summon" autocomplete="off">
+  <span id="search-count" aria-live="polite"></span>
 </header>
 <div id="stage"><main id="lineup" class="lineup"></main></div>
 <p id="hint">Pick a ghost</p>
@@ -586,8 +591,17 @@ stage.addEventListener('wheel', (e) => {
   if (d) glideTo((glideFrame ? glideTarget : stage.scrollLeft) + d, WHEEL_MS, easeOut);
 }, { passive: false });
 $('search').onpointerenter = (e) => { if (e.pointerType === 'mouse') e.target.focus(); }; // a tap already focuses on touch
+function showCount() {
+  const box = $('search'), el = $('search-count'), n = $('lineup').querySelectorAll('.fig:not([hidden])').length;
+  el.textContent = n === 0 ? 'No ghosts match' : n === 1 ? '1 ghost' : `${n} ghosts`;
+  const r = box.getBoundingClientRect();
+  el.style.left = r.left + 'px'; el.style.top = r.bottom + 4 + 'px';
+  el.classList.toggle('on', document.activeElement === box);
+}
+$('search').onfocus = $('search').onblur = showCount;
 $('search').oninput = (e) => {
   [...$('lineup').children].forEach((f, i) => { f.hidden = !matchesQuery(ghosts[i], e.target.value); });
+  showCount();
   stopGlide();
   stage.scrollLeft = 0; // the first match stands where the first ghost did
   measure();

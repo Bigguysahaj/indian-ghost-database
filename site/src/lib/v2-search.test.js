@@ -74,3 +74,39 @@ test('40.3 · typing anywhere on the page lands in the box', async () => {
   assert.equal(await page.locator('#search').inputValue(), 'night');
   await page.locator('#search').fill('');
 });
+
+// Issue 40.13: focusing the box shows a live count of visible ghosts (implements #92 / 40.4).
+const visible = () => page.evaluate(() => [...document.querySelectorAll('.fig')].filter((f) => f.offsetParent).length);
+const said = (n) => (n === 0 ? 'No ghosts match' : n === 1 ? '1 ghost' : `${n} ghosts`);
+
+test('40.13 · focusing the box shows a live count that follows the query and hides on blur', async () => {
+  const input = page.locator('#search'), count = page.locator('#search-count');
+  await input.fill('');
+  await input.focus();
+  assert.equal(await count.getAttribute('aria-live', { timeout: 3000 }), 'polite');
+  assert.ok(await count.isVisible(), 'count shows while the box is focused');
+  assert.equal((await count.textContent()).trim(), '84 ghosts');
+  await input.fill('pisaca');
+  const n = await visible();
+  assert.ok(n > 0 && n < 84, `pisaca matches some (${n})`);
+  assert.equal((await count.textContent()).trim(), said(n));
+  await input.fill('zzzz');
+  assert.equal((await count.textContent()).trim(), 'No ghosts match');
+  await input.fill('');
+  assert.equal((await count.textContent()).trim(), '84 ghosts');
+  await page.evaluate(() => document.activeElement.blur());
+  await page.mouse.move(5, 700);
+  assert.equal(await count.isVisible(), false, 'count hides when the box loses focus');
+});
+
+// Issue 40.14: the "type to summon" hint is set small and lowercase, not like typed text.
+test('40.14 · the placeholder is lowercase, untracked and smaller than typed text', async () => {
+  const [typed, hint] = await page.evaluate(() => {
+    const i = document.getElementById('search');
+    return [getComputedStyle(i), getComputedStyle(i, '::placeholder')].map((c) => ({ size: parseFloat(c.fontSize), transform: c.textTransform, spacing: c.letterSpacing }));
+  });
+  assert.equal(typed.transform, 'uppercase', 'typed text stays uppercase');
+  assert.equal(hint.transform, 'none');
+  assert.ok(hint.size < typed.size, `hint ${hint.size}px < typed ${typed.size}px`);
+  assert.ok(hint.spacing === 'normal' || parseFloat(hint.spacing) <= 0.5, `no wide tracking (${hint.spacing})`);
+});
