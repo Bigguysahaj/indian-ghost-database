@@ -5,6 +5,7 @@ A [Svelte 5](https://svelte.dev) + [Vite](https://vite.dev) single-page app that
 ```bash
 cd site
 npm install
+npx playwright install chromium   # once, for the browser tests
 npm run dev      # local dev server with hot reload
 npm run build    # static output in site/dist/
 npm run preview  # serve the built output
