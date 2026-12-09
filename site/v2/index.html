@@ -32,6 +32,7 @@
                    mask-image: linear-gradient(90deg, transparent, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent); }
   body:has(#prev[hidden]) #stage { --fade-l: 0px; }
   #stage::-webkit-scrollbar { display: none; }
+  #stage { user-select: none; } .portrait img { -webkit-user-drag: none; } /* so a drag scrolls instead of dragging an image or selecting */
   /* One continuous row starting with the first figure at the dead centre of the window. */
   .lineup { display: grid; grid-auto-flow: column; grid-auto-columns: calc(49vw / 12); align-items: end;
             padding: 0 calc(50vw - var(--pad)) 0 calc(50vw - var(--pad) + .6vw); }
@@ -553,6 +554,20 @@ stage.addEventListener('scroll', () => {
 stage.addEventListener('transitionend', measure);
 stage.addEventListener('scroll', () => $('hint').classList.add('gone'), { once: true, passive: true });
 stage.addEventListener('pointerdown', stopGlide); // a finger on the row takes over from a running glide
+// A mouse drag scrolls the row (touch already does). Past DRAG_PX it is a drag, and the click that ends it is swallowed so no ghost opens.
+const DRAG_PX = 6;
+let press = null, dragged = false;
+stage.addEventListener('pointerdown', (e) => {
+  dragged = false;
+  press = e.pointerType === 'mouse' && e.button === 0 ? { x: e.clientX, left: stage.scrollLeft, id: e.pointerId } : null;
+});
+stage.addEventListener('pointermove', (e) => {
+  if (!press || (!dragged && Math.abs(e.clientX - press.x) <= DRAG_PX)) return;
+  if (!dragged) { dragged = true; stage.setPointerCapture(press.id); } // capture only now, so a plain click still reaches its ghost
+  stage.scrollLeft = press.left - (e.clientX - press.x);
+});
+for (const t of ['pointerup', 'pointercancel']) stage.addEventListener(t, () => { press = null; });
+addEventListener('click', (e) => { if (dragged) { e.stopPropagation(); e.preventDefault(); } dragged = false; }, true); // a drag released outside the window fires no click, so the next press resets it too
 addEventListener('resize', measure);
 $('close').onclick = close;
 stage.onclick = (e) => { if (!e.target.closest('.fig')) close(); };
