@@ -19,7 +19,7 @@
   /* shortcut: rough layout mockup in one file; rebuild in Svelte once the layout is approved (issue #15). */
   :root { --ink: #1d1d1f; --grey: #6e6e73; --pad: clamp(24px, 4.5vw, 72px); --ease: cubic-bezier(.32, .72, 0, 1); }
   * { box-sizing: border-box; margin: 0; }
-  body { background: #fff; color: var(--ink); height: 100svh; overflow: hidden; -webkit-font-smoothing: antialiased;
+  body { background: #f5f4f1 url(/paper/pearl.webp) repeat 0 0 / 768px; color: var(--ink); height: 100svh; overflow: hidden; -webkit-font-smoothing: antialiased;
          font-family: Manrope, system-ui, sans-serif; }
   button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; padding: 0; }
   button:focus-visible { outline: 3px solid #0071e3; outline-offset: 3px; border-radius: 12px; }
@@ -127,7 +127,7 @@
     /* On phones the details are a full-screen sheet over the row. */
     .open #stage { right: var(--pad); }
     .open .edge { display: none; }
-    #panel { inset: 0; width: auto; padding: calc(var(--pad) + 52px) var(--pad) var(--pad); background: #fff;
+    #panel { inset: 0; width: auto; padding: calc(var(--pad) + 52px) var(--pad) var(--pad); background: #f5f4f1 url(/paper/pearl.webp) repeat 0 0 / 768px;
              overflow-y: auto; justify-content: safe center; }
     /* No slide here: any translate on the sheet would make the fixed close button scroll away with it. */
     #panel, .open #panel { translate: none; }
