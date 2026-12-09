@@ -35,7 +35,7 @@ The portrait crops in `images/ghosts/` are themselves cut from the atlas sheets 
 
 Build the `site` directory and publish `site/dist`:
 
-- **Cloudflare Workers**: root directory `site`, build command `npm run build`, deploy command `npx wrangler deploy`, non-production branch command `npx wrangler versions upload`.
+- **Cloudflare Workers**: root directory `site`, build command `npm run build`, deploy command `npx wrangler deploy`, non-production branch command `npx wrangler preview`.
 
 The build uses relative asset paths (`base: './'`), so it also works from a sub-path.
 
