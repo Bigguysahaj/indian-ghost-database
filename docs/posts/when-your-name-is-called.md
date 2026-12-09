@@ -9,7 +9,7 @@ date: 2026-12-09
 
 Several accounts share one warning: be careful who you answer.
 
-- **[Nishidaak](https://github.com/Bigguysahaj/indian-ghost-database/blob/main/ghosts/nishidaak.md)** (Bengal, Bihar and Jharkhand) calls in a familiar voice and leads the listener away. A common story rule says it calls only twice, so wait for the third. Web sources; provisional.
+- **[Nishidaak](https://github.com/Bigguysahaj/indian-ghost-database/blob/main/ghosts/nishidaak.md)** (Bengal, Bihar and Jharkhand) calls in a familiar voice and leads the listener away. A common story rule says it calls only twice, so wait for the third. Source: [Enroute Indian History](https://enrouteindianhistory.com/if-you-hear-calls-at-night-dont-look-back-exploring-stories-of-nishi-daak/), a web article; provisional.
 - **Nisi**, Night personified in Bengal, calls the master of the house at midnight; he follows her, sometimes into a tank where he drowns ([Crooke (1896), vol. I](https://archive.org/details/popularreligionf01croouoft), p. 257).
 - **[Dund](https://github.com/Bigguysahaj/indian-ghost-database/blob/main/ghosts/dund.md)**: when word spread that he had arrived near Agra in 1882, people shut their houses at sunset and would not answer any call. Crooke notes it was suspected a burglar spread the rumour (p. 257).
 - **Girha** (Konkan) calls you by name and leads you into deep water ([Jackson & Enthoven, *Folklore Notes: Konkan* (1915)](https://archive.org/details/india.history.resource.93555), p. 55).
@@ -22,4 +22,4 @@ Several accounts share one warning: be careful who you answer.
 4. In 1882, word spread that the Dund had reached Agra. Houses shut at sunset. Nobody answered anyone.
 5. The same account adds: people suspected a burglar had started the rumour, and did very well while it lasted.
 6. On the Konkan coast, Girha calls you by name and walks you to where the water is deep.
-7. Sources: Crooke (1896), Jackson & Enthoven (1915), and web accounts for Nishidaak. More ghosts: https://pretalok.art
+7. Sources: Crooke (1896), Jackson & Enthoven (1915), and a web article for Nishidaak. More ghosts: https://pretalok.art
