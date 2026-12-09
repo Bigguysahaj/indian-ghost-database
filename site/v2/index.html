@@ -91,10 +91,16 @@
   /* Ink bleeding into paper (SVG #bleed filter), with a faint grainy pink halo. */
   #name { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(38px, 4.6vw, 80px); font-weight: 500; line-height: 1.08; letter-spacing: 0; overflow-wrap: anywhere; color: #262626; padding: 8px 0;
           filter: url(#bleed); }
-  #masthead { position: fixed; top: var(--pad); left: var(--pad); pointer-events: none; }
+  #masthead { position: fixed; z-index: 2; top: var(--pad); left: var(--pad); right: var(--pad); display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; padding-right: 32px; pointer-events: none; transition: right .8s var(--ease); }
+  .open #masthead { right: calc(34vw + var(--pad) * 1.6); }
   /* Only the name is ink-bled; the subtitle stays crisp. */
   #title { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(42px, 5.6vw, 96px); font-weight: 500; line-height: 1.08; color: #262626; filter: url(#bleed-title); }
   #subtitle { margin-top: 6px; padding-left: .12em; font: 500 11px/1.4 Manrope, system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--grey); }
+  /* A faint ruled line, centred in whatever space the title leaves; it wraps underneath on narrow screens. */
+  #search { flex: 0 1 300px; min-width: 260px; margin: 0 auto; pointer-events: auto; padding: 4px 2px; border: 0; border-bottom: 1px solid rgb(29 29 31 / .16); border-radius: 0; background: transparent; color: var(--grey); font: 500 11px/1.4 Manrope, system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; outline: 0; transition: border-color .3s; }
+  #search:focus { border-bottom-color: var(--ink); }
+  @media (hover: none) { #search { font-size: 16px; } } /* under 16px, iOS zooms the page on focus */
+  #search::-webkit-search-cancel-button { filter: grayscale(1); opacity: .4; }
   /* Sits under the first ghost: the row's centre is 57svh and half a figure is about 4vw. */
   #hint { position: fixed; left: calc(50vw + 1vw); top: calc(57svh + 4vw + 20px); pointer-events: none; font-size: 13px; letter-spacing: .02em; color: var(--grey); transition: opacity .4s; }
   .open #hint, #hint.gone { opacity: 0; visibility: hidden; }
@@ -178,8 +184,11 @@
   </filter>
 </svg>
 <header id="masthead">
+  <div>
   <h1 id="title">Prêt-à-Lok</h1>
   <p id="subtitle">The Indian Ghost &amp; Folklore Database</p>
+  </div>
+  <input id="search" type="search" aria-label="Search ghosts" autocomplete="off">
 </header>
 <div id="stage"><main id="lineup" class="lineup"></main></div>
 <p id="hint">Pick a ghost</p>
@@ -196,6 +205,7 @@
 <button class="edge" id="next" type="button" aria-label="Scroll right"><span class="round">→</span></button>
 <script type="module">
 import { loadData } from '../src/lib/ghosts.js';
+import { matchesQuery } from '../src/lib/search.js';
 import { GLIDE_MS, WHEEL_MS, easeInOut, easeOut, glideAt, clickStep, wheelDelta, ticksBetween } from '../src/lib/v2-scroll.js';
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
@@ -428,8 +438,7 @@ $('lineup').append(...ghosts.map((g) => {
 
 let pitch = 0, halfW = 0, maxScroll = 0;
 function figPitch() {
-  const first = $('lineup').firstElementChild;
-  const second = first?.nextElementSibling;
+  const [first, second] = $('lineup').querySelectorAll('.fig:not([hidden])');
   return second ? second.getBoundingClientRect().left - first.getBoundingClientRect().left : 0;
 }
 function syncEdges() {
@@ -529,7 +538,7 @@ function markCentre() {
   centreFrame = 0;
   const s = stage.getBoundingClientRect(), mid = s.left + s.width / 2;
   let best = null, bestD = Infinity;
-  for (const f of $('lineup').children) {
+  for (const f of $('lineup').querySelectorAll('.fig:not([hidden])')) {
     const r = f.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mid);
     if (d < bestD) { bestD = d; best = f; }
   }
@@ -576,7 +585,18 @@ stage.addEventListener('wheel', (e) => {
   const d = wheelDelta(e);
   if (d) glideTo((glideFrame ? glideTarget : stage.scrollLeft) + d, WHEEL_MS, easeOut);
 }, { passive: false });
+$('search').onpointerenter = (e) => { if (e.pointerType === 'mouse') e.target.focus(); }; // a tap already focuses on touch
+$('search').oninput = (e) => {
+  [...$('lineup').children].forEach((f, i) => { f.hidden = !matchesQuery(ghosts[i], e.target.value); });
+  stopGlide();
+  stage.scrollLeft = 0; // the first match stands where the first ghost did
+  measure();
+  markCentre();
+};
 addEventListener('keydown', (e) => {
+  if (e.target === $('search')) return; // arrows and Escape belong to the text box
+  // A letter typed anywhere goes into the box. Space is left alone so it still presses a focused ghost.
+  if (e.key.length === 1 && e.key !== ' ' && !e.ctrlKey && !e.metaKey && !e.altKey) return $('search').focus();
   const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
   if (dir) {
     e.preventDefault();
