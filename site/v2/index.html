@@ -34,10 +34,17 @@
   #stage::-webkit-scrollbar { display: none; }
   #stage { user-select: none; } .portrait img { -webkit-user-drag: none; } /* so a drag scrolls instead of dragging an image or selecting */
   /* One continuous row starting with the first figure at the dead centre of the window. */
-  .lineup { display: grid; grid-auto-flow: column; grid-auto-columns: calc(49vw / 12); align-items: end;
+  /* A flex row, so a dropped ghost can give its place back: each figure still takes exactly one column (--col) of pitch. */
+  .lineup { --col: calc(49vw / 12); --w: 2.2; --ml: -.6; display: flex; align-items: flex-end;
             padding: 0 calc(50vw - var(--pad)) 0 calc(50vw - var(--pad) + .6vw); }
   /* Each figure is 175% of its column so neighbours stand in front of each other. Only the middle column-width takes the pointer. */
-  .fig { position: relative; width: 220%; margin-left: -60%; pointer-events: none; transition: filter .5s; }
+  .fig { position: relative; flex: none; width: calc(var(--col) * var(--w)); margin: 0 calc(var(--col) * (1 - var(--w) - var(--ml))) 0 calc(var(--col) * var(--ml)); pointer-events: none; transition: filter .5s; }
+  /* A filtered-out ghost sinks below its feet and dissolves (staggered), then its place closes up. */
+  .fig .portrait { transition: translate .6s cubic-bezier(.5, 0, .8, .4), opacity .6s, filter .6s; transition-delay: calc(var(--i, 0) * 40ms); }
+  .fig.out { transition: filter .5s, width .45s var(--ease) .45s, margin .45s var(--ease) .45s; width: 0; margin: 0; }
+  .fig.out .portrait { translate: 0 120%; opacity: 0; filter: blur(3px) brightness(.85); }
+  .fig.out, .fig.out::before { pointer-events: none; }
+  .fig.out::after { opacity: 0; }
   .fig { --col-inset: 27.3%; }
   .fig::before { content: ""; position: absolute; inset: 0 var(--col-inset); z-index: 1; pointer-events: auto; }
   .scrolling .fig::before { pointer-events: none; }
@@ -131,9 +138,8 @@
   @media (hover: none) { .edge { top: auto; bottom: var(--pad); height: 48px; } .edge .round { opacity: 1; scale: 1; } }
   /* Phones: narrow screens, plus short touch screens (a phone held sideways). */
   @media (max-width: 800px), (max-height: 500px) and (pointer: coarse) {
-    .lineup { grid-auto-columns: min(19.5vw, 26vh); }
+    .lineup { --col: min(19.5vw, 26vh); --w: 1.15; --ml: -.075; }
     #hint { top: calc(57svh + min(10.3vw, 13.7vh) + 44px); }
-    .fig { width: 115%; margin-left: -7.5%; }
     .fig { --col-inset: 6.5%; }
     /* On phones the details are a full-screen sheet over the row. */
     .open #stage { right: var(--pad); }
@@ -153,7 +159,7 @@
   }
   /* Portrait phones: slightly larger figures, the first one centred both ways, with the hint under it. */
   @media (max-width: 600px) and (orientation: portrait) {
-    .lineup { grid-auto-columns: 32vw; padding: 0 calc(34vw - var(--pad)); }
+    .lineup { --col: 32vw; padding: 0 calc(34vw - var(--pad)); }
     #hint { left: calc(50vw - 14vw); top: calc(57svh + 12px + 32vw * 1.15 / 1.12 / 2 + 28px); }
   }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
@@ -443,7 +449,7 @@ $('lineup').append(...ghosts.map((g) => {
 
 let pitch = 0, halfW = 0, maxScroll = 0;
 function figPitch() {
-  const [first, second] = $('lineup').querySelectorAll('.fig:not([hidden])');
+  const [first, second] = $('lineup').querySelectorAll('.fig:not([hidden]):not(.out)');
   return second ? second.getBoundingClientRect().left - first.getBoundingClientRect().left : 0;
 }
 function syncEdges() {
@@ -543,7 +549,7 @@ function markCentre() {
   centreFrame = 0;
   const s = stage.getBoundingClientRect(), mid = s.left + s.width / 2;
   let best = null, bestD = Infinity;
-  for (const f of $('lineup').querySelectorAll('.fig:not([hidden])')) {
+  for (const f of $('lineup').querySelectorAll('.fig:not([hidden]):not(.out)')) {
     const r = f.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mid);
     if (d < bestD) { bestD = d; best = f; }
   }
@@ -592,7 +598,7 @@ stage.addEventListener('wheel', (e) => {
 }, { passive: false });
 $('search').onpointerenter = (e) => { if (e.pointerType === 'mouse') e.target.focus(); }; // a tap already focuses on touch
 function showCount() {
-  const box = $('search'), el = $('search-count'), n = $('lineup').querySelectorAll('.fig:not([hidden])').length;
+  const box = $('search'), el = $('search-count'), n = $('lineup').querySelectorAll('.fig:not([hidden]):not(.out)').length;
   el.textContent = n === 0 ? 'No ghosts match' : n === 1 ? '1 ghost' : `${n} ghosts`;
   const r = box.getBoundingClientRect();
   el.style.left = r.left + 'px'; el.style.top = r.bottom + 4 + 'px';
@@ -600,7 +606,13 @@ function showCount() {
 }
 $('search').onfocus = $('search').onblur = showCount;
 $('search').oninput = (e) => {
-  [...$('lineup').children].forEach((f, i) => { f.hidden = !matchesQuery(ghosts[i], e.target.value); });
+  [...$('lineup').children].forEach((f, i) => {
+    const miss = !matchesQuery(ghosts[i], e.target.value);
+    f.style.setProperty('--i', i);
+    f.hidden = miss && calm.matches; // reduced motion: gone at once
+    f.classList.toggle('out', miss);
+    f.inert = miss;
+  });
   showCount();
   stopGlide();
   stage.scrollLeft = 0; // the first match stands where the first ghost did

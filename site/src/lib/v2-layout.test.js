@@ -37,7 +37,7 @@ test('15 · all ghosts sit in one continuous, horizontally scrollable row', () =
   assert.doesNotMatch(script, /translateX\(/, 'no page-by-page transform');
   assert.doesNotMatch(css, /\.page\b/, 'no .page styles');
   assert.doesNotMatch(css, /grid-template-columns:\s*repeat\(/, 'no fixed 12/4-column pages');
-  assert.match(decl('.lineup'), /grid-auto-flow:\s*column/, 'one row that grows with the data');
+  assert.match(decl('.lineup'), /display:\s*flex/, 'one row that grows with the data');
   assert.match(decl('#stage'), /overflow(-x)?:\s*(auto|scroll)/, '#stage scrolls sideways');
   assert.match(decl('#stage'), /scrollbar-width:\s*none/, 'no visible scrollbar');
   assert.match(script, /scroll(By|To|Left)\b/, 'edges move the scroller');
@@ -119,7 +119,7 @@ const inPhone = (sel) => [...phoneMedia.body.matchAll(/([^{}]+)\{([^{}]*)\}/g)]
   .filter((m) => m[1].split(',').map((s) => s.trim()).includes(sel)).map((m) => m[2]).join(';');
 
 test('24 · short touch screens (landscape phones) get the phone layout', () => {
-  assert.match(inPhone('.lineup'), /grid-auto-columns:/, 'the phone block still sets the bigger columns');
+  assert.match(inPhone('.lineup'), /--col:/, 'the phone block still sets the bigger columns');
   const alts = phoneMedia.query.split(',').map((q) => q.trim());
   assert.ok(alts.some((q) => /max-width:\s*800px/.test(q)), 'narrow screens still match');
   assert.ok(alts.some((q) => /max-height:\s*\d+px/.test(q) && /(pointer:\s*coarse|hover:\s*none)/.test(q)),
