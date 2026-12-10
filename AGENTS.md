@@ -2,15 +2,25 @@
 
 Keep issues tiny: one behaviour change, one PR, ideally under ~50 changed lines. If an issue needs "and", split it.
 
+## Milestone first: no issue without an end goal
+Before any issue or PR, there must be a milestone with three parts, agreed with Sahaj:
+- **Goal:** the end state in one sentence, plus a "done when" check that anyone can verify (as in `docs/ROADMAP.md`).
+- **Blueprint:** the plan to get there, meaning the ordered list of issues, what each one delivers, and mock-ups or screenshots for anything visual. Sahaj approves the blueprint (and any visual) before code is written or pushed.
+- **Milestone:** a GitHub milestone named after the goal. Every issue and PR for the goal belongs to it.
+
+Then drive it to completion. Work through the blueprint in order, keep the milestone's checklist current, and don't start unrelated work while it's open. It closes only when the "done when" check passes. If the plan changes, update the blueprint first and say so. One-off fixes with no milestone are the exception: name the milestone they serve, or ask.
+
 ## Flow
+0. **Check the milestone.** Confirm which milestone and blueprint step this work belongs to. If there isn't one, write the goal and blueprint first and get it approved.
 1. **Issues → subagent, always.** Never write issues yourself. Spawn the `issue-writer` agent (runs on Opus 5.5) with the goal; it returns one or more small issues, each with a test.
 2. **Tests first.** Each issue ships with a test (or a runnable check) that fails before the work and passes after. Use `node --test` for `site/src/lib`, and the validators in `scripts/` for data/schema.
 3. **Resolve it yourself.** Implement the issue in the main session; no further subagents needed.
 4. **Review against the test.** Run the issue's test, then re-read your diff against the issue's acceptance criteria. Say plainly if anything fails or was skipped.
-5. **Show visuals on PRs.** Include screenshots or images in the PR body (or a PR comment) for any UI/layout/visual change — and whenever a visual would make the review easier.
+5. **Show visuals before pushing, then on PRs.** For any UI, layout or visual change, show Sahaj screenshots and wait for an OK before you push. Then put the same images in the PR body (or a PR comment). Add them whenever a visual would make the review easier.
+6. **Close the loop.** After each PR, tick its blueprint step and name the next one. When the last step lands, run the milestone's "done when" check and report the result.
 
 ## Issue format
-Title · Why (1 line) · Acceptance (checklist) · Test (file + command) · Out of scope.
+Milestone · Title · Why (1 line) · Acceptance (checklist) · Test (file + command) · Out of scope.
 
 ## Navigating for game design
 - Start at `data/index.json` to list or filter ghosts (id, name, aliases, status, classification, location, `research_file`).
