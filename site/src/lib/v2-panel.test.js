@@ -1,4 +1,4 @@
-// Issues 40.19-40.21: what the /v2/ detail panel shows for each ghost, checked in headless Chromium (Playwright).
+// Issues 40.19-40.22: what the /v2/ detail panel shows for each ghost, checked in headless Chromium (Playwright).
 // Run all: node --test site/src/lib/v2-panel.test.js
 // Run one issue: node --test --test-name-pattern="^40\.19 " site/src/lib/v2-panel.test.js
 import { test, before, after } from 'node:test';
@@ -54,7 +54,7 @@ const snapshot = (page) => page.evaluate(() => {
     const order = [...panel.children].map((c) => c.id);
     out.push({
       name: b.getAttribute('aria-label'),
-      teaserText: teaser.textContent, teaserCites: cites(teaser),
+      teaserText: teaser.textContent, teaserCites: cites(teaser), teaserVisible: vis(teaser),
       factsVisible: vis(facts),
       facts: [...facts.querySelectorAll('.fact:not(.empty)')].map((p) => ({ text: p.textContent, cites: cites(p) })),
       empty: [...facts.querySelectorAll('.empty')].map((p) => ({ text: p.textContent.trim(), visible: vis(p), tag: p.tagName })),
@@ -164,4 +164,63 @@ test('40.21 · a ghost with no fact rows says "Not researched yet." in #facts', 
       assert.deepEqual(s.empty, [], `${g.id}: no empty-state line when facts are shown`);
     }
   }
+});
+
+// 40.22: what #teaser shows right after clicking the named ghosts in order, without closing in between.
+const teaserAfter = (page, names) => page.evaluate((ns) => {
+  const vis = (el) => !!el && el.getClientRects().length > 0 && getComputedStyle(el).visibility !== 'hidden';
+  const figs = [...document.querySelectorAll('.fig')];
+  return ns.map((n) => {
+    figs.find((b) => b.getAttribute('aria-label') === n).click();
+    const t = document.getElementById('teaser');
+    return { name: n, visible: vis(t), text: t.textContent, cites: t.querySelectorAll('.cite').length };
+  });
+}, names);
+const FALLBACK = 'Name only. No sourced description yet.';
+
+test('40.22 · a ghost with fact rows but no teaser value hides #teaser instead of saying "Name only"', () => {
+  const got = byName(shots);
+  const factOnly = GHOSTS.filter((g) => !shown(g).teaser && shown(g).facts.length > 0);
+  assert.ok(factOnly.length > 0, 'some ghosts have facts but no teaser field (test data assumption)');
+  for (const g of GHOSTS) {
+    const s = got.get(g.name), { teaser } = shown(g);
+    if (factOnly.includes(g)) {
+      assert.equal(s.teaserVisible, false, `${g.id}: #teaser is hidden`);
+      assert.ok(!s.teaserText.includes('Name only'), `${g.id}: no "Name only" fallback text`);
+      assert.deepEqual(s.teaserCites, [], `${g.id}: no citation marks in #teaser`);
+    } else if (teaser) {
+      assert.equal(s.teaserVisible, true, `${g.id}: #teaser is visible`);
+      assert.ok(s.teaserText.startsWith(g.claims[teaser].value), `${g.id}: teaser text unchanged`);
+    }
+  }
+});
+
+test('40.22 · switching from a teaser-less ghost to one with a teaser shows the teaser again', async () => {
+  const bare = GHOSTS.find((g) => !shown(g).teaser && shown(g).facts.length > 0);
+  const full = GHOSTS.find((g) => shown(g).teaser);
+  const page = await v2.open(DESKTOP);
+  const [a, b, c] = await teaserAfter(page, [bare.name, full.name, bare.name]);
+  assert.equal(a.visible, false, `${bare.id}: #teaser hidden on first open`);
+  assert.equal(b.visible, true, `${full.id}: #teaser visible after switching from ${bare.id}`);
+  assert.ok(b.text.startsWith(full.claims[shown(full).teaser].value), `${full.id}: shows its teaser text`);
+  assert.equal(c.visible, false, `${bare.id}: #teaser hidden again after switching back`);
+  await page.context().close();
+});
+
+test('40.22 · a ghost with neither a teaser nor fact rows keeps the "Name only" fallback', async () => {
+  // No ghost is like this in current data, so strip every shown field from one teaser-less ghost.
+  const bare = GHOSTS.find((g) => !shown(g).teaser && shown(g).facts.length > 0);
+  const page = await v2.open(DESKTOP);
+  await page.route('**/data/ghosts.json', async (route) => {
+    const body = await (await route.fetch()).json();
+    for (const g of body.ghosts) if (g.id === bare.id) for (const f of FACT_FIELDS) delete g.claims[f];
+    await route.fulfill({ json: body });
+  });
+  await page.reload({ waitUntil: 'networkidle' });
+  await page.waitForSelector('.fig');
+  const [s] = await teaserAfter(page, [bare.name]);
+  assert.equal(s.visible, true, `${bare.id}: #teaser visible`);
+  assert.equal(s.text, FALLBACK, `${bare.id}: fallback text`);
+  assert.equal(s.cites, 0, `${bare.id}: no citation marks`);
+  await page.context().close();
 });
