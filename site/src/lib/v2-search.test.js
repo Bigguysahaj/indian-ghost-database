@@ -2,7 +2,7 @@
 // Run: node --test site/src/lib/v2-search.test.js
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
-import { startV2, DESKTOP } from './v2-browser.js';
+import { startV2, DESKTOP, IPHONE_13 } from './v2-browser.js';
 
 let v2, page;
 before(async () => { v2 = await startV2(); page = await v2.open(DESKTOP); });
@@ -110,6 +110,14 @@ test('40.14 · the placeholder is lowercase, untracked and smaller than typed te
   assert.equal(hint.transform, 'none');
   assert.ok(hint.size < typed.size, `hint ${hint.size}px < typed ${typed.size}px`);
   assert.ok(hint.spacing === 'normal' || parseFloat(hint.spacing) <= 0.5, `no wide tracking (${hint.spacing})`);
+});
+
+test('40.14 · on a phone the placeholder is no bigger than the subtitle', async () => {
+  const p = await v2.open(IPHONE_13);
+  try {
+    const [hint, sub] = await p.evaluate(() => [getComputedStyle(document.getElementById('search'), '::placeholder'), getComputedStyle(document.getElementById('subtitle'))].map((c) => parseFloat(c.fontSize)));
+    assert.ok(hint <= sub, `phone hint ${hint}px <= subtitle ${sub}px`);
+  } finally { await p.context().close(); }
 });
 
 // Issues 40.15–40.17: a filtered-out ghost drops through the floor instead of vanishing.
