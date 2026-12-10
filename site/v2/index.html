@@ -97,6 +97,15 @@
   #facts { margin-top: 16px; max-width: 38ch; display: grid; gap: 8px; }
   #facts:empty { display: none; }
   .fact { font-size: 13px; line-height: 1.45; color: var(--ink); }
+  .fact.empty { font-style: italic; color: var(--grey); }
+  .cite { margin-left: 2px; vertical-align: super; font-size: .62em; font-weight: 600; color: var(--grey); text-decoration: none; }
+  a.cite:hover { color: var(--ink); text-decoration: underline; }
+  #sources { margin-top: 18px; max-width: 38ch; font-size: 11px; line-height: 1.45; color: var(--grey); }
+  #sources[hidden] { display: none; }
+  #sources h3 { font-size: 10px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
+  #sources ol { margin: 4px 0 0; padding-left: 18px; }
+  #sources a { color: inherit; }
+  #sources a:hover { color: var(--ink); }
   .fact b { display: inline-block; margin-right: 8px; font-size: 10px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--grey); }
   #note { margin-top: 20px; padding: 7px 14px; border-radius: 99px; background: #f5f5f7; font-size: 12px; font-weight: 500; color: var(--grey); }
 
@@ -180,12 +189,14 @@
   <div id="tags"></div>
   <p id="teaser"></p>
   <div id="facts"></div>
+  <section id="sources" hidden><h3>Sources</h3><ol></ol></section>
   <p id="note"></p>
 </aside>
 <button class="edge" id="prev" type="button" aria-label="Scroll left"><span class="round">←</span></button>
 <button class="edge" id="next" type="button" aria-label="Scroll right"><span class="round">→</span></button>
 <script type="module">
 import { loadData } from '../src/lib/ghosts.js';
+import { citationsFor } from '../src/lib/citations.js';
 import { GLIDE_MS, WHEEL_MS, easeInOut, easeOut, glideAt, clickStep, wheelDelta, ticksBetween } from '../src/lib/v2-scroll.js';
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
@@ -306,7 +317,7 @@ function portrait(g) {
   return box;
 }
 
-const { ghosts } = await loadData('../');
+const { ghosts, sources } = await loadData('../');
 
 let selected = null; // the pressed lineup button
 function close() {
@@ -355,17 +366,24 @@ function select(g, button) {
   large.move(true);
   $('name').textContent = g.name;
   $('tags').replaceChildren(...regionTags(g.claims.location?.value).map(([text, className]) => el('span', { className, textContent: text })));
-  $('teaser').textContent = teaser ?? 'Name only. No sourced description yet.';
   const factDefs = [['behavior', 'Habit'], ['habitat', 'Haunt'], ['cool_fact', 'Note'], ['protections', 'Ward'], ['origin_story', 'Origin'], ['appearance', 'Form']];
-  const facts = factDefs
-    .filter(([f]) => f !== teaserField && g.claims[f]?.value)
-    .slice(0, 3)
-    .map(([f, label]) => el('p', { className: 'fact' }, el('b', { textContent: label }), g.claims[f].value));
-  $('facts').replaceChildren(...facts);
+  const shown = factDefs.filter(([f]) => f !== teaserField && g.claims[f]?.value).slice(0, 3);
+  const { list, marks } = citationsFor(g, [teaserField, ...shown.map(([f]) => f)], sources);
+  const url = new Map(list.map((c) => [c.n, c.url]));
+  const cites = (field) => (marks[field] ?? []).map((n) => url.get(n)
+    ? el('a', { className: 'cite', href: url.get(n), target: '_blank', rel: 'noopener', textContent: n })
+    : el('span', { className: 'cite', textContent: n }));
+  $('teaser').replaceChildren(teaser ?? 'Name only. No sourced description yet.', ...(teaser ? cites(teaserField) : []));
+  const facts = shown.map(([f, label]) => el('p', { className: 'fact' }, el('b', { textContent: label }), g.claims[f].value, ...cites(f)));
+  $('facts').replaceChildren(...(facts.length ? facts : [el('p', { className: 'fact empty', textContent: 'Not researched yet.' })]));
+  $('sources').hidden = !list.length;
+  $('sources').lastChild.replaceChildren(...list.map((c) => el('li', {}, c.url
+    ? el('a', { href: c.url, target: '_blank', rel: 'noopener', textContent: c.title })
+    : c.title)));
   $('note').textContent = `AI concept art · ${g.research_status.replace('_', ' ')}`;
   document.body.classList.add('open');
   centre(button);
-  if (!calm.matches) for (const id of ['name', 'tags', 'teaser', 'facts', 'note']) $(id).animate(
+  if (!calm.matches) for (const id of ['name', 'tags', 'teaser', 'facts', 'sources', 'note']) $(id).animate(
     [{ opacity: 0, translate: '0 10px' }, { opacity: 1, translate: '0 0' }], { duration: 900, easing: 'ease-out' });
   if (!calm.matches) {
     // The blur clears and the ink spreads inside #bleed, so the filter never drops off mid-intro.
