@@ -4,13 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prêt-à-Lok · The Indian Ghost &amp; Folklore Database</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pretalok.art/v2/">
+<meta property="og:title" content="Prêt-à-Lok · The Indian Ghost &amp; Folklore Database">
+<meta property="og:description" content="An open, community-expandable catalogue of Indian ghosts and folklore, sourced and cited for game developers.">
+<meta property="og:image" content="https://pretalok.art/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prêt-à-Lok masthead above a row of Indian ghosts">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:,">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Cormorant+Garamond:wght@500&display=swap');
   /* shortcut: rough layout mockup in one file; rebuild in Svelte once the layout is approved (issue #15). */
   :root { --ink: #1d1d1f; --grey: #6e6e73; --pad: clamp(24px, 4.5vw, 72px); --ease: cubic-bezier(.32, .72, 0, 1); }
   * { box-sizing: border-box; margin: 0; }
-  body { background: #fff; color: var(--ink); height: 100svh; overflow: hidden; -webkit-font-smoothing: antialiased;
+  body { background: #f5f4f1 url(/paper/pearl.webp) repeat 0 0 / 768px; color: var(--ink); height: 100svh; overflow: hidden; -webkit-font-smoothing: antialiased;
          font-family: Manrope, system-ui, sans-serif; }
   button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; padding: 0; }
   button:focus-visible { outline: 3px solid #0071e3; outline-offset: 3px; border-radius: 12px; }
@@ -23,6 +32,7 @@
                    mask-image: linear-gradient(90deg, transparent, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent); }
   body:has(#prev[hidden]) #stage { --fade-l: 0px; }
   #stage::-webkit-scrollbar { display: none; }
+  #stage { user-select: none; } .portrait img { -webkit-user-drag: none; } /* so a drag scrolls instead of dragging an image or selecting */
   /* One continuous row starting with the first figure at the dead centre of the window. */
   .lineup { display: grid; grid-auto-flow: column; grid-auto-columns: calc(49vw / 12); align-items: end;
             padding: 0 calc(50vw - var(--pad)) 0 calc(50vw - var(--pad) + .6vw); }
@@ -81,10 +91,16 @@
   /* Ink bleeding into paper (SVG #bleed filter), with a faint grainy pink halo. */
   #name { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(38px, 4.6vw, 80px); font-weight: 500; line-height: 1.08; letter-spacing: 0; overflow-wrap: anywhere; color: #262626; padding: 8px 0;
           filter: url(#bleed); }
-  #masthead { position: fixed; top: var(--pad); left: var(--pad); pointer-events: none; }
+  #masthead { position: fixed; z-index: 2; top: var(--pad); left: var(--pad); right: var(--pad); display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; padding-right: 32px; pointer-events: none; transition: right .8s var(--ease); }
+  .open #masthead { right: calc(34vw + var(--pad) * 1.6); }
   /* Only the name is ink-bled; the subtitle stays crisp. */
   #title { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(42px, 5.6vw, 96px); font-weight: 500; line-height: 1.08; color: #262626; filter: url(#bleed-title); }
   #subtitle { margin-top: 6px; padding-left: .12em; font: 500 11px/1.4 Manrope, system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--grey); }
+  /* A faint ruled line, centred in whatever space the title leaves; it wraps underneath on narrow screens. */
+  #search { flex: 0 1 300px; min-width: 260px; margin: 0 auto; pointer-events: auto; padding: 4px 2px; border: 0; border-bottom: 1px solid rgb(29 29 31 / .16); border-radius: 0; background: transparent; color: var(--grey); font: 500 11px/1.4 Manrope, system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; outline: 0; transition: border-color .3s; }
+  #search:focus { border-bottom-color: var(--ink); }
+  @media (hover: none) { #search { font-size: 16px; } } /* under 16px, iOS zooms the page on focus */
+  #search::-webkit-search-cancel-button { filter: grayscale(1); opacity: .4; }
   /* Sits under the first ghost: the row's centre is 57svh and half a figure is about 4vw. */
   #hint { position: fixed; left: calc(50vw + 1vw); top: calc(57svh + 4vw + 20px); pointer-events: none; font-size: 13px; letter-spacing: .02em; color: var(--grey); transition: opacity .4s; }
   .open #hint, #hint.gone { opacity: 0; visibility: hidden; }
@@ -127,7 +143,7 @@
     /* On phones the details are a full-screen sheet over the row. */
     .open #stage { right: var(--pad); }
     .open .edge { display: none; }
-    #panel { inset: 0; width: auto; padding: calc(var(--pad) + 52px) var(--pad) var(--pad); background: #fff;
+    #panel { inset: 0; width: auto; padding: calc(var(--pad) + 52px) var(--pad) var(--pad); background: #f5f4f1 url(/paper/pearl.webp) repeat 0 0 / 768px;
              overflow-y: auto; justify-content: safe center; }
     /* No slide here: any translate on the sheet would make the fixed close button scroll away with it. */
     #panel, .open #panel { translate: none; }
@@ -177,8 +193,11 @@
   </filter>
 </svg>
 <header id="masthead">
+  <div>
   <h1 id="title">Prêt-à-Lok</h1>
   <p id="subtitle">The Indian Ghost &amp; Folklore Database</p>
+  </div>
+  <input id="search" type="search" aria-label="Search ghosts" placeholder="type to summon" autocomplete="off">
 </header>
 <div id="stage"><main id="lineup" class="lineup"></main></div>
 <p id="hint">Pick a ghost</p>
@@ -197,6 +216,7 @@
 <script type="module">
 import { loadData } from '../src/lib/ghosts.js';
 import { citationsFor } from '../src/lib/citations.js';
+import { matchesQuery } from '../src/lib/search.js';
 import { GLIDE_MS, WHEEL_MS, easeInOut, easeOut, glideAt, clickStep, wheelDelta, ticksBetween } from '../src/lib/v2-scroll.js';
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
@@ -438,8 +458,7 @@ $('lineup').append(...ghosts.map((g) => {
 
 let pitch = 0, halfW = 0, maxScroll = 0;
 function figPitch() {
-  const first = $('lineup').firstElementChild;
-  const second = first?.nextElementSibling;
+  const [first, second] = $('lineup').querySelectorAll('.fig:not([hidden])');
   return second ? second.getBoundingClientRect().left - first.getBoundingClientRect().left : 0;
 }
 function syncEdges() {
@@ -539,7 +558,7 @@ function markCentre() {
   centreFrame = 0;
   const s = stage.getBoundingClientRect(), mid = s.left + s.width / 2;
   let best = null, bestD = Infinity;
-  for (const f of $('lineup').children) {
+  for (const f of $('lineup').querySelectorAll('.fig:not([hidden])')) {
     const r = f.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mid);
     if (d < bestD) { bestD = d; best = f; }
   }
@@ -564,6 +583,20 @@ stage.addEventListener('scroll', () => {
 stage.addEventListener('transitionend', measure);
 stage.addEventListener('scroll', () => $('hint').classList.add('gone'), { once: true, passive: true });
 stage.addEventListener('pointerdown', stopGlide); // a finger on the row takes over from a running glide
+// A mouse drag scrolls the row (touch already does). Past DRAG_PX it is a drag, and the click that ends it is swallowed so no ghost opens.
+const DRAG_PX = 6;
+let press = null, dragged = false;
+stage.addEventListener('pointerdown', (e) => {
+  dragged = false;
+  press = e.pointerType === 'mouse' && e.button === 0 ? { x: e.clientX, left: stage.scrollLeft, id: e.pointerId } : null;
+});
+stage.addEventListener('pointermove', (e) => {
+  if (!press || (!dragged && Math.abs(e.clientX - press.x) <= DRAG_PX)) return;
+  if (!dragged) { dragged = true; stage.setPointerCapture(press.id); } // capture only now, so a plain click still reaches its ghost
+  stage.scrollLeft = press.left - (e.clientX - press.x);
+});
+for (const t of ['pointerup', 'pointercancel']) stage.addEventListener(t, () => { press = null; });
+addEventListener('click', (e) => { if (dragged) { e.stopPropagation(); e.preventDefault(); } dragged = false; }, true); // a drag released outside the window fires no click, so the next press resets it too
 addEventListener('resize', measure);
 $('close').onclick = close;
 stage.onclick = (e) => { if (!e.target.closest('.fig')) close(); };
@@ -572,7 +605,18 @@ stage.addEventListener('wheel', (e) => {
   const d = wheelDelta(e);
   if (d) glideTo((glideFrame ? glideTarget : stage.scrollLeft) + d, WHEEL_MS, easeOut);
 }, { passive: false });
+$('search').onpointerenter = (e) => { if (e.pointerType === 'mouse') e.target.focus(); }; // a tap already focuses on touch
+$('search').oninput = (e) => {
+  [...$('lineup').children].forEach((f, i) => { f.hidden = !matchesQuery(ghosts[i], e.target.value); });
+  stopGlide();
+  stage.scrollLeft = 0; // the first match stands where the first ghost did
+  measure();
+  markCentre();
+};
 addEventListener('keydown', (e) => {
+  if (e.target === $('search')) return; // arrows and Escape belong to the text box
+  // A letter typed anywhere goes into the box. Space is left alone so it still presses a focused ghost.
+  if (e.key.length === 1 && e.key !== ' ' && !e.ctrlKey && !e.metaKey && !e.altKey) return $('search').focus();
   const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
   if (dir) {
     e.preventDefault();

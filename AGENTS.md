@@ -2,6 +2,8 @@
 
 Keep issues tiny: one behaviour change, one PR, ideally under ~50 changed lines. If an issue needs "and", split it.
 
+A behaviour is something a visitor or data user can observe. Start a feature with the thinnest version that works end to end; a helper ships in the first PR that uses it.
+
 ## Flow
 1. **Issues → subagent, always.** Never write issues yourself. Spawn the `issue-writer` agent (runs on Opus 5.5) with the goal; it returns one or more small issues, each with a test.
 2. **Tests first.** Each issue ships with a test (or a runnable check) that fails before the work and passes after. Use `node --test` for `site/src/lib`, and the validators in `scripts/` for data/schema.
