@@ -373,8 +373,10 @@ function select(g, button) {
   const cites = (field) => (marks[field] ?? []).map((n) => url.get(n)
     ? el('a', { className: 'cite', href: url.get(n), target: '_blank', rel: 'noopener', textContent: n })
     : el('span', { className: 'cite', textContent: n }));
-  $('teaser').replaceChildren(teaser ?? 'Name only. No sourced description yet.', ...(teaser ? cites(teaserField) : []));
   const facts = shown.map(([f, label]) => el('p', { className: 'fact' }, el('b', { textContent: label }), g.claims[f].value, ...cites(f)));
+  // No summary but some facts: skip the teaser rather than claim "Name only" above a fact.
+  $('teaser').hidden = !teaser && facts.length > 0;
+  $('teaser').replaceChildren(...(teaser ? [teaser, ...cites(teaserField)] : facts.length ? [] : ['Name only. No sourced description yet.']));
   $('facts').replaceChildren(...(facts.length ? facts : [el('p', { className: 'fact empty', textContent: 'Not researched yet.' })]));
   $('sources').hidden = !list.length;
   $('sources').lastChild.replaceChildren(...list.map((c) => el('li', {}, c.url
