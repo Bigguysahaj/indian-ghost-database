@@ -1302,8 +1302,8 @@
         },
         {
           "ghost_id": "shankhchunni",
-          "confidence": "likely",
-          "locator": null
+          "confidence": "text_confirmed",
+          "locator": "\"A Ghostly Wife\", 1912 Macmillan ed. pp. 188-191 (the archive.org copy), with Day's footnote on Sankchinnis; 1883 ed. pp. 197-200 per VSFP, unchecked"
         },
         {
           "ghost_id": "mechho-bhoot",
@@ -1337,7 +1337,7 @@
         {
           "ghost_id": "shankhchunni",
           "confidence": "likely",
-          "locator": null
+          "locator": "pp. i-51 checked with no mention; chs. II-V unread"
         },
         {
           "ghost_id": "mamdo",
@@ -2739,6 +2739,11 @@
           "ghost_id": "nishidaak",
           "confidence": "text_confirmed",
           "locator": "pp. 71 (Nishis lure in a loved one's voice), 73 (Nishir Daak read as sleepwalking)"
+        },
+        {
+          "ghost_id": "shankhchunni",
+          "confidence": "text_confirmed",
+          "locator": "pp. 71-72 (Shnakchunni: young widow, near water, white sari, preys on married women)"
         }
       ],
       "access": "free_full_text",
