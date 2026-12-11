@@ -5,7 +5,7 @@ Generated from `data/references.json` by `scripts/research_docs.py`. Edit the JS
 `verified` means the link resolved and the title and author matched on the date shown. It does **not** mean anyone has read the work for every ghost it lists.
 Coverage confidence: **found in text** = the name or passage was found in a scan of the work (locator given); **cited by another source** = another reference cites this work for the ghost; **likely, unchecked** = region or subject match only.
 
-84 references.
+85 references.
 
 ## Book
 
@@ -759,7 +759,7 @@ Maurice Bloomfield (trans.), 1897. [Link](https://archive.org/details/hymnsofath
 
 Regions: Pan-Indian (Vedic) · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `pishachas` (likely, unchecked), `rakshasa` (likely, unchecked), `gandharva` (likely, unchecked)
+Covers: `pishachas` (found in text: Hymns VI, 32 st. 1-2; IV, 20 st. 4-9; the hymn headed "IV, 6" on sacred-texts (text = AV IV.36) st. 3-8. Web copy, no printed pages), `rakshasa` (likely, unchecked), `gandharva` (likely, unchecked)
 
 Limitations: Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.
 
@@ -769,7 +769,7 @@ Kisari Mohan Ganguli (trans.), 1884. [Link](https://archive.org/details/mahabhar
 
 Regions: Pan-Indian (epic) · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `rakshasa` (likely, unchecked), `pishachas` (likely, unchecked), `yaksha` (likely, unchecked), `gandharva` (likely, unchecked), `brahmarakshasa` (likely, unchecked: Six sections checked with no mention: Adi CLXXXIII, Shanti XL, Anushasana III, XXIII, XXIV, CXXXI)
+Covers: `rakshasa` (likely, unchecked), `pishachas` (found in text: Vana Parva sec. CCXXIX pp. 464-466 (read on sacred-texts.com); Adi Parva sec. I (Gutenberg)), `yaksha` (likely, unchecked), `gandharva` (likely, unchecked), `brahmarakshasa` (likely, unchecked: Six sections checked with no mention: Adi CLXXXIII, Shanti XL, Anushasana III, XXIII, XXIV, CXXXI)
 
 Limitations: Link resolves; this volume not read. Multi-volume work.
 
@@ -779,7 +779,7 @@ Somadeva; C. H. Tawney (trans.), 1880. [Link](https://archive.org/details/kathsa
 
 Regions: Pan-Indian (Kashmiri Sanskrit) · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `vetala` (found in text: Book XII chs. 75-99 (Vetalapanchavimshati frame); ch. 98 read (the vetala's warning). Paged citations use penzer-ocean-1924), `pishachas` (likely, unchecked), `rakshasa` (likely, unchecked), `yaksha` (likely, unchecked), `gandharva` (likely, unchecked), `dakini` (likely, unchecked)
+Covers: `vetala` (found in text: Book XII chs. 75-99 (Vetalapanchavimshati frame); ch. 98 read (the vetala's warning). Paged citations use penzer-ocean-1924), `pishachas` (found in text: Book I ch. 8 (Kanabhuti; Paishachi). Read on a Wikisource mirror without page numbers), `rakshasa` (likely, unchecked), `yaksha` (likely, unchecked), `gandharva` (likely, unchecked), `dakini` (likely, unchecked)
 
 Notes: Second URL: Penzer's annotated The Ocean of Story (1924), with extensive motif notes.
 
@@ -801,9 +801,19 @@ Georg Bühler (trans.), 1886. [Link](https://www.sacred-texts.com/hin/manu.htm)
 
 Regions: Pan-Indian · Access: free_full_text · Verified: yes, 2026-12-11
 
-Covers: `brahmarakshasa` (found in text: ch. XII, verse 60)
+Covers: `brahmarakshasa` (found in text: ch. XII, verse 60), `pishachas` (found in text: ch. XII, verse 57 (a thief of a Brahman's gold is reborn among Pisakas))
 
 Limitations: Read on the sacred-texts.com transcription of chapter XII, which gives verse numbers but not page numbers and does not name its edition on the chapter page. A dharmashastra text: cite as prescriptive doctrine, not as a report of belief.
+
+### `griffith-atharva-1895`: The Hymns of the Atharva-Veda (2 vols)
+
+Ralph T. H. Griffith (trans.), 1895. [Link](https://sacred-texts.com/hin/av/index.htm)
+
+Regions: Pan-Indian (Vedic) · Access: free_full_text · Verified: yes, 2026-12-11
+
+Covers: `pishachas` (found in text: Book V, hymn 29, st. 1-15)
+
+Limitations: Read on the sacred-texts.com transcription, which names Griffith but shows no publisher, year or printed pages; locators are book, hymn and stanza. Publication details (Benares: E. J. Lazarus, 1895-96) not checked on the scan.
 
 ## Encyclopedia
 
