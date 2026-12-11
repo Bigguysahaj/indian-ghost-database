@@ -124,7 +124,7 @@
         {
           "ghost_id": "brahmadaitya",
           "confidence": "text_confirmed",
-          "locator": "Vol I ch. IV (Brahm, the malignant Brahman ghost; Harshu Panre) - identity with Brahmadaitya needs review"
+          "locator": "Vol I p. 242 (in Bengal the Brahma-daitya is a separate variety of bhut, of Brahman origin)"
         },
         {
           "ghost_id": "mamdo",
@@ -570,7 +570,7 @@
         {
           "ghost_id": "brahmadaitya",
           "confidence": "likely",
-          "locator": null
+          "locator": "Vol III searched 2026-12-11: no Daitya; its Brahm passages concern the candidate brahm. Vols I, II and IV unchecked"
         }
       ],
       "access": "free_full_text",
@@ -1293,7 +1293,7 @@
         {
           "ghost_id": "brahmadaitya",
           "confidence": "text_confirmed",
-          "locator": "many Brahmadaitya passages (e.g. \"The Story of the Brahmadaitya\")"
+          "locator": "Story XV \"The Story of a Brahmadaitya\", 1912 Macmillan ed. p. 192 ff. (archive folktalesofbenga00dayl leaves 294-305); 1883 ed. pp. 201-208 per VSFP, unchecked. The word occurs only in this story and the contents"
         },
         {
           "ghost_id": "skondhokata",
@@ -1320,7 +1320,7 @@
       "verified": true,
       "verified_on": "2026-12-02",
       "text_searched": true,
-      "limitations": "Literary retellings by a Christian convert-pastor; tales, not ethnography.",
+      "limitations": "Literary retellings by a Christian convert-pastor; tales, not ethnography. The archive.org copy linked here is the 1912 Macmillan edition (Warwick Goble illustrations), whose page numbers differ from the 1883 first edition; locators give the 1912 pages unless they say otherwise.",
       "bibliography_status": "research_lead"
     },
     {
