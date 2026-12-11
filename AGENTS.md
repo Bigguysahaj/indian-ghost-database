@@ -2,6 +2,8 @@
 
 Keep issues tiny: one behaviour change, one PR, ideally under ~50 changed lines. If an issue needs "and", split it.
 
+A behaviour is something a visitor or data user can observe. Start a feature with the thinnest version that works end to end; a helper ships in the first PR that uses it.
+
 ## Milestone first: no issue without an end goal
 Before any issue or PR, there must be a milestone with three parts, agreed with Sahaj:
 - **Goal:** the end state in one sentence, plus a "done when" check that anyone can verify (as in `docs/ROADMAP.md`).

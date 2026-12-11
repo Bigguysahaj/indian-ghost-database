@@ -5,6 +5,7 @@ A [Svelte 5](https://svelte.dev) + [Vite](https://vite.dev) single-page app that
 ```bash
 cd site
 npm install
+npx playwright install chromium   # once, for the browser tests
 npm run dev      # local dev server with hot reload
 npm run build    # static output in site/dist/
 npm run preview  # serve the built output
@@ -35,8 +36,7 @@ The portrait crops in `images/ghosts/` are themselves cut from the atlas sheets 
 
 Build the `site` directory and publish `site/dist`:
 
-- **Cloudflare Pages**: root directory `site`, build command `npm run build`, output directory `dist`.
-- **Vercel**: root directory `site`, framework preset "Vite" (build `npm run build`, output `dist`).
+- **Cloudflare Workers**: root directory `site`, build command `npm run build`, deploy command `npx wrangler deploy`, non-production branch command `npx wrangler preview`.
 
 The build uses relative asset paths (`base: './'`), so it also works from a sub-path.
 
