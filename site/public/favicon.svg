@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 <defs>
 <clipPath id="t"><rect width="64" height="64" rx="15"/></clipPath>
-<filter id="ink" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<filter id="ink" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
 <feTurbulence type="fractalNoise" baseFrequency=".45" numOctaves="3" seed="11" result="f"/>
 <feGaussianBlur in="SourceAlpha" stdDeviation=".8" result="s"/>
 <feComposite in="s" in2="f" operator="arithmetic" k1="2.4" k2=".15" result="w"/>
@@ -11,9 +11,7 @@
 <feGaussianBlur in="SourceAlpha" stdDeviation=".35" result="n"/>
 <feComponentTransfer in="n" result="na"><feFuncA type="linear" slope="2.2"/></feComponentTransfer>
 <feFlood flood-color="#262626" flood-opacity=".95"/><feComposite in2="na" operator="in" result="ni"/>
-<feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="h"/>
-<feFlood flood-color="#262626" flood-opacity=".28"/><feComposite in2="h" operator="in" result="halo"/>
-<feMerge result="m"><feMergeNode in="halo"/><feMergeNode in="b2"/><feMergeNode in="ni"/><feMergeNode in="SourceGraphic"/></feMerge>
+<feMerge result="m"><feMergeNode in="b2"/><feMergeNode in="ni"/><feMergeNode in="SourceGraphic"/></feMerge>
 <feGaussianBlur in="m" stdDeviation=".25"/>
 </filter>
 <filter id="riso" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
@@ -31,8 +29,8 @@
 </defs>
 <g clip-path="url(#t)">
 <rect width="64" height="64" fill="#f4f1ea"/>
-<g transform="translate(0 -3) rotate(-10 34 34)">
-<g filter="url(#ink)"><path mask="url(#eyes)" fill="#262626" d="M2 57C0 34 10 7 36 5C57 4 66 22 66 42V57q-4-5-8 0t-8 0-8 0-8 0-8 0-8 0-8 0-8 0Z"/></g>
+<g transform="rotate(-10 34 34)">
+<g filter="url(#ink)"><path mask="url(#eyes)" fill="#262626" d="M0 74C-4 40 8 6 36 4C58 3 70 22 70 46V74Z"/></g>
 <g filter="url(#riso)" fill="none" stroke="#FF48B0">
 <circle cx="42.2" cy="29" r="10.5" stroke-width="2.8"/>
 <path d="M50 36.5C55 43 50 52 57 62" stroke-width="1.5" stroke-linecap="round" stroke-dasharray=".1 2.7"/>
