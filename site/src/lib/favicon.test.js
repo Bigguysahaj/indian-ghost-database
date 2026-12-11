@@ -1,4 +1,5 @@
-// Issue 112: a real SVG favicon (ink side-glance ghost, dark-mode aware) on / and /v2/.
+// Issue 112: a real SVG favicon on / and /v2/.
+// Issue 128 (milestone "Prêt-à-Lok mark v1", step 1): the favicon is the monocle ghost on a paper tile.
 // Run: node --test site/src/lib/favicon.test.js
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -28,11 +29,20 @@ for (const page of pages) {
   });
 }
 
-test('112 · public/favicon.svg is a small, dark-mode aware SVG', () => {
+test('128 · public/favicon.svg is the monocle ghost on a rounded paper tile', () => {
   assert.ok(existsSync(favicon), 'site/public/favicon.svg exists');
   const svg = readFileSync(favicon, 'utf8');
   assert.match(svg.trimStart(), /^<svg\b/, 'starts with <svg');
-  assert.match(svg, /<svg\b[^>]*\bviewBox\s*=/, 'has a viewBox');
-  assert.ok(statSync(favicon).size < 2048, 'under 2 KB');
-  assert.match(svg, /@media\s*\(\s*prefers-color-scheme\s*:\s*dark\s*\)/, 'has a prefers-color-scheme: dark media query');
+  assert.match(svg, /<svg\b[^>]*\bviewBox\s*=\s*["']0 0 64 64["']/, 'has viewBox="0 0 64 64"');
+  assert.ok(statSync(favicon).size < 4096, 'under 4 KB');
+  // Paper tile: a #f4f1ea rect, clipped to rounded corners.
+  assert.match(svg, /<rect\b[^>]*\bfill\s*=\s*["']#f4f1ea["']/i, 'has a <rect> filled #f4f1ea');
+  assert.match(svg, /<clipPath\b[^>]*>(?:(?!<\/clipPath>)[\s\S])*<rect\b[^>]*\brx\s*=/i, '<clipPath> contains a <rect> with rx');
+  // Ink body, riso-pink monocle, grain filter, eye mask.
+  assert.match(svg, /#262626/i, 'uses ink #262626');
+  assert.match(svg, /#FF48B0/i, 'uses riso pink #FF48B0');
+  assert.match(svg, /<feTurbulence\b/, 'has an feTurbulence grain filter');
+  assert.match(svg, /<mask\b/, 'has a <mask> for the eyes');
+  // The tile reads in light and dark tabs, so no dark-mode flip.
+  assert.doesNotMatch(svg, /prefers-color-scheme/, 'no prefers-color-scheme flip');
 });
