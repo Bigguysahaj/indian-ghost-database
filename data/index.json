@@ -549,12 +549,14 @@
     {
       "id": "munjya",
       "name": "Munjya",
-      "aliases": [],
+      "aliases": [
+        "Munja"
+      ],
       "research_status": "initial_notes",
-      "classification": "Restless bachelor ghost.",
-      "location": "Maharashtra and the Konkan coast.",
+      "classification": "The ghost of a Brahman boy. Jackson and Enthoven (1915) list Munja fifth among the principal malignant spirits of the Konkan, and Campbell (1897) lists it among the Konkan earth spirits.",
+      "location": "The Konkan. Jackson and Enthoven's informants are Konkan schoolmasters, and Campbell (1897) says platforms built for it could be seen across the Konkan and in the town of Bombay.",
       "page": "ghosts/munjya.md",
-      "research_file": null
+      "research_file": "research/ghosts/munjya.md"
     },
     {
       "id": "nali-ba",
