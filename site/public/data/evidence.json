@@ -358,6 +358,30 @@
       "kind": "encyclopedia",
       "accessed": "2026-12-11",
       "limitations": "Tertiary source. Used only for the usual dating of the story collections, which it takes from secondary citations."
+    },
+    {
+      "id": "thanissaro-tirokudda-1994",
+      "title": "Tirokudda Kanda: Hungry Shades Outside the Walls (Petavatthu I.5), trans. Thanissaro Bhikkhu",
+      "url": "https://accesstoinsight.org/tipitaka/kn/pv/pv.1.05.than.html",
+      "kind": "primary religious text in translation",
+      "accessed": "2026-12-11",
+      "limitations": "Modern web translation (CC BY-NC); no stanza numbers on the page."
+    },
+    {
+      "id": "knipe-ency-india-ancestor",
+      "title": "Hindu Ancestor Rituals (David M. Knipe, Encyclopedia of India)",
+      "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/hindu-ancestor-rituals",
+      "kind": "encyclopedia",
+      "accessed": "2026-12-11",
+      "limitations": "Scholarly encyclopedia entry read on encyclopedia.com without page numbers; publication year not shown on the page."
+    },
+    {
+      "id": "knipe-ency-india-bhuta",
+      "title": "Bhuta (David M. Knipe, Encyclopedia of India)",
+      "url": "https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/bhuta",
+      "kind": "encyclopedia",
+      "accessed": "2026-12-11",
+      "limitations": "Scholarly encyclopedia entry read on encyclopedia.com without page numbers; publication year not shown on the page."
     }
   ]
 }

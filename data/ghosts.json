@@ -9721,34 +9721,40 @@
       "research_status": "initial_notes",
       "claims": {
         "classification": {
-          "value": "Departed spirit; hungry ghost in some traditions.",
+          "value": "Two traditions. In Hindu funeral texts the preta is the newly dead person in a passing state that the rites turn into an ancestor. In Pali Buddhism a peta is a being reborn, through its own deeds, into a realm of want. In North Indian speech the word is also used for ghosts in general.",
           "source_ids": [
-            "wiki-preta"
+            "garuda-purana-sbh",
+            "thanissaro-tirokudda-1994",
+            "knipe-ency-india-bhuta"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "garuda-purana-sbh ch. I st. 42-55, pp. 6-8; thanissaro-tirokudda-1994 (Pv I.5); knipe-ency-india-bhuta (bhut-pret as a general word for ghost). Kept apart as variants."
         },
         "description": {
-          "value": "A broad religious category whose meanings vary between Hindu and Buddhist contexts.",
+          "value": "The Garuda Purana describes the dying person, the size of a thumb, being led away by Yama's servants and then brought back home, hungry. Over ten days the son's rice-balls build a new body, and in it the departed travels for a year to Yama's city, fed by monthly offerings.",
           "source_ids": [
-            "wiki-preta"
+            "garuda-purana-sbh"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "garuda-purana-sbh ch. I st. 32-33 (p. 5), 42-44 (p. 6), 47-53 (pp. 7-8); ch. II st. 43-82 (pp. 15-20)."
         },
         "habitat": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "In the Garuda Purana the departed stays at the family home after death, then travels the road to Yama; without offerings it wanders in an empty forest, and one preta is found under a fig tree in a forest. A Buddhist poem places petas outside walls, at crossroads and at the doorposts of their old homes.",
+          "source_ids": [
+            "garuda-purana-sbh",
+            "thanissaro-tirokudda-1994"
+          ],
+          "status": "documented",
+          "note": "garuda-purana-sbh ch. I st. 42 (p. 6), st. 45 (p. 7); ch. VII st. 25-28 (p. 55); thanissaro-tirokudda-1994 (Pv I.5, no stanza numbers on the web copy)."
         },
         "location": {
-          "value": "Indian traditions, with adaptations across Asia.",
+          "value": "The Puranic funeral tradition and Pali Buddhist stories, one of them set at Rajagaha.",
           "source_ids": [
-            "wiki-preta"
+            "garuda-purana-sbh",
+            "thomas-buddhist-scriptures-1913"
           ],
           "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "note": "garuda-purana-sbh; thomas-buddhist-scriptures-1913 p. 97. A summary of where the texts belong; no source states a range."
         },
         "nemesis": {
           "value": null,
@@ -9757,10 +9763,13 @@
           "note": null
         },
         "protections": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "The sources speak of helping the preta, not of warding it off. The Garuda Purana prescribes rice-balls, the sixteen monthly shraddha rites and the Narayana rite to end the preta state, and says that hearing the story of King Babhruvahana keeps one from becoming a preta. A Buddhist poem says gifts given to the monastic community in the dead's name reach them.",
+          "source_ids": [
+            "garuda-purana-sbh",
+            "thanissaro-tirokudda-1994"
+          ],
+          "status": "documented",
+          "note": "garuda-purana-sbh ch. VII st. 41, 46-48 (p. 57) and closing verse (p. 60); ch. XI st. 17 (p. 99); thanissaro-tirokudda-1994 (Pv I.5)."
         },
         "prey": {
           "value": null,
@@ -9769,12 +9778,13 @@
           "note": null
         },
         "appearance": {
-          "value": "Some hungry-ghost depictions have thin limbs, swollen bellies and narrow necks.",
+          "value": "The Garuda Purana's preta Sudeva is humpbacked and fleshless, with dirty, bristling hair, maddened by hunger and thirst. A Buddhist commentary story describes a peta with a golden, shining body and a pig's face.",
           "source_ids": [
-            "wiki-preta"
+            "garuda-purana-sbh",
+            "thomas-buddhist-scriptures-1913"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "garuda-purana-sbh ch. VII st. 28-29 (p. 55), and for the thumb-sized and hand-sized bodies ch. I st. 32 (p. 5), st. 50 (p. 7); thomas-buddhist-scriptures-1913 pp. 97-98. The thin limbs and swollen belly on Wikipedia were not found in these texts and are dropped."
         },
         "apparent_age": {
           "value": null,
@@ -9783,10 +9793,12 @@
           "note": null
         },
         "lifespan": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": "Not established by the sources reviewed."
+          "value": "In the Garuda Purana the preta state lasts through ten days of rice-ball rites and a year-long journey to Yama, marked by monthly offerings. This is the length of a ritual stage, not of a monster's life.",
+          "source_ids": [
+            "garuda-purana-sbh"
+          ],
+          "status": "documented",
+          "note": "garuda-purana-sbh ch. I st. 45-53 (pp. 7-8); ch. II st. 51-82 (pp. 16-20). knipe-ency-india-ancestor describes the rite that joins the preta to the ancestors."
         },
         "earliest_attestation": {
           "value": null,
@@ -9795,31 +9807,57 @@
           "note": "Not established by the sources reviewed."
         },
         "cool_fact": {
-          "value": "The Sanskrit term has a wider meaning than the English label hungry ghost.",
+          "value": "The Garuda Purana says each day's rice-ball builds one part of the departed's new body, starting with the head on the first day and reaching the knees and feet by the ninth. Hunger and thirst arise on the tenth day.",
           "source_ids": [
-            "wiki-preta"
+            "garuda-purana-sbh"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "garuda-purana-sbh ch. I st. 51-53 (pp. 7-8)."
         },
         "behavior": {
-          "value": "Suffers hunger and thirst that cannot readily be satisfied.",
+          "value": "In the Garuda Purana the departed returns home weeping, hungry and thirsty, and calls out for its son and relatives on the road to Yama; one preta asks a king for the rites that will free it. In a Buddhist poem, petas wait at their old homes and bless relatives who give in their name.",
           "source_ids": [
-            "wiki-preta"
+            "garuda-purana-sbh",
+            "thanissaro-tirokudda-1994"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "garuda-purana-sbh ch. I st. 42-44 (p. 6); ch. II st. 21, 33 (pp. 12-13); ch. VII st. 29-31, 42-45 (pp. 55-57); thanissaro-tirokudda-1994 (Pv I.5)."
         },
         "origin_story": {
-          "value": "Some accounts relate this condition to karma or incomplete funerary rites.",
+          "value": "Sources disagree. In the Garuda Purana every dead person passes through this state, and it becomes fixed for those without sons or whose monthly rites are not done. In Buddhist stories, birth as a peta follows bad deeds, such as a monk who reviled others.",
           "source_ids": [
-            "wiki-preta"
+            "garuda-purana-sbh",
+            "thomas-buddhist-scriptures-1913"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "disputed",
+          "note": "garuda-purana-sbh ch. VII st. 6, 39-41 (pp. 53-57); thomas-buddhist-scriptures-1913 p. 97. Kept apart as variants."
         }
       },
-      "variants": [],
+      "variants": [
+        {
+          "region": "Hindu funeral rite (Puranic; a living practice)",
+          "difference": "A passing state of every dead person; rice-balls build a temporary body and later rites make it an ancestor. The preta suffers and needs help; it is not described as harming the living.",
+          "source_ids": [
+            "garuda-purana-sbh",
+            "knipe-ency-india-ancestor"
+          ]
+        },
+        {
+          "region": "Buddhist peta (Pali canon and commentaries)",
+          "difference": "A rebirth caused by one's own deeds, in a realm without farming or trade; sustained by gifts made in its name; stories give it grotesque forms such as a pig's face.",
+          "source_ids": [
+            "thanissaro-tirokudda-1994",
+            "thomas-buddhist-scriptures-1913"
+          ]
+        },
+        {
+          "region": "North Indian folk usage (bhut-pret)",
+          "difference": "Used for ghosts in general; spirits of bad or untimely deaths, or of those denied rites, may linger and trouble relatives until appeased.",
+          "source_ids": [
+            "knipe-ency-india-bhuta"
+          ]
+        }
+      ],
       "relationships": [],
       "game_design_notes": [
         {
@@ -9829,9 +9867,13 @@
         }
       ],
       "research_questions": [
-        "Check the printed chapter and an independent regional or scholarly account.",
-        "Establish a dated primary attestation; do not treat a modern summary as the earliest record.",
-        "Verify any unknown appearance, habitat, targets or protections before adding them as claims."
+        "Checked garuda-purana-sbh chs. I, II, V, VII and XI, Pv I.5 and thomas-buddhist-scriptures-1913 pp. 97-98: no nemesis, prey or apparent age; left null. Yama's messengers bind and lead the dead as officers, not as an enemy.",
+        "Earliest attestation is left null: neither the Garuda Purana nor the Petavatthu gives a date, and the earliest Sanskrit use of preta (Grhyasutras, Dharmashastra; Kane vol. 4) was not checked.",
+        "Read crooke-prfl-1896 vol I ch. V \"The Pret\" for the North Indian folk pret; the online copies stop before it.",
+        "Read parry-death-banaras-1994 chs. 6-7 (only a review was reached).",
+        "Burlingame's Buddhist Legends 20.6 (Sukarapeta) gives a pig-headed peta; confirm its HOS vol. 30 pages before citing.",
+        "Knipe says Tamil pey derives from preta; do not merge without a second source.",
+        "Confirm the Garuda imprint (SBH vol. 9, 1911) on the scan; the sacred-texts title page did not load."
       ],
       "extensions": {
         "research_audit": {
