@@ -12448,32 +12448,44 @@
       "research_status": "initial_notes",
       "claims": {
         "classification": {
-          "value": "Corpse-inhabiting spirit in Hindu narrative traditions.",
+          "value": "Two traditions. In Somadeva's tale cycle a vetala is a spirit that possesses and animates a corpse, and a sorcerer can summon one into a corpse with spells. In the Konkan, Vetal is reported as a village deity and king of the spirits, regarded as a deity rather than an evil spirit.",
           "source_ids": [
-            "wiki-vetala"
+            "penzer-ocean-1924",
+            "tawney-kathasaritsagara-1880",
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "penzer-ocean-1924 vol VI pp. 167-168, vol VII p. 123; jackson-enthoven-konkan-1915 p. 54, no. 1; campbell-spirit-basis-1897 p. 277. Kept apart as variants."
         },
         "description": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "In the Sanskrit frame story it is a mocking, talkative spirit inside a corpse hanging in a cremation ground, which tells King Trivikramasena riddle-tales and flies back to its tree whenever he answers. In the Konkan, Campbell (1897) reports Vetal as lord of the earth spirits and a servant of Shiva, and Jackson and Enthoven (1915) record that he helps exorcists.",
+          "source_ids": [
+            "penzer-ocean-1924",
+            "campbell-spirit-basis-1897",
+            "jackson-enthoven-konkan-1915"
+          ],
+          "status": "documented",
+          "note": "penzer-ocean-1924 vol VI pp. 167-178, vol VII pp. 112-115, 122-125; campbell-spirit-basis-1897 p. 277; jackson-enthoven-konkan-1915 p. 54."
         },
         "habitat": {
-          "value": "Cremation grounds and cemeteries.",
+          "value": "In the tale, a cremation ground, where the possessed corpse hangs from a scorched shimshapa tree. Campbell (1897) reports that the Konkan Vetal lives on mountains, in thick scrub or on riverbanks, with a rough stone under a tree as his shrine.",
           "source_ids": [
-            "wiki-vetala"
+            "penzer-ocean-1924",
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "penzer-ocean-1924 vol VI p. 167; campbell-spirit-basis-1897 p. 277."
         },
         "location": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "The tale is set at the cremation ground of Pratishthana. The village deity is reported across the Konkan, especially Ratnagiri, and less in the Deccan.",
+          "source_ids": [
+            "penzer-ocean-1924",
+            "campbell-spirit-basis-1897",
+            "jackson-enthoven-konkan-1915"
+          ],
+          "status": "documented",
+          "note": "penzer-ocean-1924 vol VI pp. 165-167; campbell-spirit-basis-1897 p. 278; jackson-enthoven-konkan-1915 p. 54 (informant at Anjarle, Ratnagiri; check the scan)."
         },
         "nemesis": {
           "value": null,
@@ -12482,12 +12494,14 @@
           "note": null
         },
         "protections": {
-          "value": "Some accounts describe mantras or funerary rites as means of release or protection.",
+          "value": "In the tale, the vetala promises that wherever the stories are recited, yakshas, vetalas, witches and rakshasas will have no power. In the Konkan, Vetal is himself protective: he enters an exorcist to help drive out other spirits, and villagers make vows at his stone for the sick.",
           "source_ids": [
-            "wiki-vetala"
+            "penzer-ocean-1924",
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "penzer-ocean-1924 vol VII p. 124; jackson-enthoven-konkan-1915 p. 54; campbell-spirit-basis-1897 p. 277. Mantras in the tale summon a vetala (vol VII pp. 123, 126); they are not shown as protection."
         },
         "prey": {
           "value": null,
@@ -12496,12 +12510,13 @@
           "note": null
         },
         "appearance": {
-          "value": "A possessed corpse rather than a single fixed body design.",
+          "value": "In the tale it has no fixed body: it is inside a corpse and can change its shape. Campbell (1897) reports the Konkan Vetal as human in form with feet and hands turned backwards, tawny-green eyes and bristling hair, dressed in green and carrying a cane, a conch and a rosary.",
           "source_ids": [
-            "wiki-vetala"
+            "penzer-ocean-1924",
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "penzer-ocean-1924 vol VI p. 168, vol VII p. 112; campbell-spirit-basis-1897 p. 277. Burton's goat-like tail and skeletal body are his own embellishments (see variants)."
         },
         "apparent_age": {
           "value": null,
@@ -12516,35 +12531,73 @@
           "note": "Not established by the sources reviewed."
         },
         "earliest_attestation": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": "Not established by the sources reviewed."
+          "value": "The vetala frame story is in Somadeva's Kathasaritsagara, Book XII, a collection usually dated to the 11th century.",
+          "source_ids": [
+            "tawney-kathasaritsagara-1880",
+            "wiki-baital-pachisi"
+          ],
+          "status": "provisional",
+          "note": "The frame is documented in penzer-ocean-1924 vol VI p. 166 n. 1 (the 25 tales run from ch. 75 to ch. 99); the date comes only from wiki-baital-pachisi. Earlier uses of the word were not checked."
         },
         "cool_fact": {
-          "value": "A vetala frames the twenty-five stories associated with Vikramaditya.",
+          "value": "At the end of the tales the vetala itself asks that the collection be known as the Twenty-five Tales of a Vetala, and promises that reciting them keeps spirits away.",
           "source_ids": [
-            "wiki-vetala"
+            "penzer-ocean-1924"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "penzer-ocean-1924 vol VII p. 124."
         },
         "behavior": {
-          "value": "Uses a corpse as a vehicle; stories also emphasize knowledge and riddles.",
+          "value": "In the tale it tells a story each time the king carries it, ends with a riddle, and warns that a king who knows the answer and stays silent will have his head split; when he answers, it flies back to its tree. In the end it warns him of the mendicant's plot and grants a boon. Campbell (1897) reports that the Konkan Vetal makes a midnight procession by palanquin or horse, surrounded by spirits and torches.",
           "source_ids": [
-            "wiki-vetala"
+            "penzer-ocean-1924",
+            "tawney-kathasaritsagara-1880",
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "penzer-ocean-1924 vol VI pp. 168, 177-178, vol VII pp. 122-126; tawney-kathasaritsagara-1880 ch. 98 (the warning; read on a Wikisource copy without page numbers); campbell-spirit-basis-1897 p. 277."
         },
         "origin_story": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "The tales give no origin for the vetala. Campbell (1897) reports the Konkan belief that Shiva made Vetal chief of the spirits because none surpassed him in learning, wisdom or strength.",
+          "source_ids": [
+            "campbell-spirit-basis-1897"
+          ],
+          "status": "documented",
+          "note": "campbell-spirit-basis-1897 p. 277, as reported belief."
         }
       },
-      "variants": [],
+      "variants": [
+        {
+          "region": "Sanskrit story literature (Kashmir compilation, set at Pratishthana)",
+          "difference": "A corpse-possessing spirit hung from a tree in a cremation ground; summoned with spells and fed flesh; tells riddle-tales, grants boons and can carry a man through the air.",
+          "source_ids": [
+            "penzer-ocean-1924",
+            "tawney-kathasaritsagara-1880"
+          ]
+        },
+        {
+          "region": "Victorian adaptation (Burton)",
+          "difference": "A Baital hanging head-down from a tree, given a goat-like tail and skeletal body; a loose adaptation, not a translation.",
+          "source_ids": [
+            "burton-vikram-1870"
+          ]
+        },
+        {
+          "region": "Konkan (Ratnagiri, Thana, Savantvadi)",
+          "difference": "A village deity and king of the spirits, not an evil spirit; helps exorcists; worshipped at stones under trees. A living tradition.",
+          "source_ids": [
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
+          ]
+        },
+        {
+          "region": "Konkan, per Campbell (1897)",
+          "difference": "Human-shaped with backward hands and feet, dressed in green; makes a midnight procession with spirits and torches; made chief of the spirits by Shiva.",
+          "source_ids": [
+            "campbell-spirit-basis-1897"
+          ]
+        }
+      ],
       "relationships": [],
       "game_design_notes": [
         {
@@ -12554,9 +12607,12 @@
         }
       ],
       "research_questions": [
-        "Check the printed chapter and an independent regional or scholarly account.",
-        "Establish a dated primary attestation; do not treat a modern summary as the earliest record.",
-        "Verify any unknown appearance, habitat, targets or protections before adding them as claims."
+        "Checked penzer-ocean-1924 vols VI-VII (frame chapters), jackson-enthoven-konkan-1915 pp. 54-55 and campbell-spirit-basis-1897 pp. 277-278: no nemesis, prey, age or lifespan stated; left null. The flesh offerings in vol VII pp. 123, 126 are offerings, not prey.",
+        "The tale vetala and the Konkan village Vetal are kept as separate variants; no source read connects them.",
+        "Find the printed page of the Ajgaon (Savantvadi) shoe-offering passage in jackson-enthoven-konkan-1915; it is not on pp. 26, 28 or 54-56.",
+        "Read Penzer's appendix on the Vetalapanchavimshati (vol VI) and Sontheimer (1989) on the Deccan Vetal/Vetoba cult.",
+        "Re-cite Tawney 1880 ch. 98 from a paged scan; the copy read has no page numbers.",
+        "Check for an attestation of the word vetala earlier than the 11th-century story collections."
       ],
       "extensions": {
         "research_audit": {

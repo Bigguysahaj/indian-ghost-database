@@ -236,7 +236,7 @@
         {
           "ghost_id": "vetala",
           "confidence": "text_confirmed",
-          "locator": "p. 54, no. 1 \"Vetal\", king of spirits"
+          "locator": "p. 54, no. 1 Vetal, king of spirits, a deity not an evil spirit, aids exorcists; p. 55 (Mhasoba equal in might to Vetal)"
         },
         {
           "ghost_id": "brahmarakshasa",
@@ -2251,8 +2251,8 @@
       "covers": [
         {
           "ghost_id": "vetala",
-          "confidence": "likely",
-          "locator": null
+          "confidence": "text_confirmed",
+          "locator": "Book XII chs. 75-99 (Vetalapanchavimshati frame); ch. 98 read (the vetala's warning). Paged citations use penzer-ocean-1924"
         },
         {
           "ghost_id": "pishachas",
@@ -2301,8 +2301,8 @@
       "covers": [
         {
           "ghost_id": "vetala",
-          "confidence": "likely",
-          "locator": "whole book - free adaptation of the Vetalapancavimsati"
+          "confidence": "text_confirmed",
+          "locator": "Introduction (finding of the Baital); footnote 5 (Baital is the modern form of Vetala). A loose adaptation"
         }
       ],
       "access": "free_full_text",
@@ -2746,6 +2746,59 @@
       "verified_on": "2026-12-11",
       "text_searched": true,
       "limitations": "Chapter in Indian Folklore: Contemplation on Art, Aesthetics and Culture (Delhi: Upanayan, 2021), pp. 69-76, ISBN 978-81-949267-4-0. Read as an author upload; page numbers from scan headers. A short survey, not fieldwork.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "penzer-ocean-1924",
+      "type": "primary_text_translation",
+      "title": "The Ocean of Story, being C. H. Tawney's translation of Somadeva's Katha Sarit Sagara (10 vols)",
+      "author": "N. M. Penzer (ed.), C. H. Tawney (trans.)",
+      "year": 1924,
+      "url": "https://archive.org/details/oceanofstorybein06somauoft",
+      "urls": [
+        "https://archive.org/details/oceanofstorybein06somauoft",
+        "https://www.wisdomlib.org/hinduism/book/the-ocean-of-story-volume-6/d/doc118775.html"
+      ],
+      "regions": [
+        "Kashmir",
+        "Pan-Indian"
+      ],
+      "covers": [
+        {
+          "ghost_id": "vetala",
+          "confidence": "text_confirmed",
+          "locator": "Vol VI ch. LXXV pp. 164-178; vol VII chs. XCVII and XCIX pp. 112-115, 122-127"
+        }
+      ],
+      "access": "free_full_text",
+      "verified": false,
+      "limitations": "Page numbers read from the wisdomlib transcription's printed-page markers; the archive.org link was not opened from this session. Penzer's notes are early-20th-century scholarship.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "campbell-spirit-basis-1897",
+      "type": "journal_article",
+      "title": "Notes on the Spirit Basis of Belief and Custom (continued)",
+      "author": "James M. Campbell",
+      "year": 1897,
+      "url": "https://jainqq.org/pagetext/Indian_Antiquary_Vol_26/032518/283",
+      "regions": [
+        "Konkan",
+        "Bombay Presidency",
+        "Deccan"
+      ],
+      "covers": [
+        {
+          "ghost_id": "vetala",
+          "confidence": "text_confirmed",
+          "locator": "Indian Antiquary vol 26, pp. 277-278, \"Earth Spirits\""
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-11",
+      "text_searched": true,
+      "limitations": "Indian Antiquary vol 26 (Oct 1897). Colonial compilation from informants; read as reported belief. Read as OCR page text on jainqq.org.",
       "bibliography_status": "research_lead"
     }
   ]

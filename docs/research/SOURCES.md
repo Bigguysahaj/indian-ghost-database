@@ -5,7 +5,7 @@ Generated from `data/references.json` by `scripts/research_docs.py`. Edit the JS
 `verified` means the link resolved and the title and author matched on the date shown. It does **not** mean anyone has read the work for every ghost it lists.
 Coverage confidence: **found in text** = the name or passage was found in a scan of the work (locator given); **cited by another source** = another reference cites this work for the ghost; **likely, unchecked** = region or subject match only.
 
-81 references.
+83 references.
 
 ## Book
 
@@ -35,7 +35,7 @@ A. M. T. Jackson; R. E. Enthoven (compiler), 1915. [Link](https://archive.org/de
 
 Regions: Konkan, Maharashtra, Kolhapur · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `munjya` (found in text: pp. 54-55, list of the principal malignant spirits of the Konkan, no. 5 "Munja"), `zoting` (found in text: p. 55, no. 9 "Zoting"), `chetkin` (found in text: p. 55, no. 8 "Chetak" (also "Chetaks and Chetakins") - check that Chetak = Chetkin), `samandha` (found in text: p. 55, no. 3 "Sambandha" - spirit of one who dies without an heir), `vetala` (found in text: p. 54, no. 1 "Vetal", king of spirits), `brahmarakshasa` (found in text: p. 54, Brahma Rakshasa in the Pipal tree (Kolhapur)), `sakini` (found in text: p. 56, "Shakini is the ghost of an unmarried girl"), `viran` (likely, unchecked: p. 55, no. 10 "Vir", ghost of an unmarried Kshatriya - identity unconfirmed), `dakan-sakan` (likely, unchecked: p. 56, Hadal "also known as Dakan in the Kolhapur district")
+Covers: `munjya` (found in text: pp. 54-55, list of the principal malignant spirits of the Konkan, no. 5 "Munja"), `zoting` (found in text: p. 55, no. 9 "Zoting"), `chetkin` (found in text: p. 55, no. 8 "Chetak" (also "Chetaks and Chetakins") - check that Chetak = Chetkin), `samandha` (found in text: p. 55, no. 3 "Sambandha" - spirit of one who dies without an heir), `vetala` (found in text: p. 54, no. 1 Vetal, king of spirits, a deity not an evil spirit, aids exorcists; p. 55 (Mhasoba equal in might to Vetal)), `brahmarakshasa` (found in text: p. 54, Brahma Rakshasa in the Pipal tree (Kolhapur)), `sakini` (found in text: p. 56, "Shakini is the ghost of an unmarried girl"), `viran` (likely, unchecked: p. 55, no. 10 "Vir", ghost of an unmarried Kshatriya - identity unconfirmed), `dakan-sakan` (likely, unchecked: p. 56, Hadal "also known as Dakan in the Kolhapur district")
 
 Notes: Compiled from Bombay Gazetteer folklore materials sent in by local schoolmasters. Each spirit entry names an informant.
 
@@ -523,7 +523,7 @@ Richard F. Burton, 1870. [Link](https://archive.org/details/vikramvampireort00bu
 
 Regions: Pan-Indian · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `vetala` (likely, unchecked: whole book - free adaptation of the Vetalapancavimsati)
+Covers: `vetala` (found in text: Introduction (finding of the Baital); footnote 5 (Baital is the modern form of Vetala). A loose adaptation)
 
 Limitations: Loose Victorian adaptation; use Tawney for the text.
 
@@ -685,6 +685,16 @@ Covers: `chudail` (found in text: p. 65 (Marathi jakhin and hadal glossed as Hin
 
 Limitations: Asian Folklore Studies 24(1). Year inferred from the volume number and first page not yet checked. Field notes from Bombay; one region.
 
+### `campbell-spirit-basis-1897`: Notes on the Spirit Basis of Belief and Custom (continued)
+
+James M. Campbell, 1897. [Link](https://jainqq.org/pagetext/Indian_Antiquary_Vol_26/032518/283)
+
+Regions: Konkan, Bombay Presidency, Deccan · Access: free_full_text · Verified: yes, 2026-12-11
+
+Covers: `vetala` (found in text: Indian Antiquary vol 26, pp. 277-278, "Earth Spirits")
+
+Limitations: Indian Antiquary vol 26 (Oct 1897). Colonial compilation from informants; read as reported belief. Read as OCR page text on jainqq.org.
+
 ## Article
 
 ### `kothari-epics-rajasthan`: Epics of Rajasthan
@@ -769,11 +779,21 @@ Somadeva; C. H. Tawney (trans.), 1880. [Link](https://archive.org/details/kathsa
 
 Regions: Pan-Indian (Kashmiri Sanskrit) · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `vetala` (likely, unchecked), `pishachas` (likely, unchecked), `rakshasa` (likely, unchecked), `yaksha` (likely, unchecked), `gandharva` (likely, unchecked), `dakini` (likely, unchecked)
+Covers: `vetala` (found in text: Book XII chs. 75-99 (Vetalapanchavimshati frame); ch. 98 read (the vetala's warning). Paged citations use penzer-ocean-1924), `pishachas` (likely, unchecked), `rakshasa` (likely, unchecked), `yaksha` (likely, unchecked), `gandharva` (likely, unchecked), `dakini` (likely, unchecked)
 
 Notes: Second URL: Penzer's annotated The Ocean of Story (1924), with extensive motif notes.
 
 Limitations: Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.
+
+### `penzer-ocean-1924`: The Ocean of Story, being C. H. Tawney's translation of Somadeva's Katha Sarit Sagara (10 vols)
+
+N. M. Penzer (ed.), C. H. Tawney (trans.), 1924. [Link](https://archive.org/details/oceanofstorybein06somauoft) · [alt](https://www.wisdomlib.org/hinduism/book/the-ocean-of-story-volume-6/d/doc118775.html)
+
+Regions: Kashmir, Pan-Indian · Access: free_full_text · Verified: no
+
+Covers: `vetala` (found in text: Vol VI ch. LXXV pp. 164-178; vol VII chs. XCVII and XCIX pp. 112-115, 122-127)
+
+Limitations: Page numbers read from the wisdomlib transcription's printed-page markers; the archive.org link was not opened from this session. Penzer's notes are early-20th-century scholarship.
 
 ## Encyclopedia
 
