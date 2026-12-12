@@ -382,6 +382,30 @@
       "kind": "encyclopedia",
       "accessed": "2026-12-11",
       "limitations": "Scholarly encyclopedia entry read on encyclopedia.com without page numbers; publication year not shown on the page."
+    },
+    {
+      "id": "vsfp-ghostly-wife",
+      "title": "A Ghostly Wife (Lal Behari Day), Victorian Short Fiction Project transcription",
+      "url": "https://vsfp.byu.edu/index.php/title/a-ghostly-wife",
+      "kind": "primary literary folktale / public-domain transcription",
+      "accessed": "2026-12-11",
+      "limitations": "Access route for day-1883; marks Day's own footnotes. Cites the 1883 edition's pages (197-200), which were not checked against a scan."
+    },
+    {
+      "id": "usc-shakchunni",
+      "title": "Shakchunni (USC Digital Folklore Archive)",
+      "url": "https://folklore.usc.edu/?p=79844",
+      "kind": "student-collected oral-history record",
+      "accessed": "2026-12-11",
+      "limitations": "One young diaspora informant; collection year not given. The collector's own summary of the wider legend is not used."
+    },
+    {
+      "id": "ebangla-dict-shankhachurni",
+      "title": "শঙ্খচূর্ণী (Bengali dictionary entry, ebanglalibrary.com)",
+      "url": "https://www.ebanglalibrary.com/153623/",
+      "kind": "dictionary and textual-reference aggregator",
+      "accessed": "2026-12-11",
+      "limitations": "Online dictionary that does not name its source work. Used only for the Bengali spellings and one origin variant; confirm in a print dictionary."
     }
   ]
 }

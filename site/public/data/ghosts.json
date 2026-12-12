@@ -11222,9 +11222,27 @@
       "name": "Shankhchunni",
       "aliases": [
         "Shakchunni",
-        "Shankhachunni"
+        "Shankhachunni",
+        "Sankchinni"
       ],
-      "native_names": [],
+      "native_names": [
+        {
+          "text": "শাঁকচুন্নি",
+          "language": "Bengali",
+          "script": "Bengali",
+          "source_ids": [
+            "ebangla-dict-shankhachurni"
+          ]
+        },
+        {
+          "text": "শঙ্খচূর্ণী",
+          "language": "Bengali",
+          "script": "Bengali",
+          "source_ids": [
+            "ebangla-dict-shankhachurni"
+          ]
+        }
+      ],
       "seed_reference": {
         "source_id": "banerjee-2021",
         "entry_number": 71,
@@ -11234,34 +11252,39 @@
       "research_status": "initial_notes",
       "claims": {
         "classification": {
-          "value": "Female ghost of a married woman.",
+          "value": "A female ghost of Bengali folk tradition. Day (1883) names the Sankchinni as one kind of ghost, and Sarkar and Debsarma (2021) treat the Shnakchunni as one of the main female ghosts of Bengali folktales.",
           "source_ids": [
-            "wiki-shakchunni"
+            "day-1883",
+            "sarkar-debsarma-2021"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "day-1883 \"A Ghostly Wife\", 1912 ed. pp. 188-191, text and Day's footnote; sarkar-debsarma-2021 p. 71."
         },
         "description": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Day's footnote describes Sankchinnis as fair-skinned female ghosts who stand at the foot of trees in the dead of night, looking like sheets of white cloth.",
+          "source_ids": [
+            "day-1883"
+          ],
+          "status": "documented",
+          "note": "day-1883 \"A Ghostly Wife\", Day's own footnote, 1912 ed. pp. 188-191."
         },
         "habitat": {
-          "value": "Trees, including sheora and mango in the cited account.",
+          "value": "In Day's tale she lives in a tree on the bank of a village pond and hides her victim in a hole in its trunk. Sarkar and Debsarma (2021) place her near water.",
           "source_ids": [
-            "wiki-shakchunni"
+            "day-1883",
+            "sarkar-debsarma-2021"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "day-1883 \"A Ghostly Wife\", 1912 ed. pp. 188-191; sarkar-debsarma-2021 p. 71. Day names no tree species; the sheora and mango trees on Wikipedia are kept only as a variant."
         },
         "location": {
-          "value": "West Bengal and Bangladesh.",
+          "value": "Bengal.",
           "source_ids": [
-            "wiki-shakchunni"
+            "day-1883",
+            "sarkar-debsarma-2021"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "day-1883 (a collection of Bengal tales); sarkar-debsarma-2021 p. 71. Bangladesh specifically is named only by Wikipedia."
         },
         "nemesis": {
           "value": null,
@@ -11270,32 +11293,38 @@
           "note": null
         },
         "protections": {
-          "value": "An ojha expels the spirit in some stories.",
+          "value": "In Day's tale an ojha, an exorcist, holds burning turmeric under her nose, a smell the tale says no ghost can bear, then beats her with his slippers until she promises to leave the family alone.",
           "source_ids": [
-            "wiki-shakchunni"
+            "day-1883"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "day-1883 \"A Ghostly Wife\", closing section and footnote on the ojha. A tale motif."
         },
         "prey": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "In Day's tale she seizes a young Brahman wife who brushed against her at night by the pond. Sarkar and Debsarma (2021) say she preys on prosperous married women.",
+          "source_ids": [
+            "day-1883",
+            "sarkar-debsarma-2021"
+          ],
+          "status": "documented",
+          "note": "day-1883 \"A Ghostly Wife\", 1912 ed. pp. 188-191; sarkar-debsarma-2021 p. 71."
         },
         "appearance": {
-          "value": "Often thin, wearing a red-and-white sari, conch bangles and vermilion; greenish skin appears in some depictions.",
+          "value": "White: Day likens her to a sheet of white cloth, and Sarkar and Debsarma (2021) dress her in a white sari. In Day's tale she can take the exact form of the woman she seized and wear her clothes.",
           "source_ids": [
-            "wiki-shakchunni"
+            "day-1883",
+            "sarkar-debsarma-2021"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "day-1883 footnote and tale; sarkar-debsarma-2021 p. 71. The red-and-white sari, conch bangles and greenish skin come from Wikipedia and one modern informant, and are kept as variants."
         },
         "apparent_age": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Young, in Sarkar and Debsarma's account.",
+          "source_ids": [
+            "sarkar-debsarma-2021"
+          ],
+          "status": "provisional",
+          "note": "sarkar-debsarma-2021 p. 71. One source."
         },
         "lifespan": {
           "value": null,
@@ -11304,35 +11333,77 @@
           "note": "Not established by the sources reviewed."
         },
         "earliest_attestation": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": "Not established by the sources reviewed."
+          "value": "The earliest printed account found so far is Lal Behari Day's Folk-Tales of Bengal (1883), \"A Ghostly Wife\".",
+          "source_ids": [
+            "day-1883"
+          ],
+          "status": "provisional",
+          "note": "Only the earliest found. The archive.org copy read is the 1912 edition; the 1883 edition's pages (197-200 per a transcription) were not checked."
         },
         "cool_fact": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "In Day's tale the impostor is caught because she lights the kitchen fire by pushing her own blazing foot into the oven, and fetches things by stretching an impossibly long arm from the doorway.",
+          "source_ids": [
+            "day-1883"
+          ],
+          "status": "documented",
+          "note": "day-1883 \"A Ghostly Wife\", 1912 ed. pp. 188-191."
         },
         "behavior": {
-          "value": "Some tales describe possession of married women to reclaim domestic life.",
+          "value": "In Day's tale, angered at being touched at night, she grabs the woman by the throat, stuffs her into the hollow of her tree, takes her form and lives in the household as the wife, doing housework unnaturally fast. Sarkar and Debsarma (2021) say she preys on married women to satisfy unfulfilled desires for married life.",
           "source_ids": [
-            "wiki-shakchunni"
+            "day-1883",
+            "sarkar-debsarma-2021"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "documented",
+          "note": "day-1883 \"A Ghostly Wife\", 1912 ed. pp. 188-191; sarkar-debsarma-2021 p. 71. Day's tale is impersonation, not possession."
         },
         "origin_story": {
-          "value": "A married woman dies with domestic attachments or desires unfulfilled.",
+          "value": "Sources disagree. Sarkar and Debsarma (2021) call her the ghost of a young widow. An online Bengali dictionary defines her as the ghost of a married woman whose husband is alive. Day gives no origin.",
           "source_ids": [
-            "wiki-shakchunni"
+            "sarkar-debsarma-2021",
+            "ebangla-dict-shankhachurni"
           ],
-          "status": "provisional",
-          "note": "Reported tradition; source scope and limitations apply."
+          "status": "disputed",
+          "note": "sarkar-debsarma-2021 pp. 71-72 (read through the marginalisation of Hindu widows); ebangla-dict-shankhachurni, an unattributed dictionary. Kept apart as variants."
         }
       },
-      "variants": [],
+      "variants": [
+        {
+          "region": "Bengal (Day's tellers, 19th century)",
+          "difference": "A tree ghost by the village pond who hides the wife in her tree and takes her place; no origin given.",
+          "source_ids": [
+            "day-1883"
+          ]
+        },
+        {
+          "region": "Bengal (Sarkar and Debsarma's reading)",
+          "difference": "The ghost of a young widow, near water, in a white sari, preying on prosperous married women.",
+          "source_ids": [
+            "sarkar-debsarma-2021"
+          ]
+        },
+        {
+          "region": "Bengali dictionary (online)",
+          "difference": "The ghost of a married woman whose husband is alive.",
+          "source_ids": [
+            "ebangla-dict-shankhachurni"
+          ]
+        },
+        {
+          "region": "Bangladesh and West Bengal (Wikipedia)",
+          "difference": "Lives in sheora or mango trees; wears a red-and-white sari and conch bangles; in West Bengal an abused wife returning for revenge.",
+          "source_ids": [
+            "wiki-shakchunni"
+          ]
+        },
+        {
+          "region": "Bengali family telling (diaspora informant)",
+          "difference": "A bogey for children that roams highways and graveyards hunting misbehaving men and boys, heard by the clink of shell bangles.",
+          "source_ids": [
+            "usc-shakchunni"
+          ]
+        }
+      ],
       "relationships": [],
       "game_design_notes": [
         {
@@ -11342,9 +11413,11 @@
         }
       ],
       "research_questions": [
-        "Check the printed chapter and an independent regional or scholarly account.",
-        "Establish a dated primary attestation; do not treat a modern summary as the earliest record.",
-        "Verify any unknown appearance, habitat, targets or protections before adding them as claims."
+        "Checked day-1883 \"A Ghostly Wife\", sarkar-debsarma-2021 pp. 69-76 and sen-folk-literature-1920 up to p. 51: no nemesis or lifespan stated; left null. The ojha is recorded under protections, not as a nemesis.",
+        "Check the 1883 first edition's pages for \"A Ghostly Wife\" (197-200 per the VSFP transcription).",
+        "Married woman or widow: check a print Bengali dictionary (Das 1937 on DSAL; Haricharan Bandyopadhyay) before settling the origin or the native names.",
+        "Read sen-folk-literature-1920 chs. II-V and Rayhan, \"Haunters or Haunted?\" (Academia), which Wikipedia cites.",
+        "Rajshekhar Basu's 1920s story Bhushandir Mathe has a Shakchunni character; a literary lead, unread."
       ],
       "extensions": {
         "research_audit": {

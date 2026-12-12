@@ -311,7 +311,7 @@ Lal Behari Day, 1883. [Link](https://archive.org/details/folktalesofbenga00dayl)
 
 Regions: Bengal · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `brahmadaitya` (found in text: Story XV "The Story of a Brahmadaitya", 1912 Macmillan ed. p. 192 ff. (archive folktalesofbenga00dayl leaves 294-305); 1883 ed. pp. 201-208 per VSFP, unchecked. The word occurs only in this story and the contents), `skondhokata` (likely, unchecked), `shankhchunni` (likely, unchecked), `mechho-bhoot` (likely, unchecked), `besho-bhoot` (likely, unchecked)
+Covers: `brahmadaitya` (found in text: Story XV "The Story of a Brahmadaitya", 1912 Macmillan ed. p. 192 ff. (archive folktalesofbenga00dayl leaves 294-305); 1883 ed. pp. 201-208 per VSFP, unchecked. The word occurs only in this story and the contents), `skondhokata` (likely, unchecked), `shankhchunni` (found in text: "A Ghostly Wife", 1912 Macmillan ed. pp. 188-191 (the archive.org copy), with Day's footnote on Sankchinnis; 1883 ed. pp. 197-200 per VSFP, unchecked), `mechho-bhoot` (likely, unchecked), `besho-bhoot` (likely, unchecked)
 
 Limitations: Literary retellings by a Christian convert-pastor; tales, not ethnography. The archive.org copy linked here is the 1912 Macmillan edition (Warwick Goble illustrations), whose page numbers differ from the 1883 first edition; locators give the 1912 pages unless they say otherwise.
 
@@ -321,7 +321,7 @@ Dinesh Chandra Sen, 1920. [Link](https://archive.org/details/folkliteratureof00s
 
 Regions: Bengal · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `shankhchunni` (likely, unchecked), `mamdo` (likely, unchecked), `nishidaak` (likely, unchecked: Checked front matter to p. 51 (2026-12-11): no Nishi; chapters II-V unread), `besho-bhoot` (likely, unchecked), `mechho-bhoot` (likely, unchecked), `jhapri` (likely, unchecked), `galasi` (likely, unchecked), `barul` (likely, unchecked), `potachunni` (likely, unchecked), `sheekol-buri` (likely, unchecked), `ekthengo` (likely, unchecked), `ateswar` (likely, unchecked), `chanda` (likely, unchecked), `munish` (likely, unchecked), `kalpurush` (likely, unchecked)
+Covers: `shankhchunni` (likely, unchecked: pp. i-51 checked with no mention; chs. II-V unread), `mamdo` (likely, unchecked), `nishidaak` (likely, unchecked: Checked front matter to p. 51 (2026-12-11): no Nishi; chapters II-V unread), `besho-bhoot` (likely, unchecked), `mechho-bhoot` (likely, unchecked), `jhapri` (likely, unchecked), `galasi` (likely, unchecked), `barul` (likely, unchecked), `potachunni` (likely, unchecked), `sheekol-buri` (likely, unchecked), `ekthengo` (likely, unchecked), `ateswar` (likely, unchecked), `chanda` (likely, unchecked), `munish` (likely, unchecked), `kalpurush` (likely, unchecked)
 
 Limitations: Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.
 
@@ -713,7 +713,7 @@ Sreemoyee Sarkar and Anirban Debsarma, 2021. [Link](https://www.academia.edu/494
 
 Regions: Bengal · Access: free_full_text · Verified: yes, 2026-12-11
 
-Covers: `nishidaak` (found in text: pp. 71 (Nishis lure in a loved one's voice), 73 (Nishir Daak read as sleepwalking))
+Covers: `nishidaak` (found in text: pp. 71 (Nishis lure in a loved one's voice), 73 (Nishir Daak read as sleepwalking)), `shankhchunni` (found in text: pp. 71-72 (Shnakchunni: young widow, near water, white sari, preys on married women))
 
 Limitations: Chapter in Indian Folklore: Contemplation on Art, Aesthetics and Culture (Delhi: Upanayan, 2021), pp. 69-76, ISBN 978-81-949267-4-0. Read as an author upload; page numbers from scan headers. A short survey, not fieldwork.
 
