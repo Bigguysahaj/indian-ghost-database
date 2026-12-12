@@ -5,7 +5,7 @@ Generated from `data/references.json` by `scripts/research_docs.py`. Edit the JS
 `verified` means the link resolved and the title and author matched on the date shown. It does **not** mean anyone has read the work for every ghost it lists.
 Coverage confidence: **found in text** = the name or passage was found in a scan of the work (locator given); **cited by another source** = another reference cites this work for the ghost; **likely, unchecked** = region or subject match only.
 
-80 references.
+81 references.
 
 ## Book
 
@@ -321,7 +321,7 @@ Dinesh Chandra Sen, 1920. [Link](https://archive.org/details/folkliteratureof00s
 
 Regions: Bengal · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `shankhchunni` (likely, unchecked), `mamdo` (likely, unchecked), `nishidaak` (likely, unchecked), `besho-bhoot` (likely, unchecked), `mechho-bhoot` (likely, unchecked), `jhapri` (likely, unchecked), `galasi` (likely, unchecked), `barul` (likely, unchecked), `kanipishachi` (likely, unchecked), `potachunni` (likely, unchecked), `sheekol-buri` (likely, unchecked), `ekthengo` (likely, unchecked), `ateswar` (likely, unchecked), `chanda` (likely, unchecked), `munish` (likely, unchecked), `kalpurush` (likely, unchecked)
+Covers: `shankhchunni` (likely, unchecked), `mamdo` (likely, unchecked), `nishidaak` (likely, unchecked: Checked front matter to p. 51 (2026-12-11): no Nishi; chapters II-V unread), `besho-bhoot` (likely, unchecked), `mechho-bhoot` (likely, unchecked), `jhapri` (likely, unchecked), `galasi` (likely, unchecked), `barul` (likely, unchecked), `kanipishachi` (likely, unchecked), `potachunni` (likely, unchecked), `sheekol-buri` (likely, unchecked), `ekthengo` (likely, unchecked), `ateswar` (likely, unchecked), `chanda` (likely, unchecked), `munish` (likely, unchecked), `kalpurush` (likely, unchecked)
 
 Limitations: Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.
 
@@ -696,6 +696,16 @@ Regions: Rajasthan · Access: free_full_text · Verified: yes, 2026-12-02
 Covers: `viran` (likely, unchecked), `shayeed` (likely, unchecked)
 
 Limitations: The PDF resolves but was not read; search results say it covers Bhomiya and Jujhar hero-spirits.
+
+### `sarkar-debsarma-2021`: Ghosts in Bengali Folktales: Looking for Subaltern Cultural Identities
+
+Sreemoyee Sarkar and Anirban Debsarma, 2021. [Link](https://www.academia.edu/49421409/Ghosts_in_Bengali_Folktales_Looking_for_Subaltern_Cultural_Identities)
+
+Regions: Bengal · Access: free_full_text · Verified: yes, 2026-12-11
+
+Covers: `nishidaak` (found in text: pp. 71 (Nishis lure in a loved one's voice), 73 (Nishir Daak read as sleepwalking))
+
+Limitations: Chapter in Indian Folklore: Contemplation on Art, Aesthetics and Culture (Delhi: Upanayan, 2021), pp. 69-76, ISBN 978-81-949267-4-0. Read as an author upload; page numbers from scan headers. A short survey, not fieldwork.
 
 ## Primary text
 

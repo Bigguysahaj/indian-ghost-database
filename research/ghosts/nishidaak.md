@@ -2,22 +2,23 @@
 
 ## Sources
 
-- `enroute-nishi`: article on Nishir Daak stories. It mixes anecdote, literary stories and paranormal assertions; it records reported beliefs, not demonstrated events.
+- `sarkar-debsarma-2021`: Sreemoyee Sarkar and Anirban Debsarma, "Ghosts in Bengali Folktales: Looking for Subaltern Cultural Identities" (2021), pp. 71 and 73. A short scholarly survey; read as an author upload, with page numbers from the scan headers.
+- `enroute-nishi`: article on Nishir Daak stories. It mixes anecdote, literary stories and paranormal assertions; it records reported beliefs, not demonstrated events. Wikipedia's Nishi entry cites only this article, so the two are not independent.
 - `banerjee-2021`: entry 56, chapter starts on page 168. Locator only, taken from contents photographs; the chapter was not consulted and supports no lore here.
 
 ## Region
 
-Bengal, Bihar and Jharkhand in the cited account.
+Bengal (Sarkar and Debsarma); the popular account adds Bihar and Jharkhand.
 
 ## Behaviours
 
 Reported tradition, scoped to the cited account:
 
-- A nocturnal luring spirit; its name refers to a call at night.
-- Calls in a familiar voice and leads a listener away; some stories end in disappearance or death.
-- Appears indistinct, or resembling the person whose voice it imitates.
-- Haunts isolated routes and secluded places at night.
-- One variant links it to incomplete funerary rites.
+- Sarkar and Debsarma (2021) describe Nishis as night spirits that call people in the voice of someone they love and lure them away (p. 71).
+- They suggest that many "night calls" are sleepwalking that people read as the spirit's summons (p. 73).
+- The popular account says it calls only twice, so people wait for a third call before answering, and that some stories end in disappearance or death. No older or independent source for this rule has been found yet.
+- Appears indistinct, or like the person whose voice it imitates (popular account only).
+- One popular account links Nishis to funeral rites left incomplete.
 - Shares the familiar-voice motif with Nali Ba. The similarity does not make them the same spirit.
 
 ## Abilities

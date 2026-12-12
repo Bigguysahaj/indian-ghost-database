@@ -1347,7 +1347,7 @@
         {
           "ghost_id": "nishidaak",
           "confidence": "likely",
-          "locator": null
+          "locator": "Checked front matter to p. 51 (2026-12-11): no Nishi; chapters II-V unread"
         },
         {
           "ghost_id": "besho-bhoot",
@@ -2727,6 +2727,30 @@
       "verified_on": "2026-12-11",
       "text_searched": true,
       "limitations": "Asian Folklore Studies 24(1). Year inferred from the volume number and first page not yet checked. Field notes from Bombay; one region.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "sarkar-debsarma-2021",
+      "type": "article",
+      "title": "Ghosts in Bengali Folktales: Looking for Subaltern Cultural Identities",
+      "author": "Sreemoyee Sarkar and Anirban Debsarma",
+      "year": 2021,
+      "url": "https://www.academia.edu/49421409/Ghosts_in_Bengali_Folktales_Looking_for_Subaltern_Cultural_Identities",
+      "regions": [
+        "Bengal"
+      ],
+      "covers": [
+        {
+          "ghost_id": "nishidaak",
+          "confidence": "text_confirmed",
+          "locator": "pp. 71 (Nishis lure in a loved one's voice), 73 (Nishir Daak read as sleepwalking)"
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-11",
+      "text_searched": true,
+      "limitations": "Chapter in Indian Folklore: Contemplation on Art, Aesthetics and Culture (Delhi: Upanayan, 2021), pp. 69-76, ISBN 978-81-949267-4-0. Read as an author upload; page numbers from scan headers. A short survey, not fieldwork.",
       "bibliography_status": "research_lead"
     }
   ]

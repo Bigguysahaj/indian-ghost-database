@@ -8547,12 +8547,13 @@
       "research_status": "initial_notes",
       "claims": {
         "classification": {
-          "value": "Nocturnal luring spirit.",
+          "value": "A night spirit (Nishi) of Bengali folk belief that lures people away at night.",
           "source_ids": [
+            "sarkar-debsarma-2021",
             "enroute-nishi"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "sarkar-debsarma-2021 p. 71 (page from the scan's running header; check against print)."
         },
         "description": {
           "value": null,
@@ -8569,12 +8570,13 @@
           "note": "Reported folklore or religious tradition; not an empirical assertion."
         },
         "location": {
-          "value": "Bengal, Bihar and Jharkhand in the cited account.",
+          "value": "Bengal; one popular account adds Bihar and Jharkhand.",
           "source_ids": [
+            "sarkar-debsarma-2021",
             "enroute-nishi"
           ],
           "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "note": "Bengal from sarkar-debsarma-2021 p. 71; Bihar and Jharkhand only from enroute-nishi."
         },
         "nemesis": {
           "value": null,
@@ -8623,20 +8625,21 @@
           "note": "Not established by the consulted evidence."
         },
         "cool_fact": {
-          "value": "Its name refers to a call at night.",
+          "value": "Sarkar and Debsarma (2021) suggest that many cases of Nishir Daak, the night call, are sleepwalking that people read as the spirit's summons.",
           "source_ids": [
-            "enroute-nishi"
+            "sarkar-debsarma-2021"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "sarkar-debsarma-2021 p. 73. The authors' interpretation, not the belief itself."
         },
         "behavior": {
-          "value": "Calls in a familiar voice and leads a listener away; some stories end in disappearance or death.",
+          "value": "Sarkar and Debsarma (2021) describe it calling a person at night in the voice of someone they love and luring them away; a popular account adds that some stories end in disappearance or death.",
           "source_ids": [
+            "sarkar-debsarma-2021",
             "enroute-nishi"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "sarkar-debsarma-2021 p. 71 for the familiar-voice lure; the disappearance or death outcome rests only on enroute-nishi."
         },
         "origin_story": {
           "value": "One reported variant links it to incomplete funerary rites.",
@@ -8647,7 +8650,22 @@
           "note": "Reported folklore or religious tradition; not an empirical assertion."
         }
       },
-      "variants": [],
+      "variants": [
+        {
+          "region": "Bengal (scholarly reading)",
+          "difference": "A night spirit that lures with a loved one's voice; the authors read many cases as sleepwalking.",
+          "source_ids": [
+            "sarkar-debsarma-2021"
+          ]
+        },
+        {
+          "region": "Bengal, Bihar and Jharkhand (popular account)",
+          "difference": "Calls only twice; takes one victim a night on dark-moon nights; linked to the spirits of people whose funeral rites were left incomplete.",
+          "source_ids": [
+            "enroute-nishi"
+          ]
+        }
+      ],
       "relationships": [
         {
           "target_id": "nali-ba",
@@ -8661,8 +8679,12 @@
       ],
       "game_design_notes": [],
       "research_questions": [
-        "Compare these notes against the printed book chapter and an independent regional or scholarly source.",
-        "Establish a dated primary attestation; a modern retelling does not establish the earliest occurrence."
+        "Checked sarkar-debsarma-2021 pp. 69-76, day-1883 (contents and \"The Ghost who was Afraid of being Bagged\"), sen-folk-literature-1920 to p. 51 and bompas-santal-1909 chs. CLII-CLVII: no nemesis, age, lifespan or dated attestation found; left null.",
+        "The \"calls only twice, answer the third\" rule rests only on enroute-nishi (Wikipedia copies it); find an independent source.",
+        "Find a pre-2000 print attestation: search Crooke vol I ch. V and Grierson's Bihar Peasant Life in full text, and N. N. Bhattacharyya, Indian Demonology (2000).",
+        "Sarkar and Debsarma page numbers come from scan headers; confirm against the printed volume.",
+        "Bengali script form (নিশি / নিশির ডাক) needs a printed source before it goes into native_names.",
+        "Compare these notes against the Banerjee 2021 chapter (p. 168) when the print book is available."
       ],
       "extensions": {
         "research_audit": {
