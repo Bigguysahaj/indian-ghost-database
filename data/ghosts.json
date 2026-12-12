@@ -1261,32 +1261,39 @@
       "research_status": "initial_notes",
       "claims": {
         "classification": {
-          "value": "Brahmin ghost in the collected tale.",
+          "value": "The ghost of a Brahman who died unmarried, in Day's Bengali tale; Crooke (1896) reports that in Bengal the Brahman ghost, the Brahma-daitya, counts as a separate kind of bhut.",
           "source_ids": [
-            "dey-brahmadaitya"
+            "day-1883",
+            "crooke-prfl-1896"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "day-1883 story XV, footnote on the opening page (p. 192 of the 1912 Macmillan edition held at archive.org); crooke-prfl-1896 vol I p. 242. The caste ranking is part of the reported belief, not endorsed here."
         },
         "description": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
-        },
-        "habitat": {
-          "value": "A vakula tree in this story.",
+          "value": "In Day's story a Brahmadaitya living in a vakula tree befriends a poor Brahman, commands the ghosts of a haunted banyan nearby and is finally released from ghosthood; Crooke (1896) adds only a one-line Bengal definition.",
           "source_ids": [
-            "dey-brahmadaitya"
+            "day-1883",
+            "crooke-prfl-1896"
           ],
           "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "note": "day-1883 story XV (1912 ed. p. 192 ff.); crooke-prfl-1896 vol I p. 242. One literary tale and one line of ethnography, so not generalised."
+        },
+        "habitat": {
+          "value": "A vakula tree in Day's tale; the ordinary ghosts it commands live in a banyan nearby.",
+          "source_ids": [
+            "day-1883"
+          ],
+          "status": "documented",
+          "note": "day-1883 story XV, 1912 ed. scan leaf 296 (about pp. 193-194; exact printed page to fix)."
         },
         "location": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Bengal.",
+          "source_ids": [
+            "day-1883",
+            "crooke-prfl-1896"
+          ],
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I p. 242 says \"in Bengal\"; Day's tales are Bengali."
         },
         "nemesis": {
           "value": null,
@@ -1319,10 +1326,12 @@
           "note": null
         },
         "lifespan": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": "Not established; source publication date is not an earliest attestation."
+          "value": "Day's tale treats its time as a ghost as a fixed term that ends; no length is given.",
+          "source_ids": [
+            "day-1883"
+          ],
+          "status": "provisional",
+          "note": "day-1883 story XV, 1912 ed. scan leaf 304."
         },
         "earliest_attestation": {
           "value": null,
@@ -1331,28 +1340,28 @@
           "note": "Not established; source publication date is not an earliest attestation."
         },
         "cool_fact": {
-          "value": "Helping the man ends the spirit’s ghostly term.",
+          "value": "At the end of Day's tale the Brahmadaitya, after providing a feast for a thousand Brahmans, is freed from ghosthood and carried to heaven in a celestial chariot.",
           "source_ids": [
-            "dey-brahmadaitya"
+            "day-1883"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "day-1883 story XV, 1912 ed. scan leaves 304-305."
         },
         "behavior": {
-          "value": "Protects a poor man and commands other ghosts to help him.",
+          "value": "In Day's tale it protects a poor Brahman: the common ghosts fear and revere it, let him cut a branch at its order, and on its command reap, thresh and store his rice overnight.",
           "source_ids": [
-            "dey-brahmadaitya"
+            "day-1883"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "day-1883 story XV, 1912 ed. scan leaves 296 and 301-303. The neck-wringing ghosts of the banyan are not the Brahmadaitya."
         },
         "origin_story": {
-          "value": "The footnote identifies an unmarried deceased Brahmin.",
+          "value": "Day's footnote: the ghost of a Brahman who dies unmarried.",
           "source_ids": [
-            "dey-brahmadaitya"
+            "day-1883"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "day-1883 1912 ed. p. 192, footnote."
         }
       },
       "variants": [],
@@ -1365,9 +1374,14 @@
         }
       ],
       "research_questions": [
-        "Compare the printed chapter with an independent regional or scholarly source.",
-        "Establish missing attributes from evidence; do not infer them from the concept image.",
-        "Check original-language spelling and distinguish regional variants before merging names."
+        "Checked day-1883 story XV in full and crooke-prfl-1896 vol I pp. 73, 191-193, 238, 242, 253 and 255: no nemesis, protections, prey, appearance, age or dated attestation for the Brahmadaitya itself; left null.",
+        "Every behaviour rests on one literary tale. Find a second Bengali source (Sarat Chandra Mitra's notes, sen-folk-literature-1920 beyond p. 51, Day's Bengal Peasant Life, sarkar-debsarma-2021 p. 71).",
+        "Read crooke-prfl-1896 vol I p. 242 in full; the search snippet stops before any description.",
+        "Crooke p. 238 says Brahman ghosts in general are wheat-coloured or white; not used, because it is North Indian and not tied to this term.",
+        "The archive.org copy of day-1883 is the 1912 Macmillan edition; the 1883 edition puts the tale at pp. 201-208 (per the VSFP transcription, unchecked). Map the 1912 printed pages for leaves 296-305.",
+        "The North Indian Brahm (candidate brahm; Harshu Panre, Crooke vol I pp. 191-193) and Crooke's Brahm Rakshasa (p. 253) are separate beings unless a source equates them. Brahm is a living, worshipped tradition.",
+        "Day's \"The Ghost-Brahman\" (story XII) never uses the word Brahmadaitya and is not evidence here.",
+        "Read Banerjee 2021 ch. p. 29 when the print book is available."
       ],
       "extensions": {
         "research_audit": {
