@@ -5,7 +5,7 @@ Generated from `data/references.json` by `scripts/research_docs.py`. Edit the JS
 `verified` means the link resolved and the title and author matched on the date shown. It does **not** mean anyone has read the work for every ghost it lists.
 Coverage confidence: **found in text** = the name or passage was found in a scan of the work (locator given); **cited by another source** = another reference cites this work for the ghost; **likely, unchecked** = region or subject match only.
 
-85 references.
+86 references.
 
 ## Book
 
@@ -747,11 +747,11 @@ Ernest Wood; S. V. Subrahmanyam (trans.), 1911. [Link](https://archive.org/detai
 
 Regions: Pan-Indian · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `preta` (likely, unchecked), `pishachas` (likely, unchecked)
+Covers: `preta` (found in text: Saroddhara ch. I st. 32-55 pp. 5-8; ch. II pp. 10-20; ch. VII pp. 53-60 (Babhruvahana and the preta Sudeva); ch. XI pp. 98-102. Read on the sacred-texts.com copy of Wood and Subrahmanyam's translation), `pishachas` (likely, unchecked)
 
 Notes: The archive.org scan is a 1974 reprint. The second URL is M. N. Dutt's 1908 Garuda Puranam translation.
 
-Limitations: Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.
+Limitations: Chapters I, II, V, VII and XI read on the sacred-texts.com transcription (Wood and Subrahmanyam), with printed page markers. Other chapters not consulted; the 1911 imprint was not seen on the title page.
 
 ### `bloomfield-atharva-1897`: Hymns of the Atharva-Veda (Sacred Books of the East 42)
 
@@ -814,6 +814,16 @@ Regions: Pan-Indian (Vedic) · Access: free_full_text · Verified: yes, 2026-12-
 Covers: `pishachas` (found in text: Book V, hymn 29, st. 1-15)
 
 Limitations: Read on the sacred-texts.com transcription, which names Griffith but shows no publisher, year or printed pages; locators are book, hymn and stanza. Publication details (Benares: E. J. Lazarus, 1895-96) not checked on the scan.
+
+### `thomas-buddhist-scriptures-1913`: Buddhist Scriptures (Wisdom of the East)
+
+E. J. Thomas (trans.), 1913. [Link](https://sacred-texts.com/bud/busc/busc20.htm)
+
+Regions: Magadha (Rajagaha), Pan-Buddhist · Access: free_full_text · Verified: yes, 2026-12-11
+
+Covers: `preta` (found in text: XVII "The Pig-Faced Ghost", pp. 97-98 (from the Petavatthu commentary))
+
+Limitations: Read on the sacred-texts.com transcription with printed page markers. A selection of translated passages, not a full Petavatthu.
 
 ## Encyclopedia
 

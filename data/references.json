@@ -2139,8 +2139,8 @@
       "covers": [
         {
           "ghost_id": "preta",
-          "confidence": "likely",
-          "locator": null
+          "confidence": "text_confirmed",
+          "locator": "Saroddhara ch. I st. 32-55 pp. 5-8; ch. II pp. 10-20; ch. VII pp. 53-60 (Babhruvahana and the preta Sudeva); ch. XI pp. 98-102. Read on the sacred-texts.com copy of Wood and Subrahmanyam's translation"
         },
         {
           "ghost_id": "pishachas",
@@ -2152,7 +2152,7 @@
       "verified": true,
       "verified_on": "2026-12-02",
       "text_searched": false,
-      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "limitations": "Chapters I, II, V, VII and XI read on the sacred-texts.com transcription (Wood and Subrahmanyam), with printed page markers. Other chapters not consulted; the 1911 imprint was not seen on the title page.",
       "notes": "The archive.org scan is a 1974 reprint. The second URL is M. N. Dutt's 1908 Garuda Puranam translation.",
       "bibliography_status": "research_lead"
     },
@@ -2862,6 +2862,31 @@
       "verified_on": "2026-12-11",
       "text_searched": true,
       "limitations": "Read on the sacred-texts.com transcription, which names Griffith but shows no publisher, year or printed pages; locators are book, hymn and stanza. Publication details (Benares: E. J. Lazarus, 1895-96) not checked on the scan.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "thomas-buddhist-scriptures-1913",
+      "type": "primary_text_translation",
+      "title": "Buddhist Scriptures (Wisdom of the East)",
+      "author": "E. J. Thomas (trans.)",
+      "year": 1913,
+      "url": "https://sacred-texts.com/bud/busc/busc20.htm",
+      "regions": [
+        "Magadha (Rajagaha)",
+        "Pan-Buddhist"
+      ],
+      "covers": [
+        {
+          "ghost_id": "preta",
+          "confidence": "text_confirmed",
+          "locator": "XVII \"The Pig-Faced Ghost\", pp. 97-98 (from the Petavatthu commentary)"
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-11",
+      "text_searched": true,
+      "limitations": "Read on the sacred-texts.com transcription with printed page markers. A selection of translated passages, not a full Petavatthu.",
       "bibliography_status": "research_lead"
     }
   ]

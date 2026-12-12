@@ -646,10 +646,10 @@
       "name": "Preta",
       "aliases": [],
       "research_status": "initial_notes",
-      "classification": "Departed spirit; hungry ghost in some traditions.",
-      "location": "Indian traditions, with adaptations across Asia.",
+      "classification": "Two traditions. In Hindu funeral texts the preta is the newly dead person in a passing state that the rites turn into an ancestor. In Pali Buddhism a peta is a being reborn, through its own deeds, into a realm of want. In North Indian speech the word is also used for ghosts in general.",
+      "location": "The Puranic funeral tradition and Pali Buddhist stories, one of them set at Rajagaha.",
       "page": "ghosts/preta.md",
-      "research_file": null
+      "research_file": "research/ghosts/preta.md"
     },
     {
       "id": "putana",
