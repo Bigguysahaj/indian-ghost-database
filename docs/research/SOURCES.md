@@ -35,7 +35,7 @@ A. M. T. Jackson; R. E. Enthoven (compiler), 1915. [Link](https://archive.org/de
 
 Regions: Konkan, Maharashtra, Kolhapur · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `munjya` (found in text: pp. 54-55, list of the principal malignant spirits of the Konkan, no. 5 "Munja"), `zoting` (found in text: p. 55, no. 9 "Zoting"), `chetkin` (found in text: p. 55, no. 8 "Chetak" (also "Chetaks and Chetakins") - check that Chetak = Chetkin), `samandha` (found in text: p. 55, no. 3 "Sambandha" - spirit of one who dies without an heir), `vetala` (found in text: p. 54, no. 1 Vetal, king of spirits, a deity not an evil spirit, aids exorcists; p. 55 (Mhasoba equal in might to Vetal)), `brahmarakshasa` (found in text: p. 54 (Kolhapur: most powerful spirit, lives in the pipal); p. 58 (Pendur: victims of tigers, wild beasts and accidents); p. 59 (haunts ruins, guards treasure and forts). Brahmagraha (p. 54) and Brahma Sambandha (p. 56) are related but distinct), `sakini` (found in text: p. 56, "Shakini is the ghost of an unmarried girl"), `viran` (likely, unchecked: p. 55, no. 10 "Vir", ghost of an unmarried Kshatriya - identity unconfirmed), `dakan-sakan` (likely, unchecked: p. 56, Hadal "also known as Dakan in the Kolhapur district")
+Covers: `munjya` (found in text: p. 54 (list no. 5); p. 55 (entry 5: Brahman boy dead before the Sod-munj, lives in a pipal or well, leaves after a pilgrimage); p. 57 (near houses and old trees)), `zoting` (found in text: p. 55, no. 9 "Zoting"), `chetkin` (found in text: p. 55, no. 8 "Chetak" (also "Chetaks and Chetakins") - check that Chetak = Chetkin), `samandha` (found in text: p. 55, no. 3 "Sambandha" - spirit of one who dies without an heir), `vetala` (found in text: p. 54, no. 1 Vetal, king of spirits, a deity not an evil spirit, aids exorcists; p. 55 (Mhasoba equal in might to Vetal)), `brahmarakshasa` (found in text: p. 54 (Kolhapur: most powerful spirit, lives in the pipal); p. 58 (Pendur: victims of tigers, wild beasts and accidents); p. 59 (haunts ruins, guards treasure and forts). Brahmagraha (p. 54) and Brahma Sambandha (p. 56) are related but distinct), `sakini` (found in text: p. 56, "Shakini is the ghost of an unmarried girl"), `viran` (likely, unchecked: p. 55, no. 10 "Vir", ghost of an unmarried Kshatriya - identity unconfirmed), `dakan-sakan` (likely, unchecked: p. 56, Hadal "also known as Dakan in the Kolhapur district")
 
 Notes: Compiled from Bombay Gazetteer folklore materials sent in by local schoolmasters. Each spirit entry names an informant.
 
@@ -199,7 +199,7 @@ J. Abbott, 1932. [Link](https://archive.org/details/in.ernet.dli.2015.219400)
 
 Regions: Maharashtra, Deccan · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `munjya` (likely, unchecked), `samandha` (likely, unchecked), `zoting` (likely, unchecked), `chetkin` (likely, unchecked)
+Covers: `munjya` (likely, unchecked: Glossary s.v. Samavartan (Soda-munja), a ritual term only; no ghost passage reached), `samandha` (likely, unchecked), `zoting` (likely, unchecked), `chetkin` (likely, unchecked)
 
 Limitations: Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.
 
@@ -691,7 +691,7 @@ James M. Campbell, 1897. [Link](https://jainqq.org/pagetext/Indian_Antiquary_Vol
 
 Regions: Konkan, Bombay Presidency, Deccan · Access: free_full_text · Verified: yes, 2026-12-11
 
-Covers: `vetala` (found in text: Indian Antiquary vol 26, pp. 277-278, "Earth Spirits"), `brahmarakshasa` (found in text: Indian Antiquary vol 26, p. 278 (Brahmapurush or Brahmarakshas; the Bhattoji Dikshit story))
+Covers: `vetala` (found in text: Indian Antiquary vol 26, pp. 277-278, "Earth Spirits"), `brahmarakshasa` (found in text: Indian Antiquary vol 26, p. 278 (Brahmapurush or Brahmarakshas; the Bhattoji Dikshit story)), `munjya` (found in text: Indian Antiquary vol 26, p. 277 (Munja among Konkan earth spirits); p. 279 (Munja paragraph and n. 3))
 
 Limitations: Indian Antiquary vol 26 (Oct 1897). Colonial compilation from informants; read as reported belief. Read as OCR page text on jainqq.org.
 

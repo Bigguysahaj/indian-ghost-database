@@ -8294,7 +8294,9 @@
     {
       "id": "munjya",
       "name": "Munjya",
-      "aliases": [],
+      "aliases": [
+        "Munja"
+      ],
       "native_names": [],
       "seed_reference": {
         "source_id": "banerjee-2021",
@@ -8305,34 +8307,40 @@
       "research_status": "initial_notes",
       "claims": {
         "classification": {
-          "value": "Restless bachelor ghost.",
+          "value": "The ghost of a Brahman boy. Jackson and Enthoven (1915) list Munja fifth among the principal malignant spirits of the Konkan, and Campbell (1897) lists it among the Konkan earth spirits.",
           "source_ids": [
-            "wiki-munjya"
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "jackson-enthoven-konkan-1915 p. 54 (list, no. 5) and p. 55 (entry); campbell-spirit-basis-1897 p. 277 (list)."
         },
         "description": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Reported in the Konkan as the spirit of a Brahman boy who died after his thread ceremony, before he finished his student stage or married. It lives in a pipal tree and troubles people, mostly by frightening them, though one account has it tormenting women.",
+          "source_ids": [
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
+          ],
+          "status": "documented",
+          "note": "jackson-enthoven-konkan-1915 p. 55; campbell-spirit-basis-1897 p. 279."
         },
         "habitat": {
-          "value": "Peepal trees.",
+          "value": "A pipal tree or a well. Another informant places it in the pipal, or near houses and old trees with sweet-smelling flowers.",
           "source_ids": [
-            "wiki-munjya"
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "jackson-enthoven-konkan-1915 p. 55 (pipal or well), p. 57 (said of Munja and Sambandh together); campbell-spirit-basis-1897 p. 279 (generally in the pipal)."
         },
         "location": {
-          "value": "Maharashtra and the Konkan coast.",
+          "value": "The Konkan. Jackson and Enthoven's informants are Konkan schoolmasters, and Campbell (1897) says platforms built for it could be seen across the Konkan and in the town of Bombay.",
           "source_ids": [
-            "wiki-munjya"
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "jackson-enthoven-konkan-1915 p. 55 (informant at Khopoli, Kolaba, read from noisy OCR) and p. 57 (Chauk, Kolaba); campbell-spirit-basis-1897 p. 279. These sources do not show it beyond the Konkan."
         },
         "nemesis": {
           "value": null,
@@ -8341,16 +8349,22 @@
           "note": null
         },
         "protections": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Jackson and Enthoven (1915) report that it is hard to drive out and leaves only when the person it troubles goes on pilgrimage to a holy shrine. Campbell (1897) reports that people it troubles hold a thread ceremony for its pipal tree and build a raised platform round the tree to appease it.",
+          "source_ids": [
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
+          ],
+          "status": "documented",
+          "note": "jackson-enthoven-konkan-1915 p. 55; campbell-spirit-basis-1897 p. 279. The general remark at jackson-enthoven-konkan-1915 p. 57 that spirits fear cleanliness is not specific to Munja."
         },
         "prey": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Campbell (1897) says women are its chief targets. Jackson and Enthoven (1915) speak only of its victim.",
+          "source_ids": [
+            "campbell-spirit-basis-1897",
+            "jackson-enthoven-konkan-1915"
+          ],
+          "status": "provisional",
+          "note": "campbell-spirit-basis-1897 p. 279; jackson-enthoven-konkan-1915 p. 55. Women as targets rests on one source."
         },
         "appearance": {
           "value": null,
@@ -8359,10 +8373,13 @@
           "note": null
         },
         "apparent_age": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "A boy who had had his thread ceremony but was not yet married. Neither source gives an age in years.",
+          "source_ids": [
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
+          ],
+          "status": "documented",
+          "note": "jackson-enthoven-konkan-1915 p. 55; campbell-spirit-basis-1897 p. 279."
         },
         "lifespan": {
           "value": null,
@@ -8371,50 +8388,87 @@
           "note": "Not established by the consulted evidence."
         },
         "earliest_attestation": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": "Not established by the consulted evidence."
+          "value": "The earliest description found so far is Campbell's, in the Indian Antiquary of October 1897.",
+          "source_ids": [
+            "campbell-spirit-basis-1897"
+          ],
+          "status": "provisional",
+          "note": "campbell-spirit-basis-1897 p. 279. Only the earliest found: the 1880s Bombay district gazetteers were not checked."
         },
         "cool_fact": {
-          "value": "Accounts differ in how dangerous it is.",
+          "value": "Campbell (1897) reports that people troubled by a Munja held a thread ceremony for the pipal tree it lived in and built a platform round it, and that such platforms could be seen across the Konkan and even in the town of Bombay.",
           "source_ids": [
-            "wiki-munjya"
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "campbell-spirit-basis-1897 p. 279."
         },
         "behavior": {
-          "value": "May retaliate against disturbance of its tree; stories include stone-throwing.",
+          "value": "Accounts differ on how harmful it is. Jackson and Enthoven (1915) report that it does little real harm and mostly frightens people, but is hard to dislodge once it has attacked. Campbell (1897) reports stories of it teasing women cruelly, setting houses on fire, piercing women's eyes with thorns and causing barrenness.",
           "source_ids": [
-            "wiki-munjya"
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "disputed",
+          "note": "jackson-enthoven-konkan-1915 p. 55; campbell-spirit-basis-1897 p. 279. Kept apart as variants. The stone-throwing in modern retellings is not in these sources."
         },
         "origin_story": {
-          "value": "A boy dies after initiation but before marriage.",
+          "value": "The spirit of a Brahman boy who dies after his thread ceremony. Jackson and Enthoven (1915) say he dies before the closing ceremony, the Sod-munj, is done; Campbell (1897) says he dies before marriage.",
           "source_ids": [
-            "wiki-munjya"
+            "jackson-enthoven-konkan-1915",
+            "campbell-spirit-basis-1897"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "jackson-enthoven-konkan-1915 p. 55; campbell-spirit-basis-1897 p. 279. abbott-1932's glossary (s.v. Samavartan) explains Soda-munja as the student's return home that follows the thread ceremony."
         }
       },
       "variants": [
         {
-          "region": "Maharashtra and Konkan",
-          "difference": "Some stories make it relatively harmless; others describe dangerous possession or accidents.",
+          "region": "Konkan, Kolaba informant (1915)",
+          "difference": "A mild spirit that mostly frightens but is hard to dislodge; it leaves after a pilgrimage to a holy shrine; dies before the Sod-munj.",
+          "source_ids": [
+            "jackson-enthoven-konkan-1915"
+          ]
+        },
+        {
+          "region": "Konkan and Bombay, per Campbell (1897)",
+          "difference": "Cruel to women, sets houses on fire, pierces eyes with thorns and causes barrenness; appeased with a thread rite for its pipal and a platform round it; dies before marriage.",
+          "source_ids": [
+            "campbell-spirit-basis-1897"
+          ]
+        },
+        {
+          "region": "Kolaba, Chauk informant",
+          "difference": "Lives in the pipal, or near houses and old trees with sweet-smelling flowers, rather than in a pipal or a well.",
+          "source_ids": [
+            "jackson-enthoven-konkan-1915"
+          ]
+        },
+        {
+          "region": "Modern retellings",
+          "difference": "Stone-throwing and possession that causes violence; not found in the colonial sources read.",
           "source_ids": [
             "wiki-munjya"
           ]
         }
       ],
-      "relationships": [],
+      "relationships": [
+        {
+          "target_id": "brahmarakshasa",
+          "relation": "shares_motif_with",
+          "source_ids": [
+            "jackson-enthoven-konkan-1915"
+          ],
+          "note": "Both are listed as ghosts of Brahmans that live in pipal trees (pp. 54-55)."
+        }
+      ],
       "game_design_notes": [],
       "research_questions": [
-        "Compare these notes against the printed book chapter and an independent regional or scholarly source.",
-        "Establish a dated primary attestation; a modern retelling does not establish the earliest occurrence."
+        "Checked jackson-enthoven-konkan-1915 pp. 54-58 and campbell-spirit-basis-1897 pp. 277-279: no nemesis, appearance or lifespan stated; left null.",
+        "Check the Bombay Presidency district gazetteers (Ratnagiri 1880, Kolaba 1883, Thana 1882) for earlier Munja accounts.",
+        "Is the Munja still appeased at pipal platforms in Konkan villages? Campbell describes appeasement rites; if this is living practice, keep the framing respectful.",
+        "Campbell p. 279 n. 3 compares a Gond Munjul shrine; the identity is not established and is not used.",
+        "Read banerjee-2021 and Khanna and Bhairav (2023) for modern accounts."
       ],
       "extensions": {
         "research_audit": {

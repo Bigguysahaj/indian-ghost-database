@@ -216,7 +216,7 @@
         {
           "ghost_id": "munjya",
           "confidence": "text_confirmed",
-          "locator": "pp. 54-55, list of the principal malignant spirits of the Konkan, no. 5 \"Munja\""
+          "locator": "p. 54 (list no. 5); p. 55 (entry 5: Brahman boy dead before the Sod-munj, lives in a pipal or well, leaves after a pilgrimage); p. 57 (near houses and old trees)"
         },
         {
           "ghost_id": "zoting",
@@ -901,7 +901,7 @@
         {
           "ghost_id": "munjya",
           "confidence": "likely",
-          "locator": null
+          "locator": "Glossary s.v. Samavartan (Soda-munja), a ritual term only; no ghost passage reached"
         },
         {
           "ghost_id": "samandha",
@@ -2797,6 +2797,11 @@
           "ghost_id": "brahmarakshasa",
           "confidence": "text_confirmed",
           "locator": "Indian Antiquary vol 26, p. 278 (Brahmapurush or Brahmarakshas; the Bhattoji Dikshit story)"
+        },
+        {
+          "ghost_id": "munjya",
+          "confidence": "text_confirmed",
+          "locator": "Indian Antiquary vol 26, p. 277 (Munja among Konkan earth spirits); p. 279 (Munja paragraph and n. 3)"
         }
       ],
       "access": "free_full_text",
