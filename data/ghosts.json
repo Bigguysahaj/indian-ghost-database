@@ -2522,34 +2522,39 @@
       "research_status": "initial_notes",
       "claims": {
         "classification": {
-          "value": "Female revenant.",
+          "value": "Ghost of a woman who died while pregnant, in childbirth or during her period of ritual impurity; Crooke (1896) files it among the malevolent dead.",
           "source_ids": [
-            "wiki-churel"
+            "crooke-prfl-1896",
+            "fuller-1965"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I p. 269 (section \"The Churel\" in ch. V \"Worship of the Malevolent Dead\"); fuller-1965 p. 65."
         },
         "description": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Crooke (1896) reports the Churel as a widely feared female ghost, most dangerous to her own family and known by her reversed feet. Fuller (1965) records the same figure in Bombay under the Marathi names jakhin and hadal, which she glosses as Hindi churail.",
+          "source_ids": [
+            "crooke-prfl-1896",
+            "fuller-1965"
+          ],
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I pp. 269-270; fuller-1965 p. 65."
         },
         "habitat": {
-          "value": "Crossroads, cremation grounds and other liminal places in the cited accounts.",
+          "value": "In Crooke's reports she lies in her grave and rises from it at nightfall; one Etah account places her in a pipal tree near a cemetery, and Bhuiyar belief in Mirzapur puts her among the rocks of the hills.",
           "source_ids": [
-            "wiki-churel"
+            "crooke-prfl-1896"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I p. 273 (grave, nightfall), p. 271 (pipal tree by a cemetery, Etah), p. 272 (Bhuiyar, hill rocks). The earlier crossroads and cremation-ground value came only from wiki-churel and is not supported by the texts read."
         },
         "location": {
-          "value": "South Asia, with wider regional adaptations.",
+          "value": "Crooke (1896) calls the belief widespread and reports it from Etah, Mirzapur, the Himalayan hill districts and Oudh; Fuller (1965) records equivalents in Bombay.",
           "source_ids": [
-            "wiki-churel"
+            "crooke-prfl-1896",
+            "fuller-1965"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I pp. 269-274; fuller-1965 p. 65."
         },
         "nemesis": {
           "value": null,
@@ -2558,32 +2563,39 @@
           "note": null
         },
         "protections": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Crooke (1896) reports funeral customs meant to keep her down: burial with thorns in the grave and heavy stones on top (Majhwar, Mirzapur), and mustard sown at the place of death and scattered along the road so that she stops to gather it until cock-crow (hill districts). Fuller (1965) reports needles placed in the corpse, grain and burrs strewn on the road and nails driven in at the threshold (Bombay).",
+          "source_ids": [
+            "crooke-prfl-1896",
+            "fuller-1965"
+          ],
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I p. 272 (thorns and stones; a Baiga's goat sacrifice frees someone she has taken), pp. 273-274 (mustard); fuller-1965 p. 65. Reported customs, not established protection."
         },
         "prey": {
-          "value": "Men, especially implicated relatives, in revenge narratives.",
+          "value": "Crooke (1896) says she is most dangerous to her own family, and that young men travelling at night are warned against her; Fuller (1965) says that if her baby survived she comes back for it.",
           "source_ids": [
-            "wiki-churel"
+            "crooke-prfl-1896",
+            "fuller-1965"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I p. 270 (own family), p. 253 (young men at night), p. 271 (Etah story); fuller-1965 p. 65."
         },
         "appearance": {
-          "value": "Often backward-facing feet; can appear beautiful or frightening.",
+          "value": "Her feet are always turned backward. Crooke (1896) adds that she may look fair in front and black behind, and that in Patari and Majhwar belief she appears as a pretty little girl in white; Fuller (1965) adds unbound hair and clinking bangles.",
           "source_ids": [
-            "wiki-churel"
+            "crooke-prfl-1896",
+            "fuller-1965"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I p. 270 (reversed feet; fair in front, black behind), p. 272 (little girl in white); fuller-1965 p. 65."
         },
         "apparent_age": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Varies: a woman of child-bearing age by definition in most accounts, but a little girl in Patari and Majhwar belief, and an infant girl in Bhuiyar belief.",
+          "source_ids": [
+            "crooke-prfl-1896"
+          ],
+          "status": "provisional",
+          "note": "crooke-prfl-1896 vol I p. 272. Recorded as a range, not one age."
         },
         "lifespan": {
           "value": null,
@@ -2598,29 +2610,76 @@
           "note": "Not established; source publication date is not an earliest attestation."
         },
         "cool_fact": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Despite the fear she inspires, Crooke (1896) reports that a Chauhan Rajput family in Oudh claims a Churel as its ancestress.",
+          "source_ids": [
+            "crooke-prfl-1896"
+          ],
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I p. 274."
         },
         "behavior": {
-          "value": "May seek revenge against male relatives or lure travellers.",
+          "value": "Crooke (1896) reports that she rises from the grave at nightfall and tries to return to her household, must be back by cock-crow in the hill districts, and lures people into the hills and holds them in Patari and Majhwar belief; seeing her is said to bring a wasting illness, and answering her call at night death.",
           "source_ids": [
-            "wiki-churel"
+            "crooke-prfl-1896"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I p. 272 (luring, illness, the call), pp. 273-274 (grave, cock-crow)."
         },
         "origin_story": {
-          "value": "Frequently associated with a woman’s untimely death or mistreatment.",
+          "value": "Crooke (1896): the ghost of a woman who dies pregnant, on the day of childbirth, or while ritually impure; the Korwa extend it to any woman who dies in the delivery room and the Bhuiyar to infant girls who die within twenty days of birth. Crooke's Tribes and Castes (Kanjar entry) and Fuller (1965) give the same childbirth origin.",
           "source_ids": [
-            "wiki-churel"
+            "crooke-prfl-1896",
+            "crooke-tribes-nwp-1896",
+            "fuller-1965"
           ],
-          "status": "provisional",
-          "note": "Reported tradition, scoped to the cited account; not a verified physical fact."
+          "status": "documented",
+          "note": "crooke-prfl-1896 vol I p. 269, p. 271 (Korwa), p. 272 (Bhuiyar); crooke-tribes-nwp-1896 vol III Kanjar entry (scan leaf 160, printed page to fix); fuller-1965 p. 65 (wife who dies pregnant or in childbirth with desires unfulfilled). The earlier \"mistreatment\" value is not in any text read."
         }
       },
-      "variants": [],
+      "variants": [
+        {
+          "region": "Himalayan hill districts (Kumaon, Garhwal)",
+          "difference": "Buried rather than burned; mustard strewn on the road delays her until cock-crow, when she must go back to the grave.",
+          "source_ids": [
+            "crooke-prfl-1896"
+          ]
+        },
+        {
+          "region": "Mirzapur (Patari, Majhwar)",
+          "difference": "Appears as a pretty little girl in white and lures people into the hills; the Majhwar bury her under thorns and stones, and a Baiga's goat sacrifice frees her captive.",
+          "source_ids": [
+            "crooke-prfl-1896"
+          ]
+        },
+        {
+          "region": "Mirzapur (Bhuiyar)",
+          "difference": "Infant girls who die within twenty days of birth become Churels; she lives in the hill rocks and is given regular offerings among the village godlings, so she is appeased rather than only feared.",
+          "source_ids": [
+            "crooke-prfl-1896"
+          ]
+        },
+        {
+          "region": "Mirzapur (Korwa)",
+          "difference": "Any woman who dies in the delivery room; what becomes of her afterwards is not said.",
+          "source_ids": [
+            "crooke-prfl-1896"
+          ]
+        },
+        {
+          "region": "Etah",
+          "difference": "Lives in a pipal tree by a cemetery, sits on a wall at dusk and draws a young man into talk; recognised by her reversed feet.",
+          "source_ids": [
+            "crooke-prfl-1896"
+          ]
+        },
+        {
+          "region": "Bombay (Marathi)",
+          "difference": "Called jakhin or hadal; backward feet, unbound hair and bangles; returns for a surviving baby; needles and nails are used at the death.",
+          "source_ids": [
+            "fuller-1965"
+          ]
+        }
+      ],
       "relationships": [],
       "game_design_notes": [
         {
@@ -2630,10 +2689,15 @@
         }
       ],
       "research_questions": [
-        "Compare the printed chapter with an independent regional or scholarly source.",
-        "Establish missing attributes from evidence; do not infer them from the concept image.",
-        "Check original-language spelling and distinguish regional variants before merging names.",
-        "Do not treat Petni, Shankhchunni or Pontianak as exact synonyms merely because comparison articles group them together."
+        "Checked crooke-prfl-1896 vol I pp. 269-274 and fuller-1965 pp. 64-66: no nemesis, lifespan or earliest date stated; left null.",
+        "Crooke pages were read through archive.org's full-text search (OCR paragraphs, pages fixed from running headers), not page images; a reviewer should confirm against the scan.",
+        "Find the printed page of the Kanjar passage in crooke-tribes-nwp-1896 vol III (scan leaf 160); search vols II and IV (Bhuiyar, Majhwar, Patari).",
+        "Confirm the year (1965) and page range of fuller-1965.",
+        "Read Freed and Freed, Ghosts: Life and Death in North India (1993), for modern Delhi-region churail accounts.",
+        "pnq-1883 has no OCR index on archive.org; check it through the 1908 index.",
+        "Jakhin and Hadal stay separate candidates; Fuller equates them with churail but Crooke p. 255 gives the Hadal a different trait.",
+        "Do not treat Petni, Shankhchunni or Pontianak as exact synonyms merely because comparison articles group them together.",
+        "Read Banerjee 2021 ch. p. 57 when the print book is available."
       ],
       "extensions": {
         "research_audit": {

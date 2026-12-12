@@ -5,7 +5,7 @@ Generated from `data/references.json` by `scripts/research_docs.py`. Edit the JS
 `verified` means the link resolved and the title and author matched on the date shown. It does **not** mean anyone has read the work for every ghost it lists.
 Coverage confidence: **found in text** = the name or passage was found in a scan of the work (locator given); **cited by another source** = another reference cites this work for the ghost; **likely, unchecked** = region or subject match only.
 
-79 references.
+80 references.
 
 ## Book
 
@@ -23,7 +23,7 @@ William Crooke, 1896. [Link](https://archive.org/details/popularreligionf01croou
 
 Regions: North India, Himalaya, Bihar, Punjab, Bundelkhand, Bombay Presidency · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `aacheri` (found in text: Vol I ch. V "Worship of the Malevolent Dead", section "Hill Demons", pp. 263-264 (cites Atkinson, Himalayan Gazetteer ii.825 ff.)), `runia` (found in text: Vol I ch. V "Hill Demons", p. 264 ("Runiya", demon of avalanche and landslip)), `jilaiya` (found in text: Vol I ch. V "Birth Fiends", p. 264 (cites Grierson, Bihar Peasant Life 408)), `chordewa` (found in text: Vol I ch. V "Birth Fiends", p. 264 ("Chordevan" of the Oraons; cites Dalton 251)), `gayal` (found in text: Vol I ch. V "Bhuts in general" (Gayal, the sonless ghost)), `masan` (found in text: Vol I ch. V, section "Masan"), `dund` (found in text: Vol I ch. V (the Dund, "truncated" headless ghost)), `skondhokata` (found in text: Vol I ch. V (Dund described as a close relation of the Skandhakata)), `khabish` (found in text: Vol I ch. V (Khabish compared with Masan)), `preta` (found in text: Vol I ch. V, section "The Pret"), `pishachas` (found in text: Vol I ch. V, section "The Pisacha"), `chudail` (found in text: Vol I (multiple "Churel" passages)), `pari` (found in text: Vol I ch. V, section "The Pari and Jinn", p. 265 ff.), `jinn` (found in text: Vol I ch. V, section "The Pari and Jinn", p. 265 ff.), `ifrit` (found in text: Vol I ch. V (Ifrit named among jinn classes)), `dakini` (found in text: Vol I (Dakini listed among demon classes; "harpy or Dakini")), `sakini` (found in text: Vol I (Sakini listed with Bhutas, Pretas, Pisachas)), `brahmadaitya` (found in text: Vol I ch. IV (Brahm, the malignant Brahman ghost; Harshu Panre) - identity with Brahmadaitya needs review), `mamdo` (likely, unchecked: Vol I mentions the euphemistic title "Mamduh" - check identity), `aayeri` (likely, unchecked: Existing evidence record crooke-1896-v1 cites "Airi"; identity unconfirmed), `viran` (likely, unchecked: Vol I (Bir, "malignant ghost of some one who died a violent death") - identity unconfirmed), `succubus` (likely, unchecked: Vol I p. 264 compares Runiya with incubus/succubus), `adam-bhediya` (likely, unchecked: Vol II, section "The Tiger" (were-wolf and were-tiger beliefs); the name Adam Bhediya is not checked), `vetala` (likely, unchecked), `gandharva` (likely, unchecked), `rakshasa` (likely, unchecked), `putana` (likely, unchecked), `yugini` (likely, unchecked), `shayeed` (likely, unchecked), `dakan-sakan` (likely, unchecked), `nishidaak` (likely, unchecked)
+Covers: `aacheri` (found in text: Vol I ch. V "Worship of the Malevolent Dead", section "Hill Demons", pp. 263-264 (cites Atkinson, Himalayan Gazetteer ii.825 ff.)), `runia` (found in text: Vol I ch. V "Hill Demons", p. 264 ("Runiya", demon of avalanche and landslip)), `jilaiya` (found in text: Vol I ch. V "Birth Fiends", p. 264 (cites Grierson, Bihar Peasant Life 408)), `chordewa` (found in text: Vol I ch. V "Birth Fiends", p. 264 ("Chordevan" of the Oraons; cites Dalton 251)), `gayal` (found in text: Vol I ch. V "Bhuts in general" (Gayal, the sonless ghost)), `masan` (found in text: Vol I ch. V, section "Masan"), `dund` (found in text: Vol I ch. V (the Dund, "truncated" headless ghost)), `skondhokata` (found in text: Vol I ch. V (Dund described as a close relation of the Skandhakata)), `khabish` (found in text: Vol I ch. V (Khabish compared with Masan)), `preta` (found in text: Vol I ch. V, section "The Pret"), `pishachas` (found in text: Vol I ch. V, section "The Pisacha"), `chudail` (found in text: Vol I ch. V pp. 269-274 ("The Churel"; "Modes of Repelling the Churel"); also pp. 113, 115, 150, 238, 253, 262), `pari` (found in text: Vol I ch. V, section "The Pari and Jinn", p. 265 ff.), `jinn` (found in text: Vol I ch. V, section "The Pari and Jinn", p. 265 ff.), `ifrit` (found in text: Vol I ch. V (Ifrit named among jinn classes)), `dakini` (found in text: Vol I (Dakini listed among demon classes; "harpy or Dakini")), `sakini` (found in text: Vol I (Sakini listed with Bhutas, Pretas, Pisachas)), `brahmadaitya` (found in text: Vol I ch. IV (Brahm, the malignant Brahman ghost; Harshu Panre) - identity with Brahmadaitya needs review), `mamdo` (likely, unchecked: Vol I mentions the euphemistic title "Mamduh" - check identity), `aayeri` (likely, unchecked: Existing evidence record crooke-1896-v1 cites "Airi"; identity unconfirmed), `viran` (likely, unchecked: Vol I (Bir, "malignant ghost of some one who died a violent death") - identity unconfirmed), `succubus` (likely, unchecked: Vol I p. 264 compares Runiya with incubus/succubus), `adam-bhediya` (likely, unchecked: Vol II, section "The Tiger" (were-wolf and were-tiger beliefs); the name Adam Bhediya is not checked), `vetala` (likely, unchecked), `gandharva` (likely, unchecked), `rakshasa` (likely, unchecked), `putana` (likely, unchecked), `yugini` (likely, unchecked), `shayeed` (likely, unchecked), `dakan-sakan` (likely, unchecked), `nishidaak` (likely, unchecked)
 
 Notes: The existing evidence record crooke-1896-v1 points at the same work. Page numbers are from the archive.org scan of the 1896 edition.
 
@@ -99,7 +99,7 @@ William Crooke, 1896. [Link](https://archive.org/details/tribescastesofno02wcro)
 
 Regions: Uttar Pradesh, Uttarakhand · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `masan` (likely, unchecked), `chudail` (likely, unchecked), `brahmadaitya` (likely, unchecked)
+Covers: `masan` (likely, unchecked), `chudail` (found in text: Vol III (archive tribescastesofno03croo), Kanjar entry, scan leaf 160; printed page to fix), `brahmadaitya` (likely, unchecked)
 
 Limitations: Colonial-era compilation: reports belief through officials and informants, with period caste and religious framing. Cite as reported tradition, not neutral fact.
 
@@ -674,6 +674,16 @@ B. A. Viveka Rai, 1996. [Link](https://journal.oraltradition.org/wp-content/uplo
 Regions: Tulu Nadu · Access: free_full_text · Verified: yes, 2026-12-02
 
 Limitations: Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.
+
+### `fuller-1965`: "The Naming of Names" in Indian Folk Belief
+
+Mary Fuller, 1965. [Link](https://asianethnology.org/article/1829/download)
+
+Regions: Maharashtra, Bombay Presidency · Access: free_full_text · Verified: yes, 2026-12-11
+
+Covers: `chudail` (found in text: p. 65 (Marathi jakhin and hadal glossed as Hindi churail; funeral customs))
+
+Limitations: Asian Folklore Studies 24(1). Year inferred from the volume number and first page not yet checked. Field notes from Bombay; one region.
 
 ## Article
 

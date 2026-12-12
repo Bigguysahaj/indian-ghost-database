@@ -94,7 +94,7 @@
         {
           "ghost_id": "chudail",
           "confidence": "text_confirmed",
-          "locator": "Vol I (multiple \"Churel\" passages)"
+          "locator": "Vol I ch. V pp. 269-274 (\"The Churel\"; \"Modes of Repelling the Churel\"); also pp. 113, 115, 150, 238, 253, 262"
         },
         {
           "ghost_id": "pari",
@@ -564,8 +564,8 @@
         },
         {
           "ghost_id": "chudail",
-          "confidence": "likely",
-          "locator": null
+          "confidence": "text_confirmed",
+          "locator": "Vol III (archive tribescastesofno03croo), Kanjar entry, scan leaf 160; printed page to fix"
         },
         {
           "ghost_id": "brahmadaitya",
@@ -2702,6 +2702,31 @@
       "verified_on": "2026-12-02",
       "text_searched": false,
       "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "fuller-1965",
+      "type": "journal_article",
+      "title": "\"The Naming of Names\" in Indian Folk Belief",
+      "author": "Mary Fuller",
+      "year": 1965,
+      "url": "https://asianethnology.org/article/1829/download",
+      "regions": [
+        "Maharashtra",
+        "Bombay Presidency"
+      ],
+      "covers": [
+        {
+          "ghost_id": "chudail",
+          "confidence": "text_confirmed",
+          "locator": "p. 65 (Marathi jakhin and hadal glossed as Hindi churail; funeral customs)"
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-11",
+      "text_searched": true,
+      "limitations": "Asian Folklore Studies 24(1). Year inferred from the volume number and first page not yet checked. Field notes from Bombay; one region.",
       "bibliography_status": "research_lead"
     }
   ]
