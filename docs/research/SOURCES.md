@@ -321,7 +321,7 @@ Dinesh Chandra Sen, 1920. [Link](https://archive.org/details/folkliteratureof00s
 
 Regions: Bengal · Access: free_full_text · Verified: yes, 2026-12-02
 
-Covers: `shankhchunni` (likely, unchecked), `mamdo` (likely, unchecked), `nishidaak` (likely, unchecked: Checked front matter to p. 51 (2026-12-11): no Nishi; chapters II-V unread), `besho-bhoot` (likely, unchecked), `mechho-bhoot` (likely, unchecked), `jhapri` (likely, unchecked), `galasi` (likely, unchecked), `barul` (likely, unchecked), `kanipishachi` (likely, unchecked), `potachunni` (likely, unchecked), `sheekol-buri` (likely, unchecked), `ekthengo` (likely, unchecked), `ateswar` (likely, unchecked), `chanda` (likely, unchecked), `munish` (likely, unchecked), `kalpurush` (likely, unchecked)
+Covers: `shankhchunni` (likely, unchecked), `mamdo` (likely, unchecked), `nishidaak` (likely, unchecked: Checked front matter to p. 51 (2026-12-11): no Nishi; chapters II-V unread), `besho-bhoot` (likely, unchecked), `mechho-bhoot` (likely, unchecked), `jhapri` (likely, unchecked), `galasi` (likely, unchecked), `barul` (likely, unchecked), `potachunni` (likely, unchecked), `sheekol-buri` (likely, unchecked), `ekthengo` (likely, unchecked), `ateswar` (likely, unchecked), `chanda` (likely, unchecked), `munish` (likely, unchecked), `kalpurush` (likely, unchecked)
 
 Limitations: Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.
 

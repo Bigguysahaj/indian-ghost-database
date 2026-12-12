@@ -6237,9 +6237,10 @@
       "relationships": [],
       "game_design_notes": [],
       "research_questions": [
-        "Compare these notes against the printed book chapter and an independent regional or scholarly source.",
-        "Establish a dated primary attestation; a modern retelling does not establish the earliest occurrence.",
-        "Find independent support for the distinctive motif before treating this brief account as representative."
+        "No book, journal or independent web source found (2026-12-11). Checked: sen-folk-literature-1920 by archive.org full-text search for \"pisachi\" and \"ghost\" (only Tapai, pp. 31-33); sarkar-debsarma-2021 pp. 69-76 (its Bengali ghost list on p. 71 omits it); day-1883 contents; Wikipedia's Ghosts in Bengali culture; English and Bengali-script web searches.",
+        "All four claims rest on banerjee-web, a third-party transcription. Read Banerjee 2021 ch. 40 (p. 125) in print and note the sources Banerjee names.",
+        "Hypothesis only: the first element may be Bengali kani (rag), which would fit the rag-washing motif. Needs a printed Bengali dictionary entry before it goes into the data.",
+        "Do not merge with Pishacha, Petni or Mechho Bhoot: a similar name or a pond setting does not make them the same being."
       ],
       "extensions": {
         "research_audit": {

@@ -45,7 +45,7 @@ Read sources for each ghost in this order: the Banerjee chapter (the seed list),
 | 37 | [Jinn](../../ghosts/jinn.md) | `banerjee-2021` ch. p. 117<br>`crooke-prfl-1896` (found in text: Vol I ch. V, section "The Pari and Jinn", p. 265 ff.)<br>`herklots-qanun-1921` (found in text: many jinn passages)<br>`bedi-punjab-1971` (likely, unchecked)<br>`hughes-dictionary-islam-1885` (likely, unchecked)<br>`oman-1908` (likely, unchecked)<br>`sen-eastern-bengal-ballads` (likely, unchecked)<br>`temple-legends-panjab` (likely, unchecked) |
 | 38 | [Kalpurush](../../ghosts/kalpurush.md) | `banerjee-2021` ch. p. 119<br>`sen-folk-literature-1920` (likely, unchecked) |
 | 39 | [Kanavulo](../../ghosts/kanavulo.md) | `banerjee-2021` ch. p. 121<br>`bompas-santal-1909` (likely, unchecked) |
-| 40 | [Kanipishachi](../../ghosts/kanipishachi.md) | `banerjee-2021` ch. p. 125<br>`sen-folk-literature-1920` (likely, unchecked) |
+| 40 | [Kanipishachi](../../ghosts/kanipishachi.md) | `banerjee-2021` ch. p. 125<br>no regional source mapped yet |
 | 41 | [Khabish](../../ghosts/khabish.md) | `banerjee-2021` ch. p. 128<br>`crooke-prfl-1896` (found in text: Vol I ch. V (Khabish compared with Masan))<br>`atkinson-himalayan-gazetteer` (likely, unchecked)<br>`oakley-gairola-1935` (likely, unchecked) |
 | 42 | [Kichin](../../ghosts/kichin.md) | `banerjee-2021` ch. p. 130<br>no regional source mapped yet |
 | 43 | [Kollivai Pisaasu](../../ghosts/kollivai-pisaasu.md) | `banerjee-2021` ch. p. 133<br>`tamil-lexicon` (likely, unchecked)<br>`thurston-castes-1909` (likely, unchecked)<br>`thurston-omens-1912` (likely, unchecked) |
