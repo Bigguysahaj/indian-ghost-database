@@ -46,3 +46,32 @@ test('128 · public/favicon.svg is the monocle ghost on a rounded paper tile', (
   // The tile reads in light and dark tabs, so no dark-mode flip.
   assert.doesNotMatch(svg, /prefers-color-scheme/, 'no prefers-color-scheme flip');
 });
+
+// Milestone "Prêt-à-Lok mark v1", step 2: a 180px apple-touch-icon rendered from the same mark.
+const touchIcon = path.join(site, 'public', 'apple-touch-icon.png');
+
+for (const page of pages) {
+  test(`mark·2 · ${page} links one apple-touch-icon at public/apple-touch-icon.png`, () => {
+    const html = readFileSync(path.join(site, page), 'utf8');
+    const links = [...html.matchAll(/<link\b[^>]*>/gi)].map((m) => m[0]).filter((t) => attr(t, 'rel') === 'apple-touch-icon');
+    assert.equal(links.length, 1, 'exactly one <link rel="apple-touch-icon">');
+    const href = attr(links[0], 'href');
+    assert.ok(href, 'apple-touch-icon has an href');
+    const served = path.resolve(path.dirname(path.join(site, page)), href);
+    assert.equal(path.relative(site, served), 'apple-touch-icon.png', `${href} resolves to the site-root apple-touch-icon.png`);
+  });
+}
+
+test('mark·2 · public/apple-touch-icon.png is an opaque 180×180 RGB PNG under 40 KB', () => {
+  assert.ok(existsSync(touchIcon), 'site/public/apple-touch-icon.png exists');
+  const png = readFileSync(touchIcon);
+  assert.ok(png.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])), 'has the PNG signature');
+  assert.equal(png.toString('latin1', 12, 16), 'IHDR', 'first chunk is IHDR');
+  assert.equal(png.readUInt32BE(16), 180, 'width is 180');
+  assert.equal(png.readUInt32BE(20), 180, 'height is 180');
+  // Colour type 2 = truecolour RGB, no alpha channel (iOS fills transparency with black).
+  assert.equal(png[25], 2, 'colour type is 2 (RGB, no alpha)');
+  // A tRNS chunk would reintroduce transparency on an RGB image.
+  assert.equal(png.indexOf('tRNS', 0, 'latin1'), -1, 'no tRNS transparency chunk');
+  assert.ok(png.length < 40 * 1024, 'under 40 KB');
+});
