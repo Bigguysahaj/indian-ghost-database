@@ -9184,62 +9184,78 @@
       "research_status": "initial_notes",
       "claims": {
         "classification": {
-          "value": "Flesh-eating supernatural beings in Hindu and Buddhist traditions.",
+          "value": "A class of malevolent, flesh-eating beings, rendered \"demons\", in Vedic charms and the Mahabharata. They are a kind of being, not the ghost of a particular dead person.",
           "source_ids": [
-            "wiki-pishacha"
+            "bloomfield-atharva-1897",
+            "ganguli-mahabharata"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "bloomfield-atharva-1897 hymn titles VI, 32 (\"Charm for driving away demons (Rakshas and Pisakas)\") and IV, 20; ganguli-mahabharata Vana Parva sec. CCXXIX p. 465 (the Paisacha among the seizing spirits)."
         },
         "description": {
-          "value": "A category of dangerous beings with multiple textual origins.",
+          "value": "In Atharvaveda charms they are hidden flesh-eaters blamed for wasting sickness, driven off with Agni's fire and with plants. The Mahabharata lists them among the beings that came forth at creation and among the spirits that seize people.",
           "source_ids": [
-            "wiki-pishacha"
+            "bloomfield-atharva-1897",
+            "griffith-atharva-1895",
+            "ganguli-mahabharata"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "griffith-atharva-1895 V.29 st. 4-5, 10-13; bloomfield-atharva-1897 IV, 20 st. 6-9; ganguli-mahabharata Adi Parva sec. I and Vana Parva sec. CCXXIX pp. 464-465."
         },
         "habitat": {
-          "value": "Cremation grounds and other dark places.",
+          "value": "An Atharvaveda charm asks a plant to reveal the pishacha that flies through the air, crosses the sky and has the earth as its home. Other charms drive them out of houses at night and out of villages.",
           "source_ids": [
-            "wiki-pishacha"
+            "bloomfield-atharva-1897",
+            "griffith-atharva-1895"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "bloomfield-atharva-1897 IV, 20 st. 9; griffith-atharva-1895 V.29. The village and night lines are also in the hymn sacred-texts heads \"IV, 6\" (its text is AV IV.36; numbering unchecked). The cremation-ground habitat on Wikipedia is uncited and is dropped."
         },
         "location": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "Sanskrit texts with a reach across India: the Vedic charms and the epic. A Kashmir legend and a north-west frontier people's name are open questions, not yet sourced.",
+          "source_ids": [
+            "bloomfield-atharva-1897",
+            "ganguli-mahabharata"
+          ],
+          "status": "provisional",
+          "note": "A summary of where the texts circulate; no single source states it."
         },
         "nemesis": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "In the Atharvaveda charms, Agni is the chief power against them: he burns them and is praised as slayer of flesh-eaters. Rudra breaks their necks in one hymn, and Indra and Soma are called on in another.",
+          "source_ids": [
+            "bloomfield-atharva-1897",
+            "griffith-atharva-1895"
+          ],
+          "status": "documented",
+          "note": "bloomfield-atharva-1897 VI, 32 st. 1-2; griffith-atharva-1895 V.29 st. 10-11."
         },
         "protections": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "The charms use an oblation of ghee into fire, fuel logs offered to Agni to crush them, and a plant held in the right hand that makes them visible. The epic says the seizing spirits under Skanda are appeased by offerings and by worship of Skanda.",
+          "source_ids": [
+            "bloomfield-atharva-1897",
+            "griffith-atharva-1895",
+            "ganguli-mahabharata"
+          ],
+          "status": "documented",
+          "note": "bloomfield-atharva-1897 VI, 32 st. 1, IV, 20 st. 4-7; griffith-atharva-1895 V.29 st. 14-15; ganguli-mahabharata Vana Parva sec. CCXXIX pp. 465-466 (said of the seizers generally)."
         },
         "prey": {
-          "value": "Humans or human flesh in the cited accounts.",
+          "value": "Humans. In one charm a pishacha has eaten from the victim's body and spoiled food, milk or water, and the cure asks for the lost flesh back. The epic says the Paisacha spirit torments men, and that a pishacha named Sita Putana causes miscarriage.",
           "source_ids": [
-            "wiki-pishacha"
+            "griffith-atharva-1895",
+            "ganguli-mahabharata"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "griffith-atharva-1895 V.29 st. 4-9, 12-13; ganguli-mahabharata Vana Parva sec. CCXXIX p. 464 (Sita Putana), p. 465."
         },
         "appearance": {
-          "value": "Some descriptions give them prominent red eyes and bulging veins.",
+          "value": "The Vedic charms read give no body: their pishachas are hidden and need a plant to be seen. Ganguli's epic calls the hideous, fierce-looking Sita Putana a pishacha.",
           "source_ids": [
-            "wiki-pishacha"
+            "bloomfield-atharva-1897",
+            "ganguli-mahabharata"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "bloomfield-atharva-1897 IV, 20 st. 5-7; ganguli-mahabharata Vana Parva sec. CCXXIX p. 464. The red eyes and bulging veins on Wikipedia are uncited and are dropped."
         },
         "apparent_age": {
           "value": null,
@@ -9254,38 +9270,66 @@
           "note": "Not established by the consulted evidence."
         },
         "earliest_attestation": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": "Not established by the consulted evidence."
+          "value": "Named in Atharvaveda charms. No date is given in the sources read.",
+          "source_ids": [
+            "bloomfield-atharva-1897"
+          ],
+          "status": "provisional",
+          "note": "bloomfield-atharva-1897 VI, 32 and IV, 20. Rigveda 1.133 may be earlier and is unread."
         },
         "cool_fact": {
-          "value": null,
-          "source_ids": [],
-          "status": "unknown",
-          "note": null
+          "value": "In the Kathasaritsagara, Gunadhya turns a tale told by the cursed pishacha Kanabhuti into a vast work in the Paishachi language, written in his own blood for want of ink. Kanabhuti and his companions are freed by it.",
+          "source_ids": [
+            "tawney-kathasaritsagara-1880"
+          ],
+          "status": "provisional",
+          "note": "tawney-kathasaritsagara-1880 Book I ch. 8, read on a Wikisource mirror with no page numbers or translator named."
         },
         "behavior": {
-          "value": "Stories attribute shape-changing, invisibility and possession to them.",
+          "value": "Atharvaveda charms describe them hounding people at night and at the new moon, eating from a person's body, working harm through food and drink, causing wasting, and fleeing a village when the reciter's power enters it. In the epic, the Paisacha spirit repeatedly torments men.",
           "source_ids": [
-            "wiki-pishacha"
+            "griffith-atharva-1895",
+            "bloomfield-atharva-1897",
+            "ganguli-mahabharata"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "griffith-atharva-1895 V.29 st. 4-9, 13; bloomfield-atharva-1897 hymn headed \"IV, 6\" on sacred-texts (AV IV.36) st. 3, 7-8; ganguli-mahabharata Vana Parva sec. CCXXIX p. 465. Shape-shifting and invisibility on Wikipedia are uncited; IV, 20 supports only that they are hidden."
         },
         "origin_story": {
-          "value": "One textual account derives them from Brahma.",
+          "value": "Ganguli's Mahabharata lists the Pishachas among the beings that came forth in the creation from the cosmic egg, alongside Yakshas, Guhyakas and the ancestors.",
           "source_ids": [
-            "wiki-pishacha"
+            "ganguli-mahabharata"
           ],
-          "status": "provisional",
-          "note": "Reported folklore or religious tradition; not an empirical assertion."
+          "status": "documented",
+          "note": "ganguli-mahabharata Adi Parva sec. I (Gutenberg text, no page markers). The descent from Kashyapa and Krodhavasa is uncited on Wikipedia and stays a variant."
         }
       },
       "variants": [
         {
+          "region": "Vedic charms (Atharvaveda)",
+          "difference": "Disease-bringing flesh-eaters, hidden until a plant reveals them, driven off by Agni, Rudra, Indra and Soma and by oblations.",
+          "source_ids": [
+            "bloomfield-atharva-1897",
+            "griffith-atharva-1895"
+          ]
+        },
+        {
+          "region": "Epic (Mahabharata)",
+          "difference": "Created beings listed with Yakshas and Guhyakas; as a seizing spirit under Skanda, the Paisacha torments men and the pishacha Sita Putana causes miscarriage.",
+          "source_ids": [
+            "ganguli-mahabharata"
+          ]
+        },
+        {
+          "region": "Story literature (Kathasaritsagara, Kashmir compilation)",
+          "difference": "Pishachas have their own language, Paishachi; the cursed Kanabhuti is a storyteller freed by the tale. Sympathetic rather than predatory.",
+          "source_ids": [
+            "tawney-kathasaritsagara-1880"
+          ]
+        },
+        {
           "region": "Sanskritic textual traditions",
-          "difference": "Another genealogy names Kashyapa and Krodhavasa as progenitors.",
+          "difference": "Another genealogy names Kashyapa and Krodhavasa as progenitors (uncited on the source page).",
           "source_ids": [
             "wiki-pishacha"
           ]
@@ -9294,8 +9338,13 @@
       "relationships": [],
       "game_design_notes": [],
       "research_questions": [
-        "Compare these notes against the printed book chapter and an independent regional or scholarly source.",
-        "Establish a dated primary attestation; a modern retelling does not establish the earliest occurrence."
+        "Checked bloomfield-atharva-1897 (VI, 32; IV, 20; the hymn headed IV, 6), griffith-atharva-1895 V.29, ganguli-mahabharata (Adi sec. I; Vana sec. CCXXIX) and Tawney Book I ch. 8: no age or lifespan stated; left null.",
+        "Confirm that the sacred-texts heading \"IV, 6\" is AV IV.36 in Bloomfield's print, and get SBE 42 page numbers.",
+        "Read crooke-prfl-1896 vol I ch. V \"The Pisacha\" at a printed page; the online copies stop before it.",
+        "Kashmir: Huntington (1907) retells that Pishachas held the valley in winter until Chandradeva's rites; Dutt's Rajatarangini Book I has no Pishachas. Read Stein's notes and the Nilamata before adding a variant.",
+        "Read Grierson, JRAS 1905 pp. 285-288 (abstract only so far) and his 1906 Pisaca Languages on the north-west frontier people's name; keep it apart from the demon.",
+        "Garuda Purana Saroddhara chs. I, II, V, VII and XI do not name a pishacha; check other chapters before keeping garuda-purana-sbh.",
+        "The Romani claim on Wikipedia is out of scope and not used."
       ],
       "extensions": {
         "research_audit": {
