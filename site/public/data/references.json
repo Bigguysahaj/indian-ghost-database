@@ -241,7 +241,7 @@
         {
           "ghost_id": "brahmarakshasa",
           "confidence": "text_confirmed",
-          "locator": "p. 54, Brahma Rakshasa in the Pipal tree (Kolhapur)"
+          "locator": "p. 54 (Kolhapur: most powerful spirit, lives in the pipal); p. 58 (Pendur: victims of tigers, wild beasts and accidents); p. 59 (haunts ruins, guards treasure and forts). Brahmagraha (p. 54) and Brahma Sambandha (p. 56) are related but distinct"
         },
         {
           "ghost_id": "sakini",
@@ -1809,14 +1809,14 @@
         {
           "ghost_id": "brahmarakshasa",
           "confidence": "text_confirmed",
-          "locator": "tale \"The Brahmarakshas and the Hair\""
+          "locator": "ch. XXVI \"The Brahmarakshas and the Hair\", from p. 285 (read in a transcription)"
         }
       ],
       "access": "free_full_text",
       "verified": true,
       "verified_on": "2026-12-02",
       "text_searched": true,
-      "limitations": "Not yet consulted chapter by chapter. Check the cited passage before using it in a claim.",
+      "limitations": "Ch. XXVI (Brahmarakshasa) read in a web transcription; page 285 is the chapter start from the Project Gutenberg contents. Other chapters not consulted. A Victorian collection told through a Brahman pandit: cite as reported tale.",
       "bibliography_status": "research_lead"
     },
     {
@@ -2224,7 +2224,7 @@
         {
           "ghost_id": "brahmarakshasa",
           "confidence": "likely",
-          "locator": null
+          "locator": "Six sections checked with no mention: Adi CLXXXIII, Shanti XL, Anushasana III, XXIII, XXIV, CXXXI"
         }
       ],
       "access": "free_full_text",
@@ -2792,6 +2792,11 @@
           "ghost_id": "vetala",
           "confidence": "text_confirmed",
           "locator": "Indian Antiquary vol 26, pp. 277-278, \"Earth Spirits\""
+        },
+        {
+          "ghost_id": "brahmarakshasa",
+          "confidence": "text_confirmed",
+          "locator": "Indian Antiquary vol 26, p. 278 (Brahmapurush or Brahmarakshas; the Bhattoji Dikshit story)"
         }
       ],
       "access": "free_full_text",
@@ -2799,6 +2804,30 @@
       "verified_on": "2026-12-11",
       "text_searched": true,
       "limitations": "Indian Antiquary vol 26 (Oct 1897). Colonial compilation from informants; read as reported belief. Read as OCR page text on jainqq.org.",
+      "bibliography_status": "research_lead"
+    },
+    {
+      "id": "buhler-manu-1886",
+      "type": "primary_text_translation",
+      "title": "The Laws of Manu (Sacred Books of the East, vol. 25)",
+      "author": "Georg Bühler (trans.)",
+      "year": 1886,
+      "url": "https://www.sacred-texts.com/hin/manu.htm",
+      "regions": [
+        "Pan-Indian"
+      ],
+      "covers": [
+        {
+          "ghost_id": "brahmarakshasa",
+          "confidence": "text_confirmed",
+          "locator": "ch. XII, verse 60"
+        }
+      ],
+      "access": "free_full_text",
+      "verified": true,
+      "verified_on": "2026-12-11",
+      "text_searched": true,
+      "limitations": "Read on the sacred-texts.com transcription of chapter XII, which gives verse numbers but not page numbers and does not name its edition on the chapter page. A dharmashastra text: cite as prescriptive doctrine, not as a report of belief.",
       "bibliography_status": "research_lead"
     }
   ]
