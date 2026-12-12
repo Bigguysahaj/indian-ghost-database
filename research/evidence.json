@@ -350,6 +350,14 @@
       "kind": "online anthropology journal article",
       "accessed": "2026-12-02",
       "limitations": "Open-access journal of uncertain review standards; the server answered 202 to an automated check. Find a stronger source before upgrading claims."
+    },
+    {
+      "id": "wiki-baital-pachisi",
+      "title": "Baital Pachisi",
+      "url": "https://en.wikipedia.org/wiki/Baital_Pachisi",
+      "kind": "encyclopedia",
+      "accessed": "2026-12-11",
+      "limitations": "Tertiary source. Used only for the usual dating of the story collections, which it takes from secondary citations."
     }
   ]
 }
