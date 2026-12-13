@@ -62,7 +62,8 @@ test('vite build emits v2/index.html with only relative asset URLs', () => {
     assert.ok(existsSync(join(out, 'index.html')), 'root index.html still built');
     const v2 = join(out, 'v2', 'index.html');
     assert.ok(existsSync(v2), 'v2/index.html built');
-    const html = readFileSync(v2, 'utf8');
+    // A canonical link names the page's public URL, not an asset, so it must stay absolute (#150).
+    const html = readFileSync(v2, 'utf8').replace(/<link rel="canonical"[^>]*>/g, '');
     const refs = [...html.matchAll(/(?:src|href)="([^"]+)"/g)].map((m) => m[1]).filter((u) => !u.startsWith('data:'));
     assert.ok(refs.some((u) => u.endsWith('.js')), 'v2 page loads a script');
     for (const u of refs) assert.ok(u.startsWith('../') || u.startsWith('./'), `non-relative URL in v2/index.html: ${u}`);
