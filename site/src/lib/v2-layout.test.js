@@ -158,11 +158,13 @@ test('29 · touching the stage stops a running glide', () => {
   assert.match(script, /stage\.(onpointerdown\s*=|addEventListener\('pointerdown',)[^\n]*\bstopGlide\b/, 'pointerdown on #stage calls stopGlide');
 });
 
-test('a hovered ghost grows a branch to one fact or place, only after 1s, without quote marks', () => {
-  assert.match(html, /\.fig:hover \.branch span \{[^}]*transition-delay: 1\.4s/);
-  assert.match(html, /\.fig:hover path \{[^}]*transition-delay: 1s/);
+test('one shared branch, built only after a 1s debounce, without quote marks or links', () => {
+  assert.equal(html.match(/id="branch"/g).length, 1);
+  assert.doesNotMatch(script, /className: 'branch'|createElementNS/, 'no per-ghost branches');
+  assert.match(script, /branchTimer = setTimeout\([\s\S]*?\}, 1000\);/);
+  assert.match(script, /clearTimeout\(branchTimer\)/);
   assert.match(script, /'description', 'location'\]/, 'falls back to the place');
-  assert.match(script, /el\('span', \{ textContent: hanging \}\)/, 'set as text, never as HTML');
+  assert.match(script, /lastElementChild\.textContent = text/, 'set as text, never as HTML');
   assert.doesNotMatch(script, /[“”]/);
 });
 
