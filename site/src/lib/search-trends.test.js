@@ -1,5 +1,5 @@
 // Mark v1 (SEO strand): docs/research/SEARCH-TRENDS.md, the Google Trends research note
-// that per-ghost page titles (blueprint step 7) are written from, plus its raw workbook.
+// that per-ghost page titles (blueprint step 9) are written from, plus its raw workbook.
 // Run: node --test site/src/lib/search-trends.test.js
 import { test } from 'node:test';
 import assert from 'node:assert/strict';

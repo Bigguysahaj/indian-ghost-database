@@ -6,7 +6,7 @@ Values are **relative interest from 0 to 100, scaled within each batch of five t
 
 Raw data: [`research/trends/2026-12-13-google-trends.xlsx`](../../research/trends/2026-12-13-google-trends.xlsx). It holds the weekly time series, 529 rising and 716 top related queries, and the Chudail breakdown by Indian state.
 
-This note is the spec for per-ghost page titles (mark v1, blueprint step 7). Write each title with the "Page-title alias" below, and answer the "what is it" question in the first line, from sourced claims only.
+This note is the spec for per-ghost page titles (mark v1, blueprint step 9). Write each title with the "Page-title alias" below, and answer the "what is it" question in the first line, from sourced claims only.
 
 ## What the data says
 
